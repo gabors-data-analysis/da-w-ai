@@ -9,7 +9,7 @@ resources:
 ::::::: {.hero-section}
 :::::: {.container}
 ::: {.hero-eyebrow}
-Part 1 of 6 · about an hour
+Part 1 of 7 · about an hour
 :::
 
 ::: {.hero-title}
@@ -23,7 +23,7 @@ Install the Claude desktop app, make a project folder, meet the agent, and let i
 :::::::
 
 ::: {.course-map}
-[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd){.here} [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[A]{.n} Assignment](assignment.qmd) [[4]{.n} After the course](after-the-course.qmd) [[5]{.n} Go further](go-further.qmd) [[6]{.n} AI in science](ai-in-science.qmd)
+[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd){.here} [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[4]{.n} Assignments](assignment.qmd) [[5]{.n} After the course](after-the-course.qmd) [[6]{.n} Go further](go-further.qmd) [[7]{.n} AI in science](ai-in-science.qmd)
 :::
 
 ## What do we do in this part?
@@ -144,7 +144,7 @@ The address of a file or folder on your computer is called its **path**. It list
 ## Put the folder in Dropbox
 If you use Dropbox, OneDrive or Google Drive, it is good practice to create `ai-projects` there rather than in Documents. These services keep earlier versions of each file. So you can go back in time: if the agent spoils a file, open its version history and restore yesterday's version. How far back you can go depends on your plan.
 
-Git and GitHub do the same job more precisely, with a saved snapshot after each step that works. They take some setup. See [Step 4.4](after-the-course.qmd#step-4-4) in Part 4.
+Git and GitHub do the same job more precisely, with a saved snapshot after each step that works. They take some setup. See [Step 5.4](after-the-course.qmd#step-5-4) in Part 5.
 :::
 
 **Open the folder in Claude.** In the Code tab, look at the row of controls under the prompt box. Your screen should look roughly like this.
@@ -166,7 +166,7 @@ If the middle of the screen says **Choose environment**, or the app asks you to 
 
 1. Keep the **Local** tab: the agent works on your computer. The other tabs are for running it in the cloud or on another computer, or for reaching it from elsewhere. We don't need them.
 2. Give the environment a **Name**, such as `first-project`.
-3. Under **Folders**, click **+ Add** and pick your `first-project` folder. *Not a Git repository* next to it is fine. Git is a tool that keeps a history of a folder, and the label only says that you don't use it. It comes later, if at all ([Step 4.4](after-the-course.qmd#step-4-4)).
+3. Under **Folders**, click **+ Add** and pick your `first-project` folder. *Not a Git repository* next to it is fine. Git is a tool that keeps a history of a folder, and the label only says that you don't use it. It comes later, if at all ([Step 5.4](after-the-course.qmd#step-5-4)).
 4. Leave **Environment variables** alone, and click **Create environment**.
 
 Then check the row under the prompt box: it should show your folder, or the environment you just created with your folder in it. If it shows another folder, click it and choose yours. Still lost? Ask the AI, as the box at the top of this page shows.
@@ -188,7 +188,7 @@ Also check your Claude account's privacy settings, which control whether your co
 |---|---|---|
 | **Manual** | Nothing. It asks before it changes a file and before it runs a command | When you start, and whenever the work matters: confidential material, the only copy of a file, anything hard to undo |
 | **Accept edits** | Creates and edits files in the project folder. It still asks before other commands | Routine work in a folder you know |
-| **Plan** | Reads and explores, then proposes a plan. It changes nothing | Before a longer task ([Step 2.3](first-steps.qmd#step-2-3)) |
+| **Plan** | Reads and explores, then proposes a plan. It changes nothing | Before a longer task ([Task 3 of Part 2](first-steps.qmd#task-3)) |
 | **Auto** | Works without routine questions. A background check stops actions it judges risky, such as ones that go beyond your request | Once you know how the agent works. Many experienced users work in Auto most of the time |
 
 Leave **Bypass permissions** alone: it switches off the questions altogether.
@@ -250,7 +250,7 @@ Python is a program, like Word or Typora. Like any program, it is installed on y
 
 If your project folder is in Dropbox, OneDrive or Google Drive, the agent will also propose to keep the project's *environment* outside it. The environment is the project's own set of Python add-ons: thousands of small files. Copying them to the cloud again and again slows the service down, and can break the environment. Accept this proposal too. Your own files, the data, code and notes, stay in the project folder, and `docs/SETUP-NOTES.md` records where everything else went.
 
-This is the one time we expect the agent to work outside the folder. Later, a request to go outside it deserves a question ([Step 2.1](first-steps.qmd#step-2-1)).
+This is the one time we expect the agent to work outside the folder. Later, a request to go outside it deserves a question ([Part 2](first-steps.qmd#folder-boundary)).
 :::
 
 A *package* is a free add-on that gives Python one more ability. What do these do? **pandas** handles data tables, **matplotlib** draws charts, **openpyxl** reads Excel, **pyreadstat** reads Stata and SPSS files, **pymupdf** reads PDFs, **python-docx** reads and edits Word files, **pypandoc-binary** converts between Markdown and Word, and **requests** downloads data from the web.
@@ -275,9 +275,9 @@ Already use Stata or R? Keep using them for your analysis: the agent can write a
 
 Keep them. You only need to decide which language does what.
 
-**Python stays, because the agent uses it as a tool.** The skills of Part 2 read PDF and Word files with Python, and so does the review loop of Step 2.5. So do Step 1.4 as written. Python is kept in its own environment, apart from R, and changes nothing in your R setup.
+**Python stays, because the agent uses it as a tool.** The `read-pdf` skill of Part 2 reads PDFs with Python, the agent converts Word files with it, and so does the review loop of Assignment 1. So do Step 1.4 as written. Python is kept in its own environment, apart from R, and changes nothing in your R setup.
 
-**R does the analysis.** Change one line in `AGENTS.md`. Replace
+**R does the analysis.** After Task 1 of Part 2, when your folder has an `AGENTS.md`, change one line in it. Replace
 
 ``` default
 - Use Python for code, unless I ask for R or Stata.
@@ -293,7 +293,7 @@ with
 
 ::: {.prompt}
 ``` default
-Find Rscript on this computer and tell me which version of R it is. Add its full path to AGENTS.md. Then write code/00_test.R that makes a bar chart of five made-up numbers, saves it as output/test_chart_r.png, and run it.
+Find Rscript on this computer and tell me which version of R it is. Add its full path to docs/SETUP-NOTES.md. Then write code/00_test.R that makes a bar chart of five made-up numbers, saves it as output/test_chart_r.png, and run it.
 ```
 :::
 
@@ -301,7 +301,7 @@ Find Rscript on this computer and tell me which version of R it is. Add its full
 
 **Optional: renv.** If you use `renv`, R's way of keeping a separate set of packages for each project, ask the agent to set it up for this folder. It does for R what the environment of Step 1.4 does for Python.
 
-The data task of Step 2.6 then comes out in R.
+The data task of [Assignment 2](assignment.qmd#assignment-2) then comes out in R.
 ::::
 
 ## [1.5]{.step-no} Install a Markdown reader: Typora {#step-1-5}
@@ -359,11 +359,11 @@ Two more points matter for researchers.
 - **Effort.** In the model picker, under **Effort**, you set how hard the model thinks before it answers: low, medium, high, xhigh (extra high) or max. The default is medium. Lower is faster and uses less of your limit. We suggest medium for this course, and high for work where a mistake is costly, such as the data task or a review. Max is rarely worth it.
 - **Thinking.** The current models always think before they answer, and there is no switch for it. To read the thinking, set the **Transcript view** to **Thinking**.
 - **The usage ring.** At the right end of the row, a small ring shows how much of your plan's usage you have used. Click it for the details.
-- **Permission mode.** Manual for now ([Step 1.3](#step-1-3)). For what to choose later, see [Step 2.1](first-steps.qmd#step-2-1).
-- **Long sessions.** What the model can see at once is limited, and a long session fills it up. Start a new session for each task. Part 2 shows how to carry over what matters.
+- **Permission mode.** Manual for now ([Step 1.3](#step-1-3)). For what to choose later, see [Part 2](first-steps.qmd#permissions).
+- **Long sessions.** What the model can see at once is limited, and a long session fills it up. Start a new session for each new piece of work. Before you do, ask the agent to update `status.md`, and begin the new session with *"Read status.md"*.
 :::
 
-Want to use models from other companies, such as cheaper models that anyone may download and run (*open-weights* models)? See [Part 5](go-further.qmd#which-model-for-which-task). For a comparison of the main models, see [Which AI model](../da-knowledge/which-ai.qmd) in the knowledge base.
+Want to use models from other companies, such as cheaper models that anyone may download and run (*open-weights* models)? See [Part 6](go-further.qmd#which-model-for-which-task). For a comparison of the main models, see [Which AI model](../da-knowledge/which-ai.qmd) in the knowledge base.
 
 ## Troubleshooting
 
@@ -387,7 +387,7 @@ Before we move on, check that you have:
 - ☐ `output/test_chart.png` (Python works) and `docs/SETUP-NOTES.md`;
 - ☐ Typora opening `.md` files.
 
-Setup is done. In Part 2 we put the agent to work on a small project: a pile of papers, a memo you review, and a little data.
+Setup is done. In Part 2 we put the agent to work on a small project: a pile of papers, extracts you check, and a one-page memo.
 
 ::: {.next-part}
 [Continue with Part 2: First Steps →](first-steps.qmd)

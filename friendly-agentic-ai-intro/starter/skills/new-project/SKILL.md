@@ -18,9 +18,9 @@ and by the agent. This skill sets it up the same way every time.
    - `data/raw/` original data, never edited
    - `data/clean/` cleaned data, produced by code
    - `code/` scripts, numbered in the order they run
-   - `output/figures/` and `output/tables/`
-   - `docs/readings/` papers as PDFs; `docs/` notes and drafts
-   - `docs/reviews/` reports written by the review skills
+   - `output/` charts and tables
+   - `docs/readings/` papers as PDFs; `docs/extracts/` one summary per paper
+   - `docs/` notes and drafts; `docs/reviews/` reports written by the review skills
    - `paper/` and `slides/` the final outputs
 3. **Rules.** If the folder has no `AGENTS.md`, say so and ask the user where their own
    `AGENTS.md` is, so you can copy it. Do not write rules for them. If they are away,

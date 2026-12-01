@@ -7,7 +7,7 @@ date: "2026-11-27"
 ::::::: {.hero-section}
 :::::: {.container}
 ::: {.hero-eyebrow}
-Part 3 of 6 · live demo
+Part 3 of 7 · live demo
 :::
 
 ::: {.hero-title}
@@ -21,7 +21,7 @@ One prompt, a short empirical paper and a slide deck. While the agent works, we 
 :::::::
 
 ::: {.course-map}
-[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd){.here} [[A]{.n} Assignment](assignment.qmd) [[4]{.n} After the course](after-the-course.qmd) [[5]{.n} Go further](go-further.qmd) [[6]{.n} AI in science](ai-in-science.qmd)
+[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd){.here} [[4]{.n} Assignments](assignment.qmd) [[5]{.n} After the course](after-the-course.qmd) [[6]{.n} Go further](go-further.qmd) [[7]{.n} AI in science](ai-in-science.qmd)
 :::
 
 ## What happens in this part?
@@ -30,11 +30,11 @@ In Part 2 we went step by step: one task, one check, then the next task. Here we
 
 The question is close to the one in Part 2: **does the World Cup change the number of births?** In Part 2 you read what researchers found about big events and births. The agent was told to ignore that literature and build its own design. So you come to its paper as a referee who has done the reading.
 
-We start the agent and, while it works, we look at the prompt: what it asks for, and what it leaves out. Your own part comes after the session, in the [Assignment](assignment.qmd).
+We start the agent and, while it works, we look at the prompt: what it asks for, and what it leaves out. Your own part comes after the session, in [Assignments 3 and 4](assignment.qmd#assignment-3).
 
 ::: {.callout-note}
 ## The project folder
-We share the complete project folder, as the agent left it, with the participants after the session: the paper, the slides, the decision memo, the code and the data. You will work with it in the [Assignment](assignment.qmd).
+We share the complete project folder, as the agent left it, with the participants after the session: the paper, the slides, the decision memo, the code and the data. You will work with it in [Assignments 3 and 4](assignment.qmd#assignment-3).
 :::
 
 ## What is in the prompt?
@@ -67,7 +67,7 @@ Maybe frame it such that  world cups are an allegory for something more general.
 
 Note what it specifies: a question, an audience, nine tasks, the outputs, and a memo of decisions. Note also what it leaves open: which data, which countries, which years, which method. Each of those is a choice the agent has to make on its own.
 
-Some of the tasks do the work of rules. *Save raw data* keeps the originals. *Human readable codebase* asks for code you can follow. The decisions memo is the `DECISIONS.md` of Part 2. And the last task tells the agent to ignore the existing literature, so that the design is its own.
+Some of the tasks do the work of rules. *Save raw data* keeps the originals. *Human readable codebase* asks for code you can follow. The decisions memo is the `DECISIONS.md` that the `decision-log` skill keeps. And the last task tells the agent to ignore the existing literature, so that the design is its own.
 
 ## What is not in the prompt?
 
@@ -77,11 +77,11 @@ Three things are missing, and it is worth noticing them before the agent starts.
 
 **A stop.** The prompt never says "show me the plan and wait". The agent chooses the data, the sample and the method, and goes on.
 
-**A review.** Nobody reads the results with fresh eyes before the paper is written, and nobody reruns the code after it. In Step 2.5 we asked a new session to review a one-page memo. Here a whole paper gets no review.
+**A review.** Nobody reads the results with fresh eyes before the paper is written, and nobody reruns the code after it. The memo of Part 2 gets a review: yours, on paper, in Assignment 1. Here a whole paper gets no review.
 
 **A check of the references.** The prompt asks for 8 to 15 references, and it does not ask the agent to verify any of them.
 
-True, the agent may do some of this on its own. But what a prompt doesn't ask for, you can't count on. In the [Assignment](assignment.qmd) you will put these pieces back, with skills.
+True, the agent may do some of this on its own. But what a prompt doesn't ask for, you can't count on. In [Assignment 4](assignment.qmd#assignment-4) you will put these pieces back, with skills.
 
 ## What does the agent leave behind?
 
@@ -103,14 +103,14 @@ Four things are worth following as the agent works.
 
 **The choices.** Each time the agent picks a sample, a definition or a method, ask yourself whether you would have picked the same.
 
-**The checks.** Does it test its own work, as in Step 2.3? What does it do when a check fails?
+**The checks.** Does it test its own work, as in Task 3 of Part 2? What does it do when a check fails?
 
 **The files.** Follow what gets written where: data, code, outputs, the decision memo, the paper.
 
 ## What comes next?
 
-The demo ends when the agent stops. Your part starts there, at home, with the [Assignment](assignment.qmd). First you read the project folder as a referee would. Then you improve the prompt with skills, so that the next run gets the stop, the review and the reference check that this one did not have.
+The demo ends when the agent stops. Your part starts there, at home, with [Assignments 3 and 4](assignment.qmd#assignment-3). First you read the project folder as a referee would. Then you improve the prompt with skills, so that the next run gets the stop, the review and the reference check that this one did not have.
 
 ::: {.next-part}
-[Continue with the Assignment →](assignment.qmd)
+[Continue with the Assignments →](assignment.qmd)
 :::

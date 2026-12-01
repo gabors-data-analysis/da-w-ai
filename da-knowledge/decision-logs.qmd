@@ -16,7 +16,7 @@ An agent doesn't stop to ask about every choice. If it did, we couldn't work wit
 
 The file is called `DECISIONS.md` and sits in the project folder. Every analytical choice gets an entry: what the decision point was, what alternatives there were, how it was decided, and why. It is good practice to log a choice when a reasonable analyst could have chosen differently and the choice could change the results or how we read them. Mechanical steps with no real alternative don't need an entry.
 
-If you followed the [friendly introduction](../friendly-agentic-ai-intro/first-steps.qmd#step-2-1), you already have the `decision-log` skill, which keeps this file in the format of the examples below.
+If you followed the [friendly introduction](../friendly-agentic-ai-intro/first-steps.qmd#task-1), you already have the `decision-log` skill, which keeps this file in the format of the examples below.
 
 ### What goes into an entry?
 
@@ -69,7 +69,7 @@ Add one line to `AGENTS.md`, the file of standing instructions the agent reads a
 - Any choice I did not specify goes into DECISIONS.md, marked needs-review.
 ```
 
-The starter `AGENTS.md` of the friendly introduction already points to the `decision-log` skill. For more lines worth adding, see [Step 4.2 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd#step-4-2)
+The starter `AGENTS.md` of the friendly introduction already points to the `decision-log` skill. For more lines worth adding, see [Step 5.2 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd#step-5-2)
 
 Then review the log at natural break points, say after cleaning and after the first estimates. Ask: *"List the needs-review and default decisions in DECISIONS.md, starting with those that most results depend on."* Go through them one by one, and change the status to `decided` when you agree.
 
@@ -77,7 +77,7 @@ Then review the log at natural break points, say after cleaning and after the fi
 
 ### Why read the log before the results?
 
-Once you have seen a nice coefficient, you judge every choice by whether it keeps the coefficient nice. That's human. So read `DECISIONS.md` first, while you don't know yet which choice helps. You did exactly this in [Step 2.6](../friendly-agentic-ai-intro/first-steps.qmd#step-2-6) of the friendly introduction.
+Once you have seen a nice coefficient, you judge every choice by whether it keeps the coefficient nice. That's human. So read `DECISIONS.md` first, while you don't know yet which choice helps. You did exactly this in [Assignment 2](../friendly-agentic-ai-intro/assignment.qmd#assignment-2) of the friendly introduction.
 
 ### What checks should be in the code?
 
@@ -107,7 +107,7 @@ Pick two or three numbers a reader will remember: the sample size, the mean of t
 
 ### Should another agent review the work?
 
-Yes, for anything that matters. The session that did the work remembers its own reasoning and tends to defend it. A fresh session doesn't. Use the review prompt in [Step 4.6 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd#step-4-6), which reruns everything from scratch. To focus on the choices, add: *"For each decision in DECISIONS.md with basis default, say whether a reasonable alternative could change the main result."* A reviewer running on another provider's model, for example Codex reviewing work done in Claude Code, is less likely to share the same blind spots.
+Yes, for anything that matters. The session that did the work remembers its own reasoning and tends to defend it. A fresh session doesn't. Use the review prompt in [Step 5.6 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd#step-5-6), which reruns everything from scratch. To focus on the choices, add: *"For each decision in DECISIONS.md with basis default, say whether a reasonable alternative could change the main result."* A reviewer running on another provider's model, for example Codex reviewing work done in Claude Code, is less likely to share the same blind spots.
 
 ### What are the red flags?
 
@@ -172,7 +172,7 @@ Then move each part where your journal wants it: the analysis part to the method
 ## See also
 
 - [Part 2 of the friendly introduction](../friendly-agentic-ai-intro/first-steps.qmd): the decision log and checks in a first project.
-- [Part 4 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd): growing `AGENTS.md`, and a full project review.
+- [Part 5 of the friendly introduction](../friendly-agentic-ai-intro/after-the-course.qmd): growing `AGENTS.md`, and a full project review.
 - [Designing larger projects with AI](designing-projects.qmd): plans, `AGENTS.md`, skills and tests.
 
 ## Sources

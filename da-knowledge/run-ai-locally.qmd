@@ -85,7 +85,7 @@ Sizes and context lengths are from the Ollama library on 20 November 2026. The l
 ollama launch opencode
 ```
 
-Or start OpenCode as usual, type `/models`, and choose the local model listed under Ollama. Your `AGENTS.md` and your skills work as they are. For the setup of OpenCode and its permission settings, see [Part 5 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd).
+Or start OpenCode as usual, type `/models`, and choose the local model listed under Ollama. Your `AGENTS.md` and your skills work as they are. For the setup of OpenCode and its permission settings, see [Part 6 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd).
 
 What should we expect? The agent is slower than a hosted one, and the fan will run. It makes more mistakes on long tasks, so keep the steps small: one paper, one script, one table at a time. And keep the checks of [Part 2](../friendly-agentic-ai-intro/first-steps.qmd): quotes found on the page, a random sample read by hand.
 
@@ -140,7 +140,7 @@ A local model solves one problem: your material is not sent to a company. Your o
 ## Other tools
 
 - **[LM Studio](https://lmstudio.ai/)** does the same job as Ollama, with windows and buttons and a model browser. Its local address is `http://127.0.0.1:1234/v1`, and OpenCode can use it too.
-- **Hosted open-weights models** are the middle way when the laptop is too small and the material is not confidential. See [Part 5 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd).
+- **Hosted open-weights models** are the middle way when the laptop is too small and the material is not confidential. See [Part 6 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd).
 
 ## See also
 

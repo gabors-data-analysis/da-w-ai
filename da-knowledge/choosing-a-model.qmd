@@ -125,7 +125,7 @@ The rows where the two runs disagree are usually the ambiguous ones, and they ar
 
 ## What about agent and coding work?
 
-Agent work is harder to score row by row, but a smaller version of the same test works. Give two models the same small task, each in its own copy of the project folder. For example: *"Read firms.csv and sales.csv, merge them on firm ID, and report how many rows did not match."* Decide the checks before you start. Does the script run? Is the number of unmatched rows the one you computed yourself? Did the agent ask before changing files? How long did it take? An application that works with many models, such as OpenCode, makes the switch easy. [Part 5 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd) has the setup and more tasks to compare.
+Agent work is harder to score row by row, but a smaller version of the same test works. Give two models the same small task, each in its own copy of the project folder. For example: *"Read firms.csv and sales.csv, merge them on firm ID, and report how many rows did not match."* Decide the checks before you start. Does the script run? Is the number of unmatched rows the one you computed yourself? Did the agent ask before changing files? How long did it take? An application that works with many models, such as OpenCode, makes the switch easy. [Part 6 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd) has the setup and more tasks to compare.
 
 One run of an agent task is a small sample. If the two models differ only a little, run the task again before drawing a conclusion.
 
@@ -147,7 +147,7 @@ Keep `validation.csv` and the script. When a model is retired, or a cheaper one 
 - [Which AI model shall we choose?](which-ai.qmd): an opinion on the leading models.
 - [Calling LLM APIs from Python](llm-api-python.qmd): the basics of the script used here.
 - [Open-weights and local models](open-weights-models.qmd): what they are and when they are worth it.
-- [Part 5 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd): cheap models, and one task run with several models.
+- [Part 6 of the friendly introduction](../friendly-agentic-ai-intro/go-further.qmd): cheap models, and one task run with several models.
 
 ## Sources
 

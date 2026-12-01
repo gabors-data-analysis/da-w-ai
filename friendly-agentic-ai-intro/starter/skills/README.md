@@ -8,13 +8,13 @@ a short header (name and description), then the instructions in plain language.
 | Skill | What it does | Used in |
 |---|---|---|
 | [read-pdf](read-pdf/SKILL.md) | Reads a PDF by extracting its text first, with page numbers | Part 2 |
-| [decision-log](decision-log/SKILL.md) | Logs analytical choices in `DECISIONS.md` | Part 2 |
-| [new-project](new-project/SKILL.md) | Sets up a project folder, a README and a status note | Assignment |
-| [blindspot](blindspot/SKILL.md) | A fresh look at results before they are interpreted | Assignment |
-| [referee](referee/SKILL.md) | Reruns a finished project and files a referee report | Assignment |
-| [ref-check](ref-check/SKILL.md) | Checks that every reference exists and is correct | Assignment |
-| [paper-check](paper-check/SKILL.md) | Finds where a draft contradicts itself or its exhibits | Assignment |
-| [deck](deck/SKILL.md) | Turns a paper into a slide deck | Assignment |
+| [decision-log](decision-log/SKILL.md) | Logs analytical choices in `DECISIONS.md` | Part 2 (installed), Assignment 2 |
+| [new-project](new-project/SKILL.md) | Sets up a project folder, a README and a status note | Assignment 4 |
+| [blindspot](blindspot/SKILL.md) | A fresh look at results before they are interpreted | Assignment 4 |
+| [referee](referee/SKILL.md) | Reruns a finished project and files a referee report | Assignment 4 |
+| [ref-check](ref-check/SKILL.md) | Checks that every reference exists and is correct | Assignment 4 |
+| [paper-check](paper-check/SKILL.md) | Finds where a draft contradicts itself or its exhibits | Assignment 4 |
+| [deck](deck/SKILL.md) | Turns a paper into a slide deck | Assignment 4 |
 
 ## How to use them
 

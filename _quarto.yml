@@ -85,13 +85,13 @@ website:
             href: friendly-agentic-ai-intro/first-steps.qmd
           - text: "Part 3: A Paper in 50 Minutes"
             href: friendly-agentic-ai-intro/live-demo.qmd
-          - text: "Assignment"
+          - text: "Part 4: Assignments"
             href: friendly-agentic-ai-intro/assignment.qmd
-          - text: "Part 4: After the Course"
+          - text: "Part 5: After the Course"
             href: friendly-agentic-ai-intro/after-the-course.qmd
-          - text: "Part 5: Go Further"
+          - text: "Part 6: Go Further"
             href: friendly-agentic-ai-intro/go-further.qmd
-          - text: "Part 6: AI in Science"
+          - text: "Part 7: AI in Science"
             href: friendly-agentic-ai-intro/ai-in-science.qmd
 
       - section: "Knowledge Base"

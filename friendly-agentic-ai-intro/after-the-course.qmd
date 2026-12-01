@@ -1,5 +1,5 @@
 ---
-title: "Part 4: After the Course"
+title: "Part 5: After the Course"
 subtitle: "Friendly Introduction to Agentic AI for Social Scientists"
 date: "2026-11-27"
 ---
@@ -7,7 +7,7 @@ date: "2026-11-27"
 ::::::: {.hero-section}
 :::::: {.container}
 ::: {.hero-eyebrow}
-Part 4 of 6 · the weeks after, step by step
+Part 5 of 7 · the weeks after, step by step
 :::
 
 ::: {.hero-title}
@@ -15,18 +15,18 @@ After the Course
 :::
 
 ::: {.hero-subtitle}
-You are home, with a working agent, referee notes and a better prompt. What to do next, in order: finish what is open, make the rules and the skills yours, and run a project of your own
+You are home, with a working agent, a first project and the World Cup folder. What to do next, in order: finish what is open, make the rules and the skills yours, and run a project of your own
 :::
 ::::::
 :::::::
 
 ::: {.course-map}
-[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[A]{.n} Assignment](assignment.qmd) [[4]{.n} After the course](after-the-course.qmd){.here} [[5]{.n} Go further](go-further.qmd) [[6]{.n} AI in science](ai-in-science.qmd)
+[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[4]{.n} Assignments](assignment.qmd) [[5]{.n} After the course](after-the-course.qmd){.here} [[6]{.n} Go further](go-further.qmd) [[7]{.n} AI in science](ai-in-science.qmd)
 :::
 
 ## What do we do in this part?
 
-The session is over. You have a working agent, a small project of your own from Part 2, and the World Cup project with its assignment. What should you do with them?
+The session is over. You have a working agent, a small project of your own from Part 2, and the World Cup project with its two assignments. What should you do with them?
 
 This part is a path through the next few weeks, and it stays with the case study. First you finish what is open. Then you turn what you learned from the World Cup paper into rules and skills of your own. At the end you run the same kind of project on a question from your own field, and review it.
 
@@ -34,48 +34,48 @@ Follow the steps in order. The times are our estimates.
 
 | When | Step | Time |
 |---|---|---|
-| **The first week** | [4.1](#step-4-1) Finish what is open | about four hours in all |
-| **The second week** | [4.2](#step-4-2) Grow your `AGENTS.md` | half an hour |
-| | [4.3](#step-4-3) Make the skills yours | about an hour |
-| | [4.4](#step-4-4) Keep a history of every change | ten minutes, or an hour with Git |
-| **When you have a free afternoon** | [4.5](#step-4-5) Run your prompt on your own question | an afternoon |
-| | [4.6](#step-4-6) Review your own project | about an hour |
+| **The first week** | [5.1](#step-5-1) Finish what is open | about five hours in all |
+| **The second week** | [5.2](#step-5-2) Grow your `AGENTS.md` | half an hour |
+| | [5.3](#step-5-3) Make the skills yours | about an hour |
+| | [5.4](#step-5-4) Keep a history of every change | ten minutes, or an hour with Git |
+| **When you have a free afternoon** | [5.5](#step-5-5) Run your prompt on your own question | an afternoon |
+| | [5.6](#step-5-6) Review your own project | about an hour |
 
 ::: {.callout-note}
 ## What you will have at the end
 
-- ☐ A finished first project and a finished assignment
+- ☐ A finished first project and finished assignments
 - ☐ An `AGENTS.md` with a few rules of your own
 - ☐ One skill you changed, and one you wrote
 - ☐ A first draft on a question from your own field, with a review of it
 :::
 
-## [4.1]{.step-no} Finish what is open {#step-4-1}
+## [5.1]{.step-no} Finish what is open {#step-5-1}
 
 [The first week]{.when .later}
 
 Two things are open after the session.
 
-**Your first project.** In class we got as far as Step 2.4. Two steps of Part 2 are left.
+**Your first project.** If Task 5 of Part 2, the memo, is not done yet, do it first.
 
-- **[Step 2.5](first-steps.qmd#step-2-5): the memo, your review, the revision.** Do this one first. A draft, comments on paper, a revision: it is the loop you will use most in your own work.
-- **[Step 2.6](first-steps.qmd#step-2-6): a first task with data.** This is a separate assignment, on a new question. If you don't work with data, you may skip it.
+- **[Assignment 1](assignment.qmd#assignment-1): review the memo on paper, and let the agent revise.** Do this one first. A draft, comments on paper, a revision: it is the loop you will use most in your own work.
+- **[Assignment 2](assignment.qmd#assignment-2): a first task with data.** A separate task, on a new question. If you don't work with data, you may skip it.
 
 Open `first-project` in the Code tab and start a new session. The agent doesn't remember the class, so begin with: *"Read status.md and tell me where we left off."*
 
-**The [Assignment](assignment.qmd).** You read the World Cup project as a referee would, and you rewrite its prompt with skills.
+**[Assignments 3 and 4](assignment.qmd#assignment-3).** You read the World Cup project as a referee would, and you rewrite its prompt with skills.
 
 ::: {.check}
 **You are done when** you have `docs/memo_v2.docx` in `first-project`, and your referee notes and `prompt_v2.md` in the World Cup project folder.
 :::
 
-## [4.2]{.step-no} Grow your AGENTS.md {#step-4-2}
+## [5.2]{.step-no} Grow your AGENTS.md {#step-5-2}
 
 [The second week]{.when .later}
 
 A skill is a routine you call when you need it. A rule in `AGENTS.md` holds always. Some of what you found as a referee belongs there.
 
-Open your referee notes from the assignment next to your `AGENTS.md`. For each problem, ask: would a standing rule have prevented it? Add two or three rules, in your own words. For example:
+Open your referee notes from Assignment 3 next to your `AGENTS.md`. For each problem, ask: would a standing rule have prevented it? Add two or three rules, in your own words. For example:
 
 ``` default
 - Every reference has a DOI or a link that you opened. If you cannot open it, mark the reference as unverified.
@@ -93,7 +93,7 @@ When your projects involve data, these lines are worth adding:
 
 And keep the file short. A long file is read less carefully, by the agent too. Once a year, ask: *"Which lines in AGENTS.md are out of date, or say the same thing twice?"*
 
-## [4.3]{.step-no} Make the skills yours {#step-4-3}
+## [5.3]{.step-no} Make the skills yours {#step-5-3}
 
 [The second week]{.when .later}
 
@@ -109,7 +109,7 @@ Read .claude/skills/referee/SKILL.md. I work in [your field], mostly with [your 
 
 Then try it: run the changed skill on the World Cup project, and see whether the report got better.
 
-**Write one.** The best candidates are routines you have repeated two or three times, such as the review loop of Step 2.5. You don't have to write it yourself. At the end of a session where the routine worked well, ask:
+**Write one.** The best candidates are routines you have repeated two or three times, such as the review loop of Assignment 1. You don't have to write it yourself. At the end of a session where the routine worked well, ask:
 
 ::: {.prompt}
 ``` default
@@ -125,7 +125,7 @@ Then read it, as you would read instructions you give to a new research assistan
 **You are done when** one skill has a check from your own field, and `/pdf-comments` shows up when you type `/` in a new session.
 :::
 
-## [4.4]{.step-no} Keep a history of every change {#step-4-4}
+## [5.4]{.step-no} Keep a history of every change {#step-5-4}
 
 [The second week]{.when .later}
 
@@ -178,7 +178,7 @@ If you set up Git, add two lines to `AGENTS.md`:
 ```
 :::
 
-## [4.5]{.step-no} Run your prompt on your own question {#step-4-5}
+## [5.5]{.step-no} Run your prompt on your own question {#step-5-5}
 
 [When you have a free afternoon]{.when .later}
 
@@ -186,9 +186,9 @@ Now do what the demo did, on a question you know well. That is the point of choo
 
 **Choose the question.** It should be one that open data can answer: official statistics, a public survey, a published replication package. Keep confidential data out of it (Step 1.2).
 
-**Prepare the folder.** Make a new folder in `ai-projects`. Copy your `AGENTS.md` and the `.claude` folder with your skills into it. Put the three or four papers you know best on the question into `docs/readings/`.
+**Prepare the folder.** Make a new folder in `ai-projects`. Copy your `AGENTS.md` and, from the World Cup folder, the `.claude` folder with the eight skills into it. Put the three or four papers you know best on the question into `docs/readings/`.
 
-**Adapt your prompt.** Start from `prompt_v2.md`, the prompt you wrote in the assignment. Change three things.
+**Adapt your prompt.** Start from `prompt_v2.md`, the prompt you wrote in Assignment 4. Change three things.
 
 1. **The question and the audience.** Yours, in one or two sentences, for readers in your field.
 2. **The literature.** In the demo the agent was told to ignore the literature. Here it should use the papers you gave it, as in Part 2: *"The papers in docs/readings/ are the ones I know. Use the read-pdf skill, and cite them with pages."*
@@ -196,7 +196,7 @@ Now do what the demo did, on a question you know well. That is the point of choo
 
 Keep the stop after the design. The design is the decision that matters most, and it is yours.
 
-**Run it.** Start in **Plan** mode and read the plan, as in Step 2.3. For the run itself, Manual mode means a click for every file. **Accept edits** or **Auto** fits better here ([Step 2.1](first-steps.qmd#step-2-1)), as long as the folder holds nothing confidential. Then watch the four things of [Part 3](live-demo.qmd#what-should-you-watch-during-the-demo): the plan, the choices, the checks and the files.
+**Run it.** Start in **Plan** mode and read the plan, as in Task 3 of Part 2. For the run itself, Manual mode means a click for every file. **Accept edits** or **Auto** fits better here ([Part 2](first-steps.qmd#permissions)), as long as the folder holds nothing confidential. Then watch the four things of [Part 3](live-demo.qmd#what-should-you-watch-during-the-demo): the plan, the choices, the checks and the files.
 
 A long task uses up your usage limit faster than anything in Part 2. If the agent pauses at the limit, nothing is lost: the files are in the folder, and `status.md` says where the work stands. For the choice of model on long tasks, see [Which model should you use?](setup.qmd#which-model)
 
@@ -206,11 +206,11 @@ A long task uses up your usage limit faster than anything in Part 2. If the agen
 
 The first attempt won't be a paper you can submit. But you will see, on a question you know well, what the agent does well and where it needs you.
 
-## [4.6]{.step-no} Review your own project {#step-4-6}
+## [5.6]{.step-no} Review your own project {#step-5-6}
 
 [When you have a free afternoon]{.when .later}
 
-In Step 2.5 a fresh session reviewed the memo. For a project with data and code, the review goes further: the reviewer reruns everything from scratch. Start a new session and send:
+In Assignment 1 a fresh session reviewed the memo. For a project with data and code, the review goes further: the reviewer reruns everything from scratch. Start a new session and send:
 
 ::: {.prompt}
 ``` default
@@ -225,7 +225,7 @@ This is what the `referee` skill does, in more steps. If you installed the skill
 
 Read the review as you would read a referee report: some points matter, some are noise. Take the serious ones back to the agent, one at a time, each in a new session.
 
-Then be the referee yourself. Go through the eight questions of the [Assignment](assignment.qmd#task-1), this time on your own paper. You know this literature and these data better than the agent does, so you will find more than you found in the World Cup paper.
+Then be the referee yourself. Go through the eight questions of [Assignment 3](assignment.qmd#assignment-3), this time on your own paper. You know this literature and these data better than the agent does, so you will find more than you found in the World Cup paper.
 
 Finally, write down how the work was made: which model, on which date, and what you checked by hand. You will need it when you describe the use of AI in a paper. See [Decision logs, reviewing agent work, and disclosing AI use](../da-knowledge/decision-logs.qmd) in the knowledge base.
 
@@ -235,10 +235,10 @@ Finally, write down how the work was made: which model, on which date, and what 
 
 ## Where are you now?
 
-You have run a project in small steps (Part 2), watched one run from a single prompt (Part 3), refereed it and improved its prompt (the Assignment), and run one of your own with a review (this part). That is the whole routine. From here on it is practice, on your own questions.
+You have run a project in small steps (Part 2), watched one run from a single prompt (Part 3), refereed it and improved its prompt (the Assignments), and run one of your own with a review (this part). That is the whole routine. From here on it is practice, on your own questions.
 
-[Part 5](go-further.qmd) is different. It has no steps. It is broader advice for the time when the agent is part of your work: other things to use it for, and how to choose your tools.
+[Part 6](go-further.qmd) is different. It has no steps. It is broader advice for the time when the agent is part of your work: other things to use it for, and how to choose your tools.
 
 ::: {.next-part}
-[Continue with Part 5: Go Further →](go-further.qmd)
+[Continue with Part 6: Go Further →](go-further.qmd)
 :::

@@ -1,5 +1,5 @@
 ---
-title: "Part 5: Go Further"
+title: "Part 6: Go Further"
 subtitle: "Friendly Introduction to Agentic AI for Social Scientists"
 date: "2026-11-27"
 ---
@@ -7,7 +7,7 @@ date: "2026-11-27"
 ::::::: {.hero-section}
 :::::: {.container}
 ::: {.hero-eyebrow}
-Part 5 of 6 · broader advice, for self-study
+Part 6 of 7 · broader advice, for self-study
 :::
 
 ::: {.hero-title}
@@ -21,12 +21,12 @@ Beyond the case study: more kinds of work, a voice of your own, freedom from one
 :::::::
 
 ::: {.course-map}
-[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[A]{.n} Assignment](assignment.qmd) [[4]{.n} After the course](after-the-course.qmd) [[5]{.n} Go further](go-further.qmd){.here} [[6]{.n} AI in science](ai-in-science.qmd)
+[[⌂]{.n} Overview](index.qmd) [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[4]{.n} Assignments](assignment.qmd) [[5]{.n} After the course](after-the-course.qmd) [[6]{.n} Go further](go-further.qmd){.here} [[7]{.n} AI in science](ai-in-science.qmd)
 :::
 
 ## What is this part?
 
-Parts 1 to 4 were a guided path around one case study. This part is different. It collects broader advice for the time when the agent is part of your work: what else to use it for, and how to choose your tools. There are no steps to follow and nothing to finish. Read what is relevant to you, and skip the rest.
+Parts 1 to 5 were a guided path around one case study. This part is different. It collects broader advice for the time when the agent is part of your work: what else to use it for, and how to choose your tools. There are no steps to follow and nothing to finish. Read what is relevant to you, and skip the rest.
 
 - [What else can I use it for?](#other-uses)
 - [How do I make it write like me?](#my-voice)
@@ -72,7 +72,7 @@ Read the papers in docs/samples/. Write a short note in docs/my-voice.md on how 
 ```
 :::
 
-Read `docs/my-voice.md` and correct it: it is a description of you, so you are the judge. For the conventions of your field (notation, how results are stated), point the agent to the papers in `docs/readings/` in the same way. When the note has settled, it is a good candidate for a skill (Step 4.3): *"Turn docs/my-voice.md into a skill called my-voice."*
+Read `docs/my-voice.md` and correct it: it is a description of you, so you are the judge. For the conventions of your field (notation, how results are stated), point the agent to the papers in `docs/readings/` in the same way. When the note has settled, it is a good candidate for a skill (Step 5.3): *"Turn docs/my-voice.md into a skill called my-voice."*
 
 ## Should I depend on one provider? {#any-model}
 
@@ -164,7 +164,7 @@ Check where your text goes, as in [Step 1.2](setup.qmd#step-1-2). With OpenCode 
 
 ### Four experiments worth running
 
-**One task, three models.** In a copy of `first-project`, run [Step 2.3](first-steps.qmd#step-2-3) again with the same prompt, once with DeepSeek V4.1 Flash and once with Kimi K3.1 Pro, each into its own folder. Then compare them with the extracts Claude made, paper by paper. Do the quotes check out on the page? Is "not stated" used honestly? Is the method described correctly? You will find that the cheapest model is fine for some tasks and not for others. That is worth knowing before you choose a model for a real project.
+**One task, three models.** In a copy of `first-project`, run [Task 3 of Part 2](first-steps.qmd#task-3) again with the same prompt, once with DeepSeek V4.1 Flash and once with Kimi K3.1 Pro, each into its own folder. Then compare them with the extracts Claude made, paper by paper. Do the quotes check out on the page? Is "not stated" used honestly? Is the method described correctly? You will find that the cheapest model is fine for some tasks and not for others. That is worth knowing before you choose a model for a real project.
 
 **A large corpus.** This is where a cheap model earns its place. Take a few hundred documents: the abstracts of a journal over ten years, speeches from a parliament's open data, or open-ended answers from a survey of your own. Ask for one row per document.
 
@@ -180,7 +180,7 @@ Then check it as you would check a research assistant's coding. Ask for a random
 
 **One task, three runs.** A model doesn't give the same answer every time. With a cheap model you can afford to find out how much that matters. Run the classification above three times, into three files, and ask the agent to list the documents where the three runs disagree. Those are the ambiguous cases, and they are the ones to read yourself.
 
-**A cheap worker, a strong reviewer.** Let the cheap model do the bulk, such as extracts of two hundred papers. Then switch to a strong model, Kimi K3.1 Pro in OpenCode or Claude in the Claude app, and ask for a review of a sample, as in [Step 2.5](first-steps.qmd#step-2-5): *"Check 15 randomly chosen extracts against their papers. List anything wrong or unsupported, most serious first."* This is how many research teams work with human assistants, too.
+**A cheap worker, a strong reviewer.** Let the cheap model do the bulk, such as extracts of two hundred papers. Then switch to a strong model, Kimi K3.1 Pro in OpenCode or Claude in the Claude app, and ask for a review of a sample, as in [Assignment 1](assignment.qmd#assignment-1): *"Check 15 randomly chosen extracts against their papers. List anything wrong or unsupported, most serious first."* This is how many research teams work with human assistants, too.
 
 For a more careful way to compare models on your own task, see [Choosing a model with evidence](../da-knowledge/choosing-a-model.qmd) in the knowledge base.
 
@@ -207,5 +207,5 @@ On Mac and Linux, Claude Code can also enforce the folder boundary through the o
 :::
 
 ::: {.next-part}
-[Continue with Part 6: AI in Science →](ai-in-science.qmd)
+[Continue with Part 7: AI in Science →](ai-in-science.qmd)
 :::
