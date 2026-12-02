@@ -263,6 +263,7 @@ A *package* is a free add-on that gives Python one more ability. What do these d
 ## If something goes wrong here (click to open)
 
 - **Windows:** if the agent says it needs **Git**, install [Git for Windows](https://git-scm.com/downloads/win), accepting the options the installer suggests, restart the Claude app, and ask the agent to continue.
+- **Windows, Smart App Control:** if Windows says Smart App Control blocked a program, paste the message into the chat. This Windows protection can block programs without a digital signature, the certificate that says who made a program. Ask the agent to install the official Python from python.org instead, which is signed, and to create the environment with Python's own venv tool. If an add-on is still blocked, ask the agent to do the task without Python.
 - **Mac:** a window may ask to install **command line developer tools**. These are free tools from Apple that the installation needs, and they are safe to install. Click Install, wait a few minutes, then tell the agent to continue.
 - **"Command not found" right after an install:** quit the Claude app fully and open it again.
 - In every case, paste the error into the chat and ask: *"What went wrong? Explain simply, then fix it."*
