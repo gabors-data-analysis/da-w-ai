@@ -14,6 +14,7 @@ project:
     - "!week08/"
     - "!week09/"
     - "!week10/"
+    - "!friendly-agentic-ai-intro/slides/"
 
 website:
   title: "Gábor's AI Courses"

@@ -15,7 +15,8 @@ yourself and write your choices at the top of the outline.
 
 1. Who is the audience, and how long is the talk?
 2. What is the one sentence the audience should remember?
-3. Which format: PowerPoint or PDF?
+3. Which format: PowerPoint or PDF? PDF slides need LaTeX. If it is not installed,
+   say so and suggest PowerPoint. Do not install LaTeX without asking.
 
 ## Steps
 

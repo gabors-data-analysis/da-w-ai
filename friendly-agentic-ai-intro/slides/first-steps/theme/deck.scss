@@ -90,7 +90,7 @@ $code-block-font-size: 0.6em;
   .slide h2 { border: 0; padding: 0; }
 
   p { margin: 0.45em 0; line-height: 1.45; }
-  strong { font-weight: 500; color: $ink; }
+  strong { font-weight: 600; color: $ink; }
   em { font-style: italic; }
   a { color: $ink; text-decoration: underline; text-decoration-color: $primary; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   a:hover { background: $primary-soft; color: $ink; }
@@ -257,7 +257,7 @@ $code-block-font-size: 0.6em;
 
 /* ---------- tables ---------- */
 
-.reveal table { font: 400 0.5em $display; border-collapse: collapse; margin: 0.6em 0; }
+.reveal table { font: 400 0.5em $body; border-collapse: collapse; margin: 0.6em 0; }
 .reveal table th { font-weight: 500; font-size: 0.85em; letter-spacing: 0.04em; text-transform: uppercase; color: $ink-3; border-bottom: 1px solid $line; text-align: left; padding: 0.4em 0.8em 0.4em 0; }
 .reveal table td { border-bottom: 1px solid $line; padding: 0.4em 0.8em 0.4em 0; vertical-align: top; font-variant-numeric: tabular-nums; }
 .reveal table tr:last-child td { border-bottom: 0; }
@@ -351,6 +351,26 @@ $code-block-font-size: 0.6em;
 .reveal #title-slide .subtitle { font-family: $body; font-style: italic; color: $ink-2; }
 .reveal .divider h2::after { background: repeating-linear-gradient(90deg, $amber 0 14px, $paper 14px 17px); }
 
+/* ---------- borrowed from the course's other decks ---------- */
+
+/* A rule under every slide title (not on the title slide or the dividers) */
+.reveal .slides section:not(.divider):not(#title-slide) > h2 {
+  padding-bottom: 0.3em; margin-bottom: 0.7em; border-bottom: 3px solid $contrast;
+}
+
+/* Section breaks: full-bleed colour (set per slide with background-gradient), light text */
+.reveal .divider h2 { color: $paper; }
+.reveal .divider p, .reveal .divider .prose { color: rgba(255, 255, 255, 0.85); }
+
+/* Footer, slide number and controls stay readable on the dark breaks */
+.reveal .footer { color: $ink-3; }
+.reveal.has-dark-background .footer, .reveal.has-dark-background .slide-number { color: rgba(255, 255, 255, 0.7); }
+.reveal .slide-number { font-size: 0.42em; }
+.reveal .controls { color: $contrast; }
+.reveal.has-dark-background .controls { color: $amber; }
+.reveal .slide-menu-button { left: 12px; bottom: 10px; }
+.reveal .slide-menu-button .fa-bars::before, .reveal .slide-menu-button a { color: $contrast; }
+
 /* The one-minute animation on an appendix slide */
 .reveal .film { width: 1000px; max-width: 100%; aspect-ratio: 1280 / 780; margin: 0 auto; }
 .reveal .film iframe { width: 100%; height: 100%; border: 0; border-radius: 12px; background: $night; }
@@ -370,3 +390,8 @@ $code-block-font-size: 0.6em;
 .reveal .prompt p, .reveal .prompt pre { font-size: 0.7em; }
 .reveal .url { font-size: 0.72em; }
 .reveal .btnchip { font-size: 0.72em; }
+
+/* The slide number is a link; it should not look like one */
+.reveal .slide-number a { text-decoration: none; color: inherit; }
+.reveal .slide-number a:hover { background: none; }
+.reveal.has-dark-background .slide-menu-button { filter: invert(1); }

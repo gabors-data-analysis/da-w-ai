@@ -1,34 +1,55 @@
 ---
-title: "Agentic AI for Social Scientists"
-subtitle: "Overview, setup and first steps"
-author: "Friendly Introduction to Agentic AI · class slides"
+title: "Friendly Introduction to Agentic AI"
+subtitle: "for Social Scientists · Overview, setup and first steps"
+author: "Gábor Békés (CEU)"
+date: "2026-12-02"
 format:
   revealjs:
     theme: [default, theme/deck.scss]
+    embed-resources: true
     width: 1280
     height: 720
     margin: 0.06
     center: true
     slide-number: c/t
-    show-slide-number: speaker
+    show-slide-number: all
+    controls: true
     progress: true
+    menu: true
     transition: fade
     transition-speed: fast
     background-transition: none
     hash: true
     history: false
     auto-stretch: false
-    menu: false
+    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-02 v1.0"
     include-in-header: theme/fonts.html
 ---
 
-## This course is for social scientists who have used a chatbot, not code {#who}
+## These slides go with the course pages {#about}
+
+
+::: {.prose}
+They are part of the course *Friendly Introduction to Agentic AI for Social Scientists*. Every prompt to copy, the starter files and the papers are on its pages.
+
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/){.url}
+
+This deck covers the overview, Setup (Part 1) and First steps (Part 2).
+
+[I am an economist at CEU who uses AI in teaching and research, not an AI developer. Feedback is welcome.]{.note}
+:::
+
+::: {.notes}
+Say where the pages are, and that the slides are a summary: the pages are the reference.
+:::
+
+## This course is for social scientists who have only used a chatbot {#who}
 
 <!--
 How to edit: every slide starts with "## Title". Write the title as a claim.
 Keep two to four short lines on a slide; what you want to say goes in the notes block.
 Never put a ### heading inside a slide (it breaks the slide); use [Text]{.ph}.
-Render from the repository root: quarto render friendly-agentic-ai-intro/slides/first-steps/index.qmd
+Render from this folder: quarto render index.qmd (one self-contained file, index.html).
 Present: S speaker view, F full screen, O overview, E print view.
 -->
 
@@ -100,7 +121,7 @@ Each has a routine that handles it. Part 2 builds them in.
 :::
 
 ::: {.notes}
-Overview, "What can it do for a social scientist?". Pick one task from the left that fits the room. Then the limits: they are the reason for the routines of Part 2, not a reason to stay away.
+Overview, "What can it do for a social scientist?". Pick one task from the left that fits the room. Then the limits: they are the reason for the routines of Part 2.
 :::
 
 ## Nothing happens without your click {#worried}
@@ -166,7 +187,7 @@ Overview, "What do you need?". The free plan has no agent. ChatGPT Plus includes
 ::: {.prose}
 [Where things are]{.colhead}
 
-[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/]{.url}
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/){.url}
 
 Prompts to copy: on each part's page.
 
@@ -241,7 +262,7 @@ Part 1, about an hour at home. If the screen looks different from the page: the 
 Quick show of hands for each. Pair up anyone who is stuck with a neighbour whose setup works, and fix it during playtime.
 :::
 
-## Part 2 · First steps {.divider .center #part2}
+## Part 2 · First steps {.divider .center #part2 background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
 
 ::: {.notes}
 First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. Then five tasks.
@@ -269,7 +290,7 @@ First we explain four things: how a project works, how you stay in charge, AGENT
 :::
 
 ::: {.notes}
-Part 2, section 1. The last point is the one to keep: an answer you can trace to a page in the folder you can check; an answer from memory you can only believe.
+Part 2, section 1. The last point is the one to keep: you can check an answer only when you can trace it to a page in the folder.
 :::
 
 ## The same folders in every project {#folders}
@@ -350,7 +371,7 @@ It asks before touching anything outside. Read the path before you allow.
 ::: {.panel .actor-b}
 [Permissions]{.ph}
 
-[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Manual for Task 1, to see each step once. Then Auto.
+[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Deny is always safe. Allow once is behind the small arrow.
 :::
 :::
 
@@ -368,7 +389,30 @@ You pay with your usage limit, not per task. The small ring shows it.
 :::
 
 ::: {.notes}
-Allow once sits behind the small arrow. Deny is always safe. Installing a program (Step 1.4) is the one time the agent works outside the folder. To see what it did: the Changes card. Model choice in detail: Setup, "Which model should you use?".
+Installing a program (Step 1.4) is the one time the agent works outside the folder. To see what it did: the Changes card, or ask it to list every file it created. Model choice in detail: Setup, "Which model should you use?".
+:::
+
+## Watch every step once, then let it work in Auto {#modes}
+
+::: {.split .even .cols}
+::: {.prose}
+[Task 1 · Manual]{.colhead}
+
+It asks before each step. Click [Allow once]{.btnchip .allow} and read what it does. You see once how the agent works.
+:::
+::: {.prose}
+[Tasks 2 to 5 · Auto]{.colhead}
+
+It works without routine questions. A background check stops what it judges risky, and tells you.
+:::
+:::
+
+::: {.prose}
+[Back to Manual when the work matters: confidential material, the only copy of a file, anything hard to undo.]{.note}
+:::
+
+::: {.notes}
+Clicking through every step teaches little after the first time, and the output is more than anyone can follow. Auto is in the mode selector under the prompt box, on all plans. The documentation says plainly that its check does not guarantee safety.
 :::
 
 ## AGENTS.md: standing instructions, read at the start of every session {#agents-md-slide}
@@ -408,10 +452,24 @@ We start with `read-pdf` and `decision-log`.
 Part 2, section 4. Examples: checking references, a referee report, turning a paper into slides, coding interview transcripts. AI is very good at a first draft of a skill.
 :::
 
-## Five tasks, in one session {.divider .center #tasks-divider}
+## Five tasks, in one session {.divider .center #tasks-divider background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
 
 ::: {.notes}
 Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen that session from the sidebar.
+:::
+
+## The question: do big events change when babies are born? {#question}
+
+::: {.prose}
+Newspapers love the baby boom nine months after a big match or a blackout. Researchers in sociology, demography, medicine and economics have checked it, and they don't all agree.
+
+**Six papers.** Four are about sport, and one of them, a review, covers studies of the World Cup.
+
+[In Part 3 the agent takes on a narrower version by itself: does the World Cup change the number of births? What you read today makes you its referee.]{.note}
+:::
+
+::: {.notes}
+Ask the room first: who has heard of a baby boom after a match? Most have. That is why the question works: everyone has a prior, and the papers don't all agree.
 :::
 
 ## From a pile of papers to a one-page memo, in five tasks {#tasks}
@@ -427,7 +485,23 @@ Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen tha
 [Prompts to copy: Part 2 on the course page.]{.source}
 
 ::: {.notes}
-The question for the hour: do big events change when babies are born? Six papers from four fields, four of them about sport. In Part 3 the agent takes on a narrower version by itself: the World Cup.
+One session for all five. Task 1 in Manual, then Auto.
+:::
+
+## Read the end of each answer, then do the check {#long-answers}
+
+::: {.prose}
+The agent's answers can run to pages, with lists of mistakes it found and fixed. You can't check all that, and you don't need to.
+
+Read the last lines: what it made, and where. Then do the check of the task, in the **It worked if** box.
+:::
+
+::: {.prompt}
+Tell me in five lines what you made and what I should check.
+:::
+
+::: {.notes}
+The starter AGENTS.md asks for a report of at most five lines at the end of each task. If answers are still long, this prompt fixes it.
 :::
 
 ## Task 2: check that each PDF is really a paper {#task-2}
@@ -451,7 +525,7 @@ Then check two yourself: open the PDF at the page given, and search for the quot
 :::
 
 ::: {.notes}
-The typical mistake is not a bad summary. It is a paraphrase in quotation marks, or a finding from the model's general knowledge. Page numbers and exact quotes make both easy to catch.
+The typical mistake is a paraphrase in quotation marks, or a finding from the model's general knowledge. Page numbers and exact quotes make both easy to catch.
 :::
 
 ## Task 4: ask the papers, and once ask what they cannot answer {#task-4}
@@ -496,7 +570,7 @@ If someone has a university Word template, they can add it: the agent copies its
 ::: {.prose}
 [Prompts to copy]{.colhead}
 
-[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html]{.url}
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html){.url}
 
 **Auto** mode from Task 2. Long answer? Read the last lines, then do the check.
 
@@ -551,7 +625,7 @@ Ten minutes. Where something went wrong, ask what would have caught it: a check 
 Assignments 3 and 4 need the project folder of Part 3, which we share after the demo.
 :::
 
-## It is your name on the work, not the agent's {#close .center}
+## Your name goes on the work {#close .center}
 
 ::: {.prose}
 [Which task in your own work would you hand over first, and how would you check it?]{.q}
@@ -561,7 +635,7 @@ Assignments 3 and 4 need the project folder of Part 3, which we share after the 
 Close on their question. Ask two or three people to answer it aloud.
 :::
 
-## Appendix {.divider .center visibility="uncounted"}
+## Appendix {.divider .center visibility="uncounted" background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
 
 ## What the starter AGENTS.md asks {#agents-md visibility="uncounted"}
 
@@ -571,6 +645,7 @@ Close on their question. Ask two or three people to answer it aloud.
 - Never change raw data, or a file I gave you.
 - Work from the files, not from memory. Quote word for word, with the page.
 - Keep a short progress note in `status.md`.
+- End each task with a report of at most five lines: what it made, what I should check.
 :::
 
 [The full file: Part 2, section 3. [Back](#agents-md-slide)]{.source}
@@ -586,3 +661,24 @@ Close on their question. Ask two or three people to answer it aloud.
 | An error I don't understand | *"Explain this error simply, then fix it."* |
 
 [More at the end of Part 2. [Back](#on-screen)]{.source}
+
+## Date stamp {#date-stamp visibility="uncounted"}
+
+::: {.prose}
+This version: 2026-12-02 (v1.0).
+
+Previous version: 2026-12-01, the first draft for class.
+
+Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
+:::
+
+<!--
+Document metadata:
+- Version: v1.0
+- Date: 2026-12-02
+- Based on: the first draft (2026-12-01)
+- Changes: standalone single-file deck; footer, slide numbers, menu, title rule and colour
+  section breaks from the course's other decks; opening and date stamp slides; slides on
+  permission modes, the question, and long answers.
+When you change the deck: bump the version in the footer (YAML), on this slide, and here.
+-->

@@ -247,7 +247,7 @@ It is one version among many, and we have not polished it. Note three things. Th
 
 ### If you want to go on
 
-- **Run it.** Make a new folder, copy `prompt_v2.md` and the `.claude` folder into it, and run the prompt. Then compare the new paper with the one we shared. Did the skills change the result, or only how well it is checked? This takes an afternoon and a good part of your usage limit.
+- **Run it.** Make a new folder, copy `prompt_v2.md` and the `.claude` folder into it, and run the prompt. Then compare the new paper with the one we shared. Did the skills change the result, or only how well it is checked? This takes an afternoon and a good part of your usage limit. No LaTeX on your computer? Ask for Word and PowerPoint instead ([how](after-the-course.qmd#no-latex)).
 - **Improve a skill.** The skills are short on purpose. Each one ends with ideas under *Develop it further*. Pick the skill that is closest to your own work, and add one check that your field needs.
 
 Both come back in [Part 5](after-the-course.qmd), where you run a project on a question of your own.

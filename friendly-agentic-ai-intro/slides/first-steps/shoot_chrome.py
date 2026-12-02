@@ -27,9 +27,8 @@ import sys
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# Inside the website project, Quarto writes the deck to _site/, not next to index.qmd.
-SITE_INDEX = os.path.normpath(os.path.join(HERE, "..", "..", "..", "_site", "friendly-agentic-ai-intro", "slides", "first-steps", "index.html"))
-INDEX = os.environ.get("DECK_HTML", SITE_INDEX if os.path.exists(SITE_INDEX) else os.path.join(HERE, "index.html"))
+# The deck is its own small project: Quarto writes index.html next to index.qmd.
+INDEX = os.environ.get("DECK_HTML", os.path.join(HERE, "index.html"))
 SHOTS = os.path.join(HERE, "_shots")
 CHROME = os.environ.get("CHROME", next((c for c in [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",

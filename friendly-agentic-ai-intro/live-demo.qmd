@@ -41,7 +41,7 @@ You don't have to: this part is a demo, and we share the folder it produces. If 
 2. Start a new session (**+ New**) and choose that folder.
 3. Switch to **Auto** mode and paste the prompt below.
 
-The run takes about an hour and can use up much of your usage limit, especially on Pro. The prompt asks for a PDF paper and PDF slides. These are usually made with LaTeX, a typesetting program that is probably not on your computer. The agent will ask to install it or offer another format, such as Word. Either is fine.
+The run takes about an hour and can use up much of your usage limit, especially on Pro. The prompt asks for a PDF paper and PDF slides. These are usually made with LaTeX, a typesetting program that is probably not on your computer. So add one line at the end: *"Write the paper and the slides in Markdown, and convert them to Word and PowerPoint. Do not use LaTeX."* To set up LaTeX later, see [Part 5](after-the-course.qmd#no-latex).
 :::
 
 ::: {.callout-note}

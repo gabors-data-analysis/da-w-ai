@@ -10,39 +10,43 @@ The course pages stay the reference: every prompt to copy is there.
 
 ## Order (numbers as in the screenshots; the title is 01)
 01 Title.
+02 These slides go with the course pages (link; about me).
 
 Overview, one slide per section
-02 Who it is for (the two reactions; one tool).
-03 What an agent is (chatbot against agent; a fast research assistant).
-04 What it can do, and its limits.
-05 Worried you will break something?
-06 What you need.
-07 What we have, and where (the seven parts, the starter files, the reading list).
-08 Ten words to start with (from the glossary).
+03 Who it is for (the two reactions; one tool).
+04 What an agent is (chatbot against agent; a fast research assistant).
+05 What it can do, and its limits.
+06 Worried you will break something?
+07 What you need.
+08 What we have, and where (the seven parts, the starter files, the reading list).
+09 Ten words to start with (from the glossary).
    (Room here for one or two more overview slides later.)
 
 Setup
-09 What we use: app, folder, Python, Typora.
-10 What should be done before class: the checklist.
+10 What we use: app, folder, Python, Typora.
+11 What should be done before class: the checklist.
 
 Part 2
-11 Divider.
-12 The workflow: a folder, a structure, a prompt, work you check.
-13 The folder structure.
-14 The prompt, then let it run: small steps now, one prompt in Part 3.
-15 You stay in charge: the four controls.
-16 The settings you control: folder, permissions, model, cost.
-17 AGENTS.md: concept and how the agent uses it.
-18 Skills: what, examples, three ways to get one.
-19 Divider: five tasks, one session.
-20 The five tasks.
-21 Task 2: check that each PDF is a paper.
-22 Task 3: agree the checks, check two quotes.
-23 Task 4: Argentina, then read the README.
-24 Task 5: the memo; does every claim carry a page?
-25 On screen during playtime.
-26 Debrief.
-27 After class: Part 4, Assignments.
-28 Closing question.
+12 Divider.
+13 The workflow: a folder, a structure, a prompt, work you check.
+14 The folder structure.
+15 The prompt, then let it run: small steps now, one prompt in Part 3.
+16 You stay in charge: the four controls.
+17 The settings you control: folder, permissions, model, cost.
+18 Permission modes: Manual for Task 1, then Auto.
+19 AGENTS.md: concept and how the agent uses it.
+20 Skills: what, examples, three ways to get one.
+21 Divider: five tasks, one session.
+22 The question, and its link to Part 3 (the World Cup).
+23 The five tasks.
+24 Long answers: read the end, then do the check.
+25 Task 2: check that each PDF is a paper.
+26 Task 3: agree the checks, check two quotes.
+27 Task 4: Argentina, then read the README.
+28 Task 5: the memo; does every claim carry a page?
+29 On screen during playtime.
+30 Debrief.
+31 After class: Part 4, Assignments.
+32 Closing question.
 
-Appendix: what the starter AGENTS.md asks; when something goes wrong.
+Appendix: what the starter AGENTS.md asks; when something goes wrong; date stamp.

@@ -1,0 +1,7 @@
+# This folder is its own small Quarto project, so the deck renders on its own,
+# outside the website, into one self-contained file: index.html.
+# Render from this folder:  quarto render index.qmd
+# The website does not render this folder (see the render list in the root _quarto.yml);
+# it copies the finished index.html (see resources in first-steps.qmd).
+project:
+  type: default
