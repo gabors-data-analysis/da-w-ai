@@ -1,0 +1,584 @@
+---
+title: "Agentic AI for Social Scientists"
+subtitle: "Overview, setup and first steps"
+author: "Friendly Introduction to Agentic AI · class slides"
+format:
+  revealjs:
+    theme: [default, theme/deck.scss]
+    width: 1280
+    height: 720
+    margin: 0.06
+    center: true
+    slide-number: c/t
+    show-slide-number: speaker
+    progress: true
+    transition: fade
+    transition-speed: fast
+    background-transition: none
+    hash: true
+    history: false
+    auto-stretch: false
+    menu: false
+    include-in-header: theme/fonts.html
+---
+
+## This course is for social scientists who have used a chatbot, not code {#who}
+
+<!--
+How to edit: every slide starts with "## Title". Write the title as a claim.
+Keep two to four short lines on a slide; what you want to say goes in the notes block.
+Never put a ### heading inside a slide (it breaks the slide); use [Text]{.ph}.
+Render from the repository root: quarto render friendly-agentic-ai-intro/slides/first-steps/index.qmd
+Present: S speaker view, F full screen, O overview, E print view.
+-->
+
+::: {.split .even .cols}
+::: {.prose}
+[*"This is for coders."*]{.colhead}
+
+It isn't. You give instructions in plain language, as to a research assistant. Even the setup is done by the agent.
+:::
+::: {.prose}
+[*"I don't need this."*]{.colhead}
+
+Maybe. Find out on your own material. You stay in charge, and you decide how much to delegate.
+:::
+:::
+
+::: {.prose}
+One tool: **Claude Code, in the Claude desktop app**. What you learn carries over to Codex and the others.
+:::
+
+::: {.notes}
+Overview, "Who is this course for?". Ask who has used ChatGPT or Claude in a browser, and for what. Most will say: to polish a text. That is the starting point. Seniority doesn't matter.
+:::
+
+## An agent is the same model, with folders, actions, a loop and tools {#agent}
+
+::: {.split .even .cols}
+::: {.prose}
+[A chatbot]{.colhead}
+
+You paste a text in and copy the answer out. It can't read your files, run a program, or save results. It answers from what it "remembers".
+:::
+::: {.prose}
+[An agent]{.colhead}
+
+It works in a folder you choose. It opens files, writes and runs code, saves results. It takes a step, looks at the result, and decides on the next one.
+:::
+:::
+
+::: {.prose}
+[Think of it as a very fast research assistant at your computer: well read, new to your project, and sometimes wrong with confidence.]{.note}
+:::
+
+::: {.notes}
+Overview, "What is an AI agent?". The loop is the difference: the survey.csv example on the page (age is called age_cat, some ages are "refused", it asks you). Your job shifts from doing each step to instructing and checking. Checking matters most.
+:::
+
+## It fits work with many files and many steps, and a result you can check {#uses}
+
+::: {.split .even}
+::: {.prose}
+[Good tasks]{.colhead}
+
+- Hundreds of scanned PDFs, turned into text and a data table
+- A Word draft, commented or edited as tracked changes
+- A review of a paper: numbers, references, argument
+- Data: download, clean, model, chart, describe
+- A prototype of an idea, to see if it is worth your time
+:::
+::: {.prose}
+[Its limits]{.colhead}
+
+- It makes mistakes in fluent, confident prose.
+- It doesn't know the judgment calls of your field.
+- What it reads goes to the company's servers.
+
+Each has a routine that handles it. Part 2 builds them in.
+:::
+:::
+
+::: {.notes}
+Overview, "What can it do for a social scientist?". Pick one task from the left that fits the room. Then the limits: they are the reason for the routines of Part 2, not a reason to stay away.
+:::
+
+## Nothing happens without your click {#worried}
+
+::: {.stats .two}
+::: {.stat}
+[Deny]{.k .c}
+[When in doubt, deny. Nothing bad follows.]{.l}
+:::
+::: {.stat}
+[One folder]{.k .c}
+[Your other files are outside it. Work on copies.]{.l}
+:::
+::: {.stat}
+[Stop]{.k .c}
+[The stop button interrupts it mid-step.]{.l}
+:::
+::: {.stat}
+[No surprise bill]{.k .c}
+[A fixed monthly price. At the limit it pauses.]{.l}
+:::
+:::
+
+::: {.notes}
+Overview, "Worried you will break something?". Also: you can ask before you allow ("What does this do? Can it be undone?"), and even the Python setup can be undone.
+:::
+
+## You need a paid plan, a computer, and permission to install {#need}
+
+::: {.stats}
+::: {.stat}
+[Claude Pro]{.k .a}
+[About \$20 a month, cancel any time. A university Team or Enterprise plan also works.]{.l}
+:::
+::: {.stat}
+[A computer]{.k .a}
+[Windows 10 or 11, macOS, or Linux (Ubuntu or Debian).]{.l}
+:::
+::: {.stat}
+[Installing]{.k .a}
+[A university laptop may need IT approval. Try first.]{.l}
+:::
+:::
+
+::: {.notes}
+Overview, "What do you need?". The free plan has no agent. ChatGPT Plus includes Codex, the closest alternative. Plans and prices: Step 1.1 of Setup.
+:::
+
+## Everything is on one site, in seven parts {#where}
+
+::: {.split .even}
+::: {.prose}
+[The course]{.colhead}
+
+1. Setup
+2. First steps
+3. A paper in 50 minutes
+4. Assignments
+5. After the course
+6. Go further
+7. AI in science
+:::
+::: {.prose}
+[Where things are]{.colhead}
+
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/]{.url}
+
+Prompts to copy: on each part's page.
+
+Starter files and skills: the `starter` folder on GitHub, linked from Part 2.
+
+The six papers: the reading list, in Part 2.
+:::
+:::
+
+::: {.notes}
+Show the site once, and the course map at the top of each page. Today: the overview, Setup (done at home), and Part 2. Part 3 is the live demo; Part 4 the homework.
+:::
+
+## Ten words to start with {#terms}
+
+| Word | Meaning |
+|---|---|
+| **Agent** | An AI model that reads files, runs code and saves results, in a loop |
+| **Prompt** | The instruction you type for the agent |
+| **Session** | One conversation with the agent. Each starts fresh |
+| **Permission mode** | How much the agent may do without asking you |
+| **Markdown (`.md`)** | Plain text with a few formatting symbols |
+| **Path** | The address of a file or folder on your computer |
+| **Script** | A text file of instructions the computer carries out |
+| **AGENTS.md** | Standing instructions the agent reads in every session |
+| **Skill** | A recipe file for one type of task |
+| **Environment** | In the app, *where* the agent works: this computer |
+
+[More in the glossary of the overview.]{.source}
+
+::: {.notes}
+Don't read the table. Point at three: session (it starts fresh, hence AGENTS.md), permission mode, and skill. The others come up as we go.
+:::
+
+## Setup: one app, one folder, Python, and a reader {#setup}
+
+::: {.stats .two}
+::: {.stat}
+[The app]{.k .f}
+[The Claude desktop app. The **Code** tab is the agent.]{.l}
+:::
+::: {.stat}
+[A folder]{.k .f}
+[`ai-projects/first-project`, best in Dropbox or OneDrive.]{.l}
+:::
+::: {.stat}
+[Python]{.k .f}
+[Set up by the agent. It uses Python as its tool.]{.l}
+:::
+::: {.stat}
+[Typora]{.k .f}
+[To read the Markdown files the agent writes.]{.l}
+:::
+:::
+
+::: {.notes}
+Part 1, about an hour at home. If the screen looks different from the page: the app changes often. Paste the page's address into the agent and ask.
+:::
+
+## Before class: five things should work {#before-class}
+
+::: {.claims}
+- The **Code** tab opens, and the environment says *This computer*.
+- `first-project` is open in it, in **Manual** mode.
+- `output/test_chart.png` exists: Python works.
+- Typora opens `.md` files.
+- Task 1 of Part 2 is done: `AGENTS.md` and two skills are in the folder.
+:::
+
+::: {.notes}
+Quick show of hands for each. Pair up anyone who is stuck with a neighbour whose setup works, and fix it during playtime.
+:::
+
+## Part 2 · First steps {.divider .center #part2}
+
+::: {.notes}
+First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. Then five tasks.
+:::
+
+## Every project: a folder, a structure, a prompt, and work you check {#workflow}
+
+::: {.stats}
+::: {.stat}
+[1]{.k}
+[**A folder** per project. The agent's desk.]{.l}
+:::
+::: {.stat}
+[2]{.k}
+[**A structure** inside it, the same every time.]{.l}
+:::
+::: {.stat}
+[3]{.k}
+[**A prompt**: what you want, from what, how to check.]{.l}
+:::
+:::
+
+::: {.prose}
+[4]{.num .primary-t} **Let it work, then check.** It works from the folder, not from memory.
+:::
+
+::: {.notes}
+Part 2, section 1. The last point is the one to keep: an answer you can trace to a page in the folder you can check; an answer from memory you can only believe.
+:::
+
+## The same folders in every project {#folders}
+
+| Folder | What goes in it |
+|---|---|
+| `data/raw/` | Data as it arrived. Never changed |
+| `data/clean/` | Data that the code prepared |
+| `docs/readings/` | The papers, as PDFs |
+| `docs/extracts/` | One short summary per paper |
+| `code/` | The scripts, numbered in the order they run |
+| `output/` | Charts and tables |
+| `docs/` | Notes, memos and drafts |
+| `paper/`, `slides/` | The paper and the deck, when a project ends in one |
+
+[The agent creates them from AGENTS.md, in Task 1.]{.source}
+
+::: {.notes}
+A clear structure helps the agent as much as it helps you. Nobody creates these by hand.
+:::
+
+## Write the prompt down, then let it run {#prompt}
+
+::: {.split .even .cols}
+::: {.prose}
+[In small steps]{.colhead}
+
+One task, a check, the next task. This is what we do today.
+:::
+::: {.prose}
+[All at once]{.colhead}
+
+One prompt in a file, `initial_prompt.md`, and the agent runs the whole project. That is Part 3.
+:::
+:::
+
+::: {.prose}
+A good prompt says what you want, what to use, what to deliver, and how to check.
+:::
+
+::: {.notes}
+Writing the prompt in a file means you can read it again and improve it. In the Assignments you rewrite the Part 3 prompt yourself.
+:::
+
+## You stay in charge with four controls {#controls}
+
+::: {.stats .two}
+::: {.stat}
+[Limits]{.k .c}
+[One folder, permission before it acts, your originals never changed.]{.l}
+:::
+::: {.stat}
+[Visibility]{.k .c}
+[Every changed file and every step can be seen.]{.l}
+:::
+::: {.stat}
+[Checks]{.k .c}
+[Agreed before the work, and a few done by hand.]{.l}
+:::
+::: {.stat}
+[The final say]{.k .c}
+[The agent does the mechanical part. You decide the content.]{.l}
+:::
+:::
+
+::: {.notes}
+Part 2, section 2. These are the habits of supervising a research assistant. Nothing here needs coding.
+:::
+
+## The settings you control: folder, permissions, model, cost {#settings}
+
+::: {.split .even}
+::: {.panel .actor-b}
+[Folder]{.ph}
+
+It asks before touching anything outside. Read the path before you allow.
+:::
+::: {.panel .actor-b}
+[Permissions]{.ph}
+
+[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Manual now; many move to Auto later.
+:::
+:::
+
+::: {.split .even}
+::: {.panel .actor-b}
+[Model]{.ph}
+
+The default is fine for today. Stronger models are slower.
+:::
+::: {.panel .actor-b}
+[Cost]{.ph}
+
+You pay with your usage limit, not per task. The small ring shows it.
+:::
+:::
+
+::: {.notes}
+Allow once sits behind the small arrow. Deny is always safe. Installing a program (Step 1.4) is the one time the agent works outside the folder. To see what it did: the Changes card. Model choice in detail: Setup, "Which model should you use?".
+:::
+
+## AGENTS.md: standing instructions, read at the start of every session {#agents-md-slide}
+
+::: {.prose}
+Each session starts from zero. `AGENTS.md` carries what the agent should always know: who you are, how you work, what it must never do.
+
+Ours says: plan first, never delete or change your originals, work from the files, quote word for word with the page, keep a note in `status.md`. [All of it](#agents-md).
+
+**When the agent makes the same mistake twice, add one line.**
+:::
+
+::: {.notes}
+Part 2, section 3. Open the file on GitHub and scroll through it. If you change it, start a new session so the agent reads the new version.
+:::
+
+## A skill is a recipe; take one, write one, or let the agent draft one {#skills}
+
+::: {.split .even}
+::: {.prose}
+[What it is]{.colhead}
+
+A short file, `SKILL.md`: a name, when to use it, the steps. The agent uses it when a task matches, or when you type `/` and its name.
+
+We start with `read-pdf` and `decision-log`.
+:::
+::: {.prose}
+[Where they come from]{.colhead}
+
+1. **Take** someone else's, and read it first.
+2. **Write** your own: a page of plain steps.
+3. **Let the agent draft one** after a routine worked. You finalize it.
+:::
+:::
+
+::: {.notes}
+Part 2, section 4. Examples: checking references, a referee report, turning a paper into slides, coding interview transcripts. AI is very good at a first draft of a skill.
+:::
+
+## Five tasks, in one session {.divider .center #tasks-divider}
+
+::: {.notes}
+Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen that session from the sidebar.
+:::
+
+## From a pile of papers to a one-page memo, in five tasks {#tasks}
+
+::: {.claims}
+- **Set up the project folder.** AGENTS.md, two skills, the folders. *(done at home)*
+- **Download the papers,** and check that each one is a paper.
+- **Make an extract of each,** with quotes and pages. Check two yourself.
+- **Ask the papers questions,** then read the README it writes.
+- **Write a one-page memo,** from the papers only.
+:::
+
+[Prompts to copy: Part 2 on the course page.]{.source}
+
+::: {.notes}
+The question for the hour: do big events change when babies are born? Six papers from four fields.
+:::
+
+## Task 2: check that each PDF is really a paper {#task-2}
+
+::: {.prose}
+The agent downloads the six papers and writes `SOURCES.md`: where each came from, when, under which licence.
+
+[When we built this pack, two "PDFs" were web pages. One asked to enable JavaScript, the other said *Oh no!*]{.note}
+:::
+
+::: {.notes}
+The second prompt on the page (three more papers found by the agent) is optional. Afterwards, open the Changes card: what did it create?
+:::
+
+## Task 3: agree the checks before the work {#task-3}
+
+::: {.prose}
+Switch to **Plan** mode first: the agent says how it will check its own extracts.
+
+Then check two yourself: open the PDF at the page given, and search for the quote. **Is it there, word for word?**
+:::
+
+::: {.notes}
+The typical mistake is not a bad summary. It is a paraphrase in quotation marks, or a finding from the model's general knowledge. Page numbers and exact quotes make both easy to catch.
+:::
+
+## Task 4: ask the papers, and once ask what they cannot answer {#task-4}
+
+::: {.prompt}
+What do these papers say about births in Argentina after the 2022 World Cup?
+:::
+
+::: {.prose}
+The right answer is **"not in the files"**. Then let it write `docs/readings/README.md`, and read it.
+:::
+
+::: {.notes}
+Don't tell them in advance what to expect. Collect what happened for the debrief.
+:::
+
+## Task 5: a one-page memo, from the papers only {#task-5}
+
+::: {.prose}
+The agent writes the memo for a colleague in another field, cites as (Author year, p. X), and converts it to Word.
+
+Read it in Typora. **Does every claim carry a page?**
+
+You review it properly, on paper, in Assignment 1.
+:::
+
+::: {.notes}
+If someone has a university Word template, they can add it: the agent copies its styles, not its text.
+:::
+
+## Five tasks, at your own pace {#on-screen}
+
+::: {.split .even}
+::: {.prose}
+[Tasks 2 to 5]{.colhead}
+
+2. Download, and check they are papers.
+3. Extracts. Check two quotes.
+4. Ask. Argentina. Read the README.
+5. A one-page memo.
+:::
+::: {.prose}
+[Prompts to copy]{.colhead}
+
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html]{.url}
+
+**Stuck?** Paste the page's address into your agent, and ask. Then ask us.
+
+[If something goes wrong](#troubleshooting)
+:::
+:::
+
+::: {.notes}
+Leave this slide on screen during playtime. Walk around. Collect stories for the debrief.
+:::
+
+## Debrief: what did your agent do? {#debrief}
+
+::: {.claims}
+- **Did all six downloads work?** Did anyone get a web page saved as a PDF?
+- **Did your two quotes check out?** Was any "quote" a paraphrase?
+- **What did it say about Argentina?** "Not in the files", or an answer from memory?
+- **How does your memo read?** Is there a claim without a page?
+:::
+
+::: {.notes}
+Ten minutes. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.
+:::
+
+## After class: four assignments {#assignments}
+
+::: {.stats .two}
+::: {.stat}
+[1]{.k .a}
+[**Review the memo on paper.** The agent sorts your comments and revises.]{.l}
+:::
+::: {.stat}
+[2]{.k .a}
+[**A first task with data.** For those who work with data.]{.l}
+:::
+::: {.stat}
+[3]{.k .a}
+[**Referee the World Cup paper** of Part 3.]{.l}
+:::
+::: {.stat}
+[4]{.k .a}
+[**Improve its prompt** with skills.]{.l}
+:::
+:::
+
+[Part 4 on the course page.]{.source}
+
+::: {.notes}
+Assignments 3 and 4 need the project folder of Part 3, which we share after the demo.
+:::
+
+## It is your name on the work, not the agent's {#close .center}
+
+::: {.prose}
+[Which task in your own work would you hand over first, and how would you check it?]{.q}
+:::
+
+::: {.notes}
+Close on their question. Ask two or three people to answer it aloud.
+:::
+
+## Appendix {.divider .center visibility="uncounted"}
+
+## What the starter AGENTS.md asks {#agents-md visibility="uncounted"}
+
+::: {.claims}
+- Plan before longer tasks. Do the smallest thing that answers the request.
+- Work only inside this folder. Never delete: move files to `_old/`.
+- Never change raw data, or a file I gave you.
+- Work from the files, not from memory. Quote word for word, with the page.
+- Keep a short progress note in `status.md`.
+:::
+
+[The full file: Part 2, section 3. [Back](#agents-md-slide)]{.source}
+
+## When something goes wrong {#troubleshooting visibility="uncounted"}
+
+| Problem | What to do |
+|---|---|
+| The skills don't show up when I type `/` | Start a new session. Skills load when a session starts |
+| A "PDF" won't open, or shows a web page | Use the backup copy, or download that paper in the browser |
+| A PDF comes out as nonsense | It is probably a scan. Tell the agent, and check it with extra care |
+| The agent keeps doing the wrong thing | Click stop, and say plainly what you want |
+| An error I don't understand | *"Explain this error simply, then fix it."* |
+
+[More at the end of Part 2. [Back](#on-screen)]{.source}

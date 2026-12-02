@@ -31,7 +31,7 @@ How an agent project works and how you stay in charge, then one small project, t
 
 ## What do we do in this part?
 
-This part has two halves. First we explain four things: how a project with an agent works, how you stay in charge, the standing instructions in `AGENTS.md`, and skills. Then you do one small project, in five numbered tasks.
+This part has two halves. First we explain four things: how a project with an agent works, how you stay in charge, the standing instructions in `AGENTS.md`, and skills. Then you do one small project, in five numbered tasks. For the class there are [slides](slides/first-steps/index.qmd), with this page as the reference.
 
 The project's question: **do big events change when babies are born?** Newspapers love the story of a baby boom nine months after a big match or a blackout. Researchers in sociology, demography, medicine and economics have checked it, and they don't all agree. We prepared six papers on this question. The agent collects them, makes an extract of each, answers your questions about them, and writes a one-page memo. Afterwards, in [Assignment 1](assignment.qmd#assignment-1), you review the memo the way you review a colleague's draft, with comments on a PDF, and the agent revises it.
 
