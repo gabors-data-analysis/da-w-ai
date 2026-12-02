@@ -20,7 +20,7 @@ First Steps
 :::
 
 ::: {.hero-subtitle}
-How an agent project works and how you stay in charge, then one small project, task by task: from a pile of papers to a reviewed memo
+How an agent project works and how you stay in charge, then one small project, task by task: from a pile of papers to a one-page memo
 :::
 ::::::
 :::::::
@@ -107,7 +107,7 @@ The default model is fine for this part. With a subscription you don't pay per t
 
 ### See what it did {#visibility}
 
-After the agent changes files, a **Changes** card shows the added and removed lines. Click it to see each changed file, as with tracked changes in Word. To see every file read and every command run, switch the **Transcript view** to **Verbose** (**Ctrl+O**). Or simply ask: *"List every file you created or changed in this session."*
+After the agent edits files, a **Changes** card shows the added and removed lines. Click it to see each changed file, as with tracked changes in Word. Files that the agent makes by running a command, such as a download, may not show up there. So the simplest check is to ask: *"List every file you created or changed in this session."* To see every file read and every command run, switch the **Transcript view** to **Verbose** (**Ctrl+O**).
 
 ### Agree the checks before the work {#checks}
 
@@ -252,7 +252,17 @@ Add them to docs/readings/SOURCES.md, marked "found by the agent". If you cannot
 
 Why the check that each file is really a PDF? When we prepared this pack, two of the downloads "succeeded" but saved a web page instead of a paper: one asked to enable JavaScript, the other said *Oh no!*. Both files were called `.pdf`. An agent that doesn't check would happily summarize them.
 
-Then [see what it did](#visibility): open the **Changes** card and look at the files it created.
+Then [see what it did](#visibility): ask it to list every file it created, and look in `docs/readings/` yourself.
+
+::: {.callout-warning}
+## Copyright: may you show a paper to an AI?
+
+A paper that is free to read can still come with limits on what you do with it. Look at `SOURCES.md`, where the agent recorded each licence. Four of our six papers are under CC BY, which allows copying and sharing with credit. The IZA discussion paper is free to read, with no licence stated. The BMJ paper by Montesinos et al. is free to read for personal use only.
+
+Letting an agent read a paper means sending its text to the company that runs the model. Whether "personal use" covers that is unclear. That the model has probably seen the paper in its training doesn't settle the question either.
+
+For your own work, check the licence before a paper goes into the folder. Open licences such as CC BY are the easy case. For papers you get through your library, the library's licence decides, and some publishers now say something explicit about AI tools, so ask your librarian. When in doubt, work from what you may share: the abstract, your own notes, or an open version of the paper.
+:::
 
 ## [3]{.step-no} Make an extract of each paper {#task-3}
 
@@ -337,12 +347,13 @@ Right-click a Word file and open it with Notepad (on Windows). What you see is u
 
 ## Debrief {#debrief}
 
-Ten minutes, together. Four questions.
+Ten minutes, together. Five questions.
 
 1. **Did all six downloads work?** Did anyone's agent save a web page as a PDF, and did it notice?
 2. **Did your two quotes check out?** Was any "quote" a paraphrase, or on another page?
 3. **What did the agent say about Argentina?** Did it say "not in the files", or did it answer from memory?
 4. **How does your memo read?** Is there a claim without a page?
+5. **Was it all right to let the agent read all six papers?** One is for personal use only. What do the licences in your own field allow?
 
 ## Troubleshooting
 

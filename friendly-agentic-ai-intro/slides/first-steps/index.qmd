@@ -514,6 +514,7 @@ Leave this slide on screen during playtime. Walk around. Collect stories for the
 - **Did your two quotes check out?** Was any "quote" a paraphrase?
 - **What did it say about Argentina?** "Not in the files", or an answer from memory?
 - **How does your memo read?** Is there a claim without a page?
+- **Was it all right to let it read all six papers?** One is for personal use only.
 :::
 
 ::: {.notes}
