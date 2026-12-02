@@ -322,7 +322,7 @@ A few links that peek into the future of social science fields: economics, polit
 - **Prompt:** the instruction you type for the agent. In this course, prompts to copy come in boxes.
 - **Session:** one conversation with the agent. Each session starts fresh.
 - **Context window:** what the model can see at once. Long sessions fill it up, and quality drops.
-- **Permission mode:** how much the agent may do without asking you. We start with *Manual*: it asks every time. Later many people use *Auto*.
+- **Permission mode:** how much the agent may do without asking you. We start with *Manual*: it asks every time. Once you have seen how it works, we switch to *Auto*.
 - **Markdown (`.md`):** plain text with a few formatting symbols. It is the common language of people and agents.
 - **Path:** the address of a file or folder on your computer, such as `C:\Users\anna\Documents\ai-projects`.
 - **Script:** a text file of instructions that the computer carries out, one after the other. The agent writes scripts in Python or R.

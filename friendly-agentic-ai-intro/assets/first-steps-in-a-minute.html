@@ -41,7 +41,7 @@
 <body>
 <div class="film">
 <svg id="stage" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img"
-     aria-label="An animation of the six steps of Part 2: set the ground rules, collect the papers, make an extract of each, ask them questions, write and review a memo, and a first task with data.">
+     aria-label="An animation of the five tasks of Part 2: set up the project folder, download the papers, make an extract of each, ask them questions, and write a one-page memo.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
       <stop offset="0" stop-color="#1c3331"/><stop offset=".7" stop-color="#15120f"/>
@@ -79,7 +79,7 @@
 
   <!-- 1: ground rules -->
   <g id="s1">
-    <text x="64" y="128" class="title">2.1&#160;&#160;SET THE GROUND RULES</text>
+    <text x="64" y="128" class="title">TASK 1&#160;&#160;SET UP THE PROJECT FOLDER</text>
     <g id="s1card">
       <rect x="150" y="184" width="470" height="368" rx="14" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
       <text x="178" y="230" class="mono b" style="font-size:24px;fill:#1f1b16">AGENTS.md</text>
@@ -94,13 +94,13 @@
     <text id="s1sk" x="938" y="392" class="cream" text-anchor="middle" style="font-size:21px">Two skills: recipes for one kind of task</text>
     <g id="s1c0"><rect x="728" y="414" width="190" height="54" rx="27" fill="#f2a51c"/><text x="823" y="448" text-anchor="middle" style="font-size:21px;font-weight:700;fill:#15120f">read-pdf</text></g>
     <g id="s1c1"><rect x="938" y="414" width="212" height="54" rx="27" fill="#f2a51c"/><text x="1044" y="448" text-anchor="middle" style="font-size:21px;font-weight:700;fill:#15120f">decision-log</text></g>
-    <text x="640" y="596" class="cap">Write down once what the agent should always know.</text>
-    <text x="640" y="632" class="cap">It reads the file at the start of every session.</text>
+    <text x="640" y="596" class="cap">The agent sets up the folders, the rules and two skills.</text>
+    <text x="640" y="632" class="cap">It reads AGENTS.md at the start of every session.</text>
   </g>
 
   <!-- 2: collect the papers -->
   <g id="s2">
-    <text x="64" y="128" class="title">2.2&#160;&#160;COLLECT THE PAPERS</text>
+    <text x="64" y="128" class="title">TASK 2&#160;&#160;DOWNLOAD THE PAPERS</text>
     <g id="s2desk">
       <rect x="420" y="204" width="440" height="316" rx="18" fill="#fbf3d6" fill-opacity=".08" stroke="#f2a51c" stroke-width="4" stroke-dasharray="14 10"/>
       <rect x="444" y="180" width="216" height="46" rx="10" fill="#f2a51c"/>
@@ -127,7 +127,7 @@
 
   <!-- 3: extracts -->
   <g id="s3">
-    <text x="64" y="128" class="title">2.3&#160;&#160;MAKE AN EXTRACT OF EACH PAPER</text>
+    <text x="64" y="128" class="title">TASK 3&#160;&#160;MAKE AN EXTRACT OF EACH PAPER</text>
     <g id="s3page">
       <rect x="150" y="184" width="380" height="368" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
       <rect x="180" y="212" width="220" height="14" rx="3" fill="#1f1b16"/>
@@ -168,7 +168,7 @@
 
   <!-- 4: ask the papers -->
   <g id="s4">
-    <text x="64" y="128" class="title">2.4&#160;&#160;ASK THE PAPERS QUESTIONS</text>
+    <text x="64" y="128" class="title">TASK 4&#160;&#160;ASK THE PAPERS QUESTIONS</text>
     <rect x="200" y="178" width="880" height="376" rx="18" fill="#15120f" stroke="#f2a51c" stroke-opacity=".5"/>
     <rect x="212" y="190" width="856" height="352" rx="10" fill="#fbf3d6"/>
     <g id="s4q1">
@@ -195,75 +195,39 @@
     <text x="640" y="632" class="cap">not from what the model remembers.</text>
   </g>
 
-  <!-- 5: write, review, revise -->
+  <!-- 5: write a one-page memo -->
   <g id="s5">
-    <text x="64" y="128" class="title">2.5&#160;&#160;WRITE, REVIEW, REVISE</text>
+    <text x="64" y="128" class="title">TASK 5&#160;&#160;WRITE A ONE-PAGE MEMO</text>
     <g id="s5a">
-      <rect x="130" y="190" width="280" height="290" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
-      <rect x="154" y="216" width="140" height="14" rx="3" fill="#1f1b16"/>
-      <use href="#bot" transform="translate(336 196) scale(.62)"/>
-      <text x="270" y="518" class="lab">The agent drafts</text>
-      <text x="270" y="546" class="file">memo.docx</text>
+      <rect x="250" y="184" width="400" height="360" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
+      <text x="280" y="226" class="mono b" style="font-size:22px;fill:#1f1b16">memo.md</text>
+      <use href="#bot" transform="translate(568 194) scale(.62)"/>
     </g>
-    <g id="s5ar1" stroke="#f2a51c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <line x1="424" y1="440" x2="484" y2="440"/><path d="M470 426 L486 440 L470 454"/>
+    <g id="s5cites"></g>
+    <g id="s5chk">
+      <rect x="730" y="236" width="400" height="236" rx="12" fill="#1f1b16" stroke="#f6e9c6" stroke-opacity=".4"/>
+      <use id="s5okt" href="#tick" x="762" y="276" stroke="#f2a51c"/>
+      <g class="cream" style="font-size:24px"><text x="796" y="294">Does every claim</text><text x="796" y="326">carry a page?</text></g>
+      <g id="s5next" style="font-size:20px">
+        <text x="762" y="400" class="cream" style="opacity:.8">Your review, on paper:</text>
+        <text x="762" y="432" style="font-weight:700;fill:#f2a51c">Assignment 1</text>
+      </g>
     </g>
-    <g id="s5b">
-      <rect x="500" y="190" width="280" height="290" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
-      <rect x="524" y="216" width="140" height="14" rx="3" fill="#1f1b16"/>
-      <rect id="s5h0" x="518" y="297" width="244" height="24" rx="4" fill="#f2a51c" fill-opacity=".6"/>
-      <rect id="s5h1" x="518" y="375" width="244" height="24" rx="4" fill="#f2a51c" fill-opacity=".6"/>
-      <text x="640" y="518" class="lab">You comment</text>
-      <text x="640" y="546" class="file">memo_reviewed.pdf</text>
-    </g>
-    <g id="s5bub0"><rect x="704" y="250" width="110" height="36" rx="9" fill="#c8431c"/><text x="759" y="274" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#fff">clumsy</text></g>
-    <g id="s5bub1"><rect x="704" y="328" width="110" height="36" rx="9" fill="#c8431c"/><text x="759" y="352" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#fff">source?</text></g>
-    <g id="s5ar2" stroke="#f2a51c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <line x1="794" y1="440" x2="854" y2="440"/><path d="M840 426 L856 440 L840 454"/>
-    </g>
-    <g id="s5c">
-      <rect x="870" y="190" width="280" height="290" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
-      <rect x="894" y="216" width="140" height="14" rx="3" fill="#1f1b16"/>
-      <use href="#bot" transform="translate(1076 196) scale(.62)"/>
-      <text x="1010" y="518" class="lab">The agent revises</text>
-      <text x="1010" y="546" class="file">memo_v2.docx</text>
-    </g>
-    <text x="640" y="596" class="cap">You comment on the PDF, as on a colleague's draft.</text>
-    <text x="640" y="632" class="cap">The agent fixes the language, and asks you about the content.</text>
+    <text x="640" y="596" class="cap">The agent writes a one-page memo, from the papers only.</text>
+    <text x="640" y="632" class="cap">You check that every claim carries a page.</text>
   </g>
 
-  <!-- 6: data -->
+  <!-- 6: staying in charge -->
   <g id="s6">
-    <text x="64" y="128" class="title">2.6&#160;&#160;A FIRST TASK WITH DATA</text>
-    <g id="s6chart">
-      <rect x="150" y="188" width="440" height="350" rx="12" fill="#fbf3d6" stroke="#15120f" stroke-width="3"/>
-      <line x1="204" y1="216" x2="204" y2="486" stroke="#1f1b16" stroke-width="2"/><line x1="204" y1="486" x2="562" y2="486" stroke="#1f1b16" stroke-width="2"/>
-      <text x="383" y="518" text-anchor="middle" class="soft" style="font-size:17px">women who work</text>
-      <text x="180" y="351" text-anchor="middle" class="soft" style="font-size:17px" transform="rotate(-90 180 351)">seats in parliament</text>
-      <g id="s6dots" fill="#1b7f7a"></g>
-    </g>
-    <g id="s6dec">
-      <rect x="690" y="188" width="440" height="350" rx="12" fill="#1f1b16" stroke="#f6e9c6" stroke-opacity=".4"/>
-      <text x="718" y="234" class="mono cream b" style="font-size:22px">DECISIONS.md</text>
-      <g id="s6r0"><text x="718" y="290" class="cream" style="font-size:20px">Which measure of participation?</text><rect x="718" y="302" width="128" height="26" rx="13" fill="#f2a51c"/><text x="782" y="320" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#15120f">needs review</text></g>
-      <g id="s6r1"><text x="718" y="372" class="cream" style="font-size:20px">Countries with no 2023 data?</text><rect x="718" y="384" width="128" height="26" rx="13" fill="#f2a51c"/><text x="782" y="402" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#15120f">needs review</text></g>
-      <g id="s6r2"><text x="718" y="454" class="cream" style="font-size:20px">Which countries get a label?</text><rect x="718" y="466" width="128" height="26" rx="13" fill="#f2a51c"/><text x="782" y="484" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#15120f">needs review</text></g>
-    </g>
-    <text x="640" y="596" class="cap">The agent makes choices you didn't know existed.</text>
-    <text x="640" y="632" class="cap">It writes them down. Read them before you trust the result.</text>
-  </g>
-
-  <!-- 7: staying in charge -->
-  <g id="s7">
     <text x="640" y="206" text-anchor="middle" class="title" style="font-size:68px">YOU STAY IN CHARGE</text>
-    <use id="s7bot" href="#bot" transform="translate(176 292) scale(1.9)"/>
+    <use id="s6bot" href="#bot" transform="translate(176 292) scale(1.9)"/>
     <g class="cream" style="font-size:27px">
-      <g id="s7r0"><use id="s7t0" href="#tick" x="432" y="268" stroke="#f2a51c"/><text x="474" y="287"><tspan class="b">Limits:</tspan> one folder, and it asks first</text></g>
-      <g id="s7r1"><use id="s7t1" href="#tick" x="432" y="322" stroke="#f2a51c"/><text x="474" y="341"><tspan class="b">Visibility:</tspan> you see what it changed</text></g>
-      <g id="s7r2"><use id="s7t2" href="#tick" x="432" y="376" stroke="#f2a51c"/><text x="474" y="395"><tspan class="b">Checks:</tspan> agreed before the work</text></g>
-      <g id="s7r3"><use id="s7t3" href="#tick" x="432" y="430" stroke="#f2a51c"/><text x="474" y="449"><tspan class="b">The final say:</tspan> yours</text></g>
+      <g id="s6r0"><use id="s6t0" href="#tick" x="432" y="268" stroke="#f2a51c"/><text x="474" y="287"><tspan class="b">Limits:</tspan> one folder, and it asks first</text></g>
+      <g id="s6r1"><use id="s6t1" href="#tick" x="432" y="322" stroke="#f2a51c"/><text x="474" y="341"><tspan class="b">Visibility:</tspan> you see what it changed</text></g>
+      <g id="s6r2"><use id="s6t2" href="#tick" x="432" y="376" stroke="#f2a51c"/><text x="474" y="395"><tspan class="b">Checks:</tspan> agreed before the work</text></g>
+      <g id="s6r3"><use id="s6t3" href="#tick" x="432" y="430" stroke="#f2a51c"/><text x="474" y="449"><tspan class="b">The final say:</tspan> yours</text></g>
     </g>
-    <g id="s7cta">
+    <g id="s6cta">
       <rect x="400" y="500" width="480" height="62" rx="10" fill="#f2a51c"/>
       <text x="640" y="540" text-anchor="middle" style="font-size:25px;font-weight:700;fill:#15120f">Next: Part 3 · A Paper in 50 Minutes</text>
     </g>
@@ -271,21 +235,21 @@
 
   <!-- where we are: one dot per step -->
   <g id="dots" stroke="#f2a51c" stroke-width="2">
-    <circle id="d1" cx="540" cy="676" r="7"/><circle id="d2" cx="580" cy="676" r="7"/><circle id="d3" cx="620" cy="676" r="7"/><circle id="d4" cx="660" cy="676" r="7"/><circle id="d5" cx="700" cy="676" r="7"/><circle id="d6" cx="740" cy="676" r="7"/>
+    <circle id="d1" cx="560" cy="676" r="7"/><circle id="d2" cx="600" cy="676" r="7"/><circle id="d3" cx="640" cy="676" r="7"/><circle id="d4" cx="680" cy="676" r="7"/><circle id="d5" cx="720" cy="676" r="7"/>
   </g>
 </svg>
 <div class="bar">
   <button id="play" type="button">Play</button>
-  <input id="scrub" type="range" min="0" max="72" step="0.05" value="0" aria-label="Position in the animation">
-  <span id="time">0:00 / 1:12</span>
+  <input id="scrub" type="range" min="0" max="62" step="0.05" value="0" aria-label="Position in the animation">
+  <span id="time">0:00 / 1:02</span>
 </div>
-<button id="big" class="big" type="button">▶ Play · 70 seconds</button>
+<button id="big" class="big" type="button">▶ Play · 60 seconds</button>
 </div>
 
 <script>
 (function () {
-  const D = 72;                                   // length in seconds
-  const SCENES = [[0, 4.5], [4.5, 13.5], [13.5, 23], [23, 33], [33, 45], [45, 57], [57, 64.5], [64.5, 72]];
+  const D = 62;                                   // length in seconds
+  const SCENES = [[0, 4.5], [4.5, 13.5], [13.5, 23], [23, 33], [33, 45], [45, 55], [55, 62]];
   const NS = 'http://www.w3.org/2000/svg';
   const $ = id => document.getElementById(id);
   const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
@@ -306,13 +270,16 @@
     widths.forEach((w, i) => mk('rect', { x, y: y0 + i * step, width: w, height: 8, rx: 4, fill: fill || '#b9b2a2' }, parent));
   }
   lines($('s3page'), 180, 256, 30, [320, 300, 320, 280, 320, 310, 320, 260, 300]);
-  const MEMO = [232, 220, 232, 200, 232, 226, 180];
-  lines($('s5a'), 154, 254, 26, MEMO);
-  lines($('s5b'), 524, 254, 26, MEMO);
-  lines($('s5c'), 894, 254, 26, MEMO);
-  // in the revised memo, the two lines that changed
-  mk('rect', { id: 's5g0', x: 894, y: 306, width: 232, height: 8, rx: 4, fill: '#1b7f7a' }, $('s5c'));
-  mk('rect', { id: 's5g1', x: 894, y: 384, width: 214, height: 8, rx: 4, fill: '#1b7f7a' }, $('s5c'));
+  const MEMO = [250, 320, 300, 240, 290, 330, 230, 320, 280];
+  lines($('s5a'), 280, 256, 30, MEMO);
+  // a page number at the end of three claims
+  [[0, 'p. 9'], [3, 'p. 630'], [6, 'p. 7']].forEach(([row, label], k) => {
+    const g = mk('g', { id: 's5c' + k }, $('s5cites'));
+    const x = 280 + MEMO[row] + 10, y = 256 + row * 30 - 8;
+    mk('rect', { x, y, width: 66, height: 24, rx: 12, fill: '#dcefed' }, g);
+    const tx = mk('text', { x: x + 33, y: y + 17, 'text-anchor': 'middle', style: 'font-size:14px;font-weight:700;fill:#14615d' }, g);
+    tx.textContent = label;
+  });
 
   // six papers in the folder; the fifth first arrives as a web page
   const SLOTS = [];
@@ -332,9 +299,6 @@
       const t2 = mk('text', { x: 42, y: 72, 'text-anchor': 'middle', style: 'font-size:17px;font-weight:700;fill:#fff' }, bad); t2.textContent = 'page?';
     }
   }
-  // a loose cloud of countries: an association, not a line
-  const CLOUD = [[232, 430], [250, 376], [272, 452], [300, 348], [322, 440], [346, 300], [362, 402], [390, 330], [412, 420], [434, 288], [456, 372], [482, 262], [506, 342], [532, 300]];
-  CLOUD.forEach(([cx, cy], i) => mk('circle', { id: 's6d' + i, cx, cy, r: 8 }, $('s6dots')));
 
   function render(t) {
     // scenes fade in and out one after the other
@@ -350,8 +314,8 @@
     op('hdr', p(t, 4.5, 5.1));
     op('dots', p(t, 4.5, 5.1));
     let cur = SCENES.findIndex(([a, b]) => t >= a && t < b);
-    if (cur < 0) cur = 7;
-    for (let i = 1; i <= 6; i++) $('d' + i).setAttribute('fill', i <= cur ? '#f2a51c' : 'none');
+    if (cur < 0) cur = 6;
+    for (let i = 1; i <= 5; i++) $('d' + i).setAttribute('fill', i <= cur ? '#f2a51c' : 'none');
 
     // 1: the rules appear one by one, then the two skills
     op('s1card', p(t, 4.9, 5.6));
@@ -398,35 +362,23 @@
     $('s4type2').textContent = Q2.slice(0, Math.round(lin(t, 38.6, 41) * Q2.length));
     op('s4a2', p(t, 41.8, 42.5));
 
-    // 5: draft, comments, revision
+    // 5: the memo is drafted, three claims get their page, then the check
     op('s5a', p(t, 45.4, 46.1));
-    op('s5ar1', p(t, 47.2, 47.7));
-    op('s5b', p(t, 47.5, 48.2));
-    op('s5h0', p(t, 48.8, 49.2));
-    const b0 = p(t, 49, 49.5); op('s5bub0', b0); pop('s5bub0', 759, 268, .6 + .4 * b0);
-    op('s5h1', p(t, 49.8, 50.2));
-    const b1 = p(t, 50, 50.5); op('s5bub1', b1); pop('s5bub1', 759, 346, .6 + .4 * b1);
-    op('s5ar2', p(t, 51.4, 51.9));
-    op('s5c', p(t, 51.7, 52.4));
-    op('s5g0', p(t, 53, 53.5));
-    op('s5g1', p(t, 53.6, 54.1));
-
-    // 6: a chart, and the choices behind it
-    op('s6chart', p(t, 57.4, 58.1));
-    CLOUD.forEach(([cx, cy], i) => {
-      const v = p(t, 58.3 + i * .12, 58.7 + i * .12);
-      op('s6d' + i, v); $('s6d' + i).setAttribute('r', 8 * v);
-    });
-    op('s6dec', p(t, 59.6, 60.3));
-    for (let i = 0; i < 3; i++) op('s6r' + i, p(t, 60.5 + i * .7, 61 + i * .7));
-
-    // 7: the four controls
-    op('s7bot', p(t, 65, 65.8));
-    for (let i = 0; i < 4; i++) {
-      op('s7r' + i, p(t, 65.3 + i * .7, 65.8 + i * .7));
-      tick('s7t' + i, p(t, 65.7 + i * .7, 66.1 + i * .7));
+    for (let k = 0; k < 3; k++) {
+      const v = p(t, 47 + k * .6, 47.4 + k * .6);
+      op('s5c' + k, v);
     }
-    op('s7cta', p(t, 68.6, 69.4));
+    op('s5chk', p(t, 49.4, 50.1));
+    tick('s5okt', p(t, 50.4, 50.8));
+    op('s5next', p(t, 51.6, 52.3));
+
+    // 6: the four controls
+    op('s6bot', p(t, 55.5, 56.3));
+    for (let i = 0; i < 4; i++) {
+      op('s6r' + i, p(t, 55.8 + i * .7, 56.3 + i * .7));
+      tick('s6t' + i, p(t, 56.2 + i * .7, 56.6 + i * .7));
+    }
+    op('s6cta', p(t, 59.1, 59.9));
   }
 
   // ---- clock and controls ----

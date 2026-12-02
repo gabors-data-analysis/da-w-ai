@@ -33,7 +33,7 @@ How an agent project works and how you stay in charge, then one small project, t
 
 This part has two halves. First we explain four things: how a project with an agent works, how you stay in charge, the standing instructions in `AGENTS.md`, and skills. Then you do one small project, in five numbered tasks. For the class there are [slides](slides/first-steps/index.qmd), with this page as the reference.
 
-The project's question: **do big events change when babies are born?** Newspapers love the story of a baby boom nine months after a big match or a blackout. Researchers in sociology, demography, medicine and economics have checked it, and they don't all agree. We prepared six papers on this question. The agent collects them, makes an extract of each, answers your questions about them, and writes a one-page memo. Afterwards, in [Assignment 1](assignment.qmd#assignment-1), you review the memo the way you review a colleague's draft, with comments on a PDF, and the agent revises it.
+The project's question: **do big events change when babies are born?** Newspapers love the story of a baby boom nine months after a big match or a blackout. Researchers in sociology, demography, medicine and economics have checked it, and they don't all agree. We prepared six papers on this question. Four are about sport, and one of them, a review, covers studies of the World Cup. In Part 3 the agent takes on a narrower version by itself: does the World Cup change the number of births? What you read here prepares you to judge its answer. The agent collects them, makes an extract of each, answers your questions about them, and writes a one-page memo. Afterwards, in [Assignment 1](assignment.qmd#assignment-1), you review the memo the way you review a colleague's draft, with comments on a PDF, and the agent revises it.
 
 ::: {.film}
 ```{=html}
@@ -97,9 +97,9 @@ In Manual mode the agent asks before it touches anything outside the project fol
 
 ### Permissions: who clicks {#permissions}
 
-When the agent wants to change a file or run a command, you click **Deny**, **Always allow** or **Allow once** (behind the small arrow). Use **Allow once** in this course. **Deny** is always safe.
+In **Manual** mode, when the agent wants to change a file or run a command, you click **Deny**, **Always allow** or **Allow once** (behind the small arrow). **Deny** is always safe.
 
-Stay in **Manual** mode for the first week. After that, the choice is yours ([Step 1.3](setup.qmd#step-1-3)). **Accept edits** lets the agent change files in the project folder without asking. **Auto** works without routine questions, while a background check stops what it judges risky; many experienced users work in Auto most of the time. Go back to Manual when the work matters.
+Do Task 1 in Manual and click **Allow once** for each step. You see once how the agent works: it explains a step, asks, and waits. From Task 2 on, switch to **Auto** in the mode selector under the prompt box. Clicking through every step teaches you little after the first time. Auto works without routine questions, while a background check stops what it judges risky and tells you when it does. Many experienced users work in Auto most of the time. Go back to Manual when the work matters: confidential material, the only copy of a file, anything hard to undo ([Step 1.3](setup.qmd#step-1-3)).
 
 ### Which model, and what it costs {#model-cost}
 
@@ -180,7 +180,13 @@ You install `AGENTS.md` and the two skills in [Task 1](#task-1). Both are plain 
 
 ## The tasks {#tasks}
 
-Five tasks, in order. Do them in one session, so the agent knows what it did in the earlier tasks. In class, Task 1 is done at home and Tasks 2 to 5 during playtime: reopen the session of Task 1 from the sidebar. If you get stuck, ask your agent first, then us.
+Five tasks, in order. Do them in one session, so the agent knows what it did in the earlier tasks. In class, Task 1 is done at home and Tasks 2 to 5 during playtime: reopen the session of Task 1 from the sidebar. Task 1 runs in **Manual** mode, the others in **Auto** ([why](#permissions)). If you get stuck, ask your agent first, then us.
+
+::: {.callout-tip}
+## Long answers: read the end, then do the check
+
+The agent's answers can run to pages. Some list the mistakes it made along the way and how it fixed them. You can't check all that, and you don't need to. Read the last few lines: what it made, and where. Then do the check in the **It worked if** box under the task. That check is the part that counts. If an answer is still too long, say so: *"Tell me in five lines what you made and what I should check."*
+:::
 
 ::: {.callout-note}
 ## All files for this part
@@ -277,7 +283,7 @@ Before you start, tell me how you will check your own extracts.
 ```
 :::
 
-Read the plan. A good answer includes at least this: every quote is searched for, word for word, in the extracted text, and every page number is checked. If the plan doesn't say so, ask for it. Then switch back to **Manual** and let it go ahead.
+Read the plan. A good answer includes at least this: every quote is searched for, word for word, in the extracted text, and every page number is checked. If the plan doesn't say so, ask for it. Then switch back to **Auto** and let it go ahead.
 
 Then check it yourself. Open `docs/extracts/overview.md` in Typora.
 
@@ -370,7 +376,7 @@ More setup problems: [Part 1](setup.qmd#troubleshooting). Unfamiliar terms: the 
 
 ## What comes next?
 
-So far we went step by step, one task at a time. In Part 3 we do the opposite: we give the agent a single prompt and watch it write a whole paper. Its question is close to yours from this part: does the World Cup change the number of births? The agent was told to ignore the literature. You have just read it, which makes you a well-prepared referee.
+So far we went step by step, one task at a time. In Part 3 we do the opposite: we give the agent a single prompt and watch it write a whole paper. Its question is a narrower version of yours: does the World Cup change the number of births? The agent was told to ignore the literature. You have read part of it: four of your six papers are about sport, and the review by Masukume and coauthors covers World Cup studies. That makes you a well-prepared referee.
 
 ::: {.next-part}
 [Continue with Part 3: A Paper in 50 Minutes →](live-demo.qmd)

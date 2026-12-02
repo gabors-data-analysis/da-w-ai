@@ -226,13 +226,14 @@ Don't read the table. Point at three: session (it starts fresh, hence AGENTS.md)
 Part 1, about an hour at home. If the screen looks different from the page: the app changes often. Paste the page's address into the agent and ask.
 :::
 
-## Before class: five things should work {#before-class}
+## Before class: six things should work {#before-class}
 
 ::: {.claims}
 - The **Code** tab opens, and the environment says *This computer*.
 - `first-project` is open in it, in **Manual** mode.
 - `output/test_chart.png` exists: Python works.
 - Typora opens `.md` files.
+- Training is switched off: Settings, Privacy.
 - Task 1 of Part 2 is done: `AGENTS.md` and two skills are in the folder.
 :::
 
@@ -349,7 +350,7 @@ It asks before touching anything outside. Read the path before you allow.
 ::: {.panel .actor-b}
 [Permissions]{.ph}
 
-[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Manual now; many move to Auto later.
+[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Manual for Task 1, to see each step once. Then Auto.
 :::
 :::
 
@@ -426,7 +427,7 @@ Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen tha
 [Prompts to copy: Part 2 on the course page.]{.source}
 
 ::: {.notes}
-The question for the hour: do big events change when babies are born? Six papers from four fields.
+The question for the hour: do big events change when babies are born? Six papers from four fields, four of them about sport. In Part 3 the agent takes on a narrower version by itself: the World Cup.
 :::
 
 ## Task 2: check that each PDF is really a paper {#task-2}
@@ -496,6 +497,8 @@ If someone has a university Word template, they can add it: the agent copies its
 [Prompts to copy]{.colhead}
 
 [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html]{.url}
+
+**Auto** mode from Task 2. Long answer? Read the last lines, then do the check.
 
 **Stuck?** Paste the page's address into your agent, and ask. Then ask us.
 

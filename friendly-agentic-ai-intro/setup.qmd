@@ -76,7 +76,7 @@ The free Claude plan has no agent. For this course you need **Claude Pro**: \$20
 
 - **Usage limits.** Every plan has a limit that resets every five hours, and a weekly one. Long sessions, large files and the strongest models use it up faster. When you hit it, you wait until it resets. Pro is enough for this course and for light regular use.
 - **More usage.** **Max** (\$100 a month) gives five times the usage of Pro, and **Ultra** (\$200) more still. Move up only when you keep hitting the limit.
-- **Through your university.** Ask whether it has a Claude **Team** or **Enterprise** plan. These include the agent, and conversations on them are not used to train models. On Pro and Max, training is a setting you choose in your account's privacy settings.
+- **Through your university.** Ask whether it has a Claude **Team** or **Enterprise** plan. These include the agent, and conversations on them are not used to train models. On Pro and Max, training is a setting you choose: switch it off (see the box below).
 - **The alternatives** cost about the same: ChatGPT Plus (\$20) includes OpenAI's Codex, and Google AI Pro (about \$20) raises the limits of Antigravity, which also has a free tier. See the box below.
 :::
 
@@ -100,6 +100,18 @@ On another distribution, use the terminal version of Claude Code: [install guide
 :::
 
 **Then open the Code tab.** Its place has moved between versions of the app: look at the top of the window, or at the top of the left sidebar. If it asks you to upgrade, your plan doesn't include Claude Code.
+
+::: {.callout-important}
+## Switch off training before you start
+
+On Pro and Max, you choose whether Anthropic may use your chats and coding sessions to train its future models. That includes everything the agent reads in the Code tab: your papers, drafts and data. For this course, switch it off. It also matters for copyright: some papers may be read but not passed on (Part 2, Task 2).
+
+1. In the Claude app or at claude.ai, click your name, then **Settings**.
+2. Open **Privacy**, or go straight to [claude.ai/settings/data-privacy-controls](https://claude.ai/settings/data-privacy-controls).
+3. Switch off **Help improve our AI models**. The wording may differ slightly in your app.
+
+With training off, Anthropic keeps your sessions for 30 days instead of 5 years. The switch works from now on: what has already gone into training stays there. Team and Enterprise plans are not used for training at all. One thing doesn't change: what the agent reads is still sent to Anthropic, so the advice of [Step 1.2](#step-1-2) still holds.
+:::
 
 ::: {.callout-tip}
 ## Chat or Code?
@@ -177,7 +189,7 @@ The agent sends what it reads to the servers of Anthropic, the company that make
 
 In the EU, the GDPR applies: interview transcripts and survey answers about people who can be identified are personal data, even when names are replaced by codes, and sending them to an AI company needs a legal basis and safeguards. Only fully and irreversibly anonymised data falls outside it. Ask your university's data protection officer before using such material, and see the European Commission's [What is personal data?](https://commission.europa.eu/law/law-topic/data-protection/reform/what-personal-data_en).
 
-Also check your Claude account's privacy settings, which control whether your conversations may be used to train future models. For more, see [AI and your data](../da-knowledge/ai-and-your-data.qmd). For learning, public data and your own drafts are fine.
+Also make sure training on your chats is switched off ([Step 1.1](#step-1-1)). For more, see [AI and your data](../da-knowledge/ai-and-your-data.qmd). For learning, public data and your own drafts are fine.
 :::
 
 ## [1.3]{.step-no} Have a first conversation with the agent {#step-1-3}
@@ -186,14 +198,14 @@ Also check your Claude account's privacy settings, which control whether your co
 
 | Mode | What the agent does without asking | When to use it |
 |---|---|---|
-| **Manual** | Nothing. It asks before it changes a file and before it runs a command | When you start, and whenever the work matters: confidential material, the only copy of a file, anything hard to undo |
+| **Manual** | Nothing. It asks before it changes a file and before it runs a command | When you start (Setup and Task 1 of Part 2), and whenever the work matters: confidential material, the only copy of a file, anything hard to undo |
 | **Accept edits** | Creates and edits files in the project folder. It still asks before other commands | Routine work in a folder you know |
 | **Plan** | Reads and explores, then proposes a plan. It changes nothing | Before a longer task ([Task 3 of Part 2](first-steps.qmd#task-3)) |
-| **Auto** | Works without routine questions. A background check stops actions it judges risky, such as ones that go beyond your request | Once you know how the agent works. Many experienced users work in Auto most of the time |
+| **Auto** | Works without routine questions. A background check stops actions it judges risky, such as ones that go beyond your request | Once you have seen how the agent works: from Task 2 of Part 2 on. Many experienced users work in Auto most of the time |
 
 Leave **Bypass permissions** alone: it switches off the questions altogether.
 
-The choice is yours, and you can change it at any time, in the middle of a session too. We advise **Manual** for this course and for your first week. True, it is slower. But you see every step, and you learn what the agent does. Later, Auto saves a lot of clicks. Its check cuts the questions, but the [documentation](https://code.claude.com/docs/en/permission-modes) says plainly that it does not guarantee safety. So go back to Manual when the work matters.
+The choice is yours, and you can change it at any time, in the middle of a session too. We advise **Manual** for Setup and for the first task of Part 2. True, it is slower. But you see every step once, and you learn what the agent does. After that, switch to **Auto**: clicking through every step teaches you little more, and Auto saves a lot of clicks. Its check cuts the questions, but the [documentation](https://code.claude.com/docs/en/permission-modes) says plainly that it does not guarantee safety. So go back to Manual when the work matters.
 
 Next to the permission mode is the model picker. Leave the model that is already selected: we come back to it in [Which model should you use?](#which-model)
 
@@ -207,7 +219,7 @@ Hi. I am new to this. What can you see in this folder? Then create a file called
 
 The agent looks at the folder (it is empty), then asks to create a file. A box shows what it wants to do, with two buttons: **Deny** and **Always allow**. A third choice, **Allow once**, is hidden: click the small arrow next to the buttons to see it.
 
-- **Allow once** lets the agent take this one step. Use it in this course: you see every step.
+- **Allow once** lets the agent take this one step. Use it while you are in Manual: you see every step.
 - **Always allow** lets it take this kind of step from now on without asking. Keep it for steps you have seen many times and trust.
 - **Deny** stops the step. Nothing changes, and the agent waits for your instruction. When in doubt, deny.
 
@@ -360,7 +372,7 @@ Two more points matter for researchers.
 - **Effort.** In the model picker, under **Effort**, you set how hard the model thinks before it answers: low, medium, high, xhigh (extra high) or max. The default is medium. Lower is faster and uses less of your limit. We suggest medium for this course, and high for work where a mistake is costly, such as the data task or a review. Max is rarely worth it.
 - **Thinking.** The current models always think before they answer, and there is no switch for it. To read the thinking, set the **Transcript view** to **Thinking**.
 - **The usage ring.** At the right end of the row, a small ring shows how much of your plan's usage you have used. Click it for the details.
-- **Permission mode.** Manual for now ([Step 1.3](#step-1-3)). For what to choose later, see [Part 2](first-steps.qmd#permissions).
+- **Permission mode.** Manual for now ([Step 1.3](#step-1-3)), and Auto from Task 2 of [Part 2](first-steps.qmd#permissions).
 - **Long sessions.** What the model can see at once is limited, and a long session fills it up. Start a new session for each new piece of work. Before you do, ask the agent to update `status.md`, and begin the new session with *"Read status.md"*.
 :::
 

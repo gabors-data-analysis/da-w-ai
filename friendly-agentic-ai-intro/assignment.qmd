@@ -107,7 +107,7 @@ Keep the decision log as you go.
 ```
 :::
 
-Read the plan, and say plainly if something looks off. When you are happy with it, switch back to **Manual** and tell the agent to go ahead.
+Read the plan, and say plainly if something looks off. When you are happy with it, switch back to **Auto** and tell the agent to go ahead.
 
 **Then check it. This is your job, not the agent's.**
 
@@ -132,7 +132,7 @@ You don't need to read Python to follow the code. Click a script in the chat to 
 
 The agent wrote the paper in under an hour, and nobody has checked it. You are the first reader, and you have done the reading: the six papers of Part 2.
 
-**Before you start.** Put the project folder we shared into `ai-projects`, next to `first-project`. Open it in the Code tab, in **Manual** mode.
+**Before you start.** Put the project folder we shared into `ai-projects`, next to `first-project`. Open it in the Code tab, in **Auto** mode.
 
 Start with a map of the folder:
 

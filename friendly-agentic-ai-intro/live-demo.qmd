@@ -32,6 +32,18 @@ The question is close to the one in Part 2: **does the World Cup change the numb
 
 We start the agent and, while it works, we look at the prompt: what it asks for, and what it leaves out. Your own part comes after the session, in [Assignments 3 and 4](assignment.qmd#assignment-3).
 
+::: {.callout-tip}
+## Want to run the prompt yourself?
+
+You don't have to: this part is a demo, and we share the folder it produces. If you want to try it anyway, don't use `first-project`. There the agent reads your `AGENTS.md` and finds your six papers, so it is no longer a bare prompt. It may also ask whether the paper may cite them, since task 9 says to ignore existing work.
+
+1. Make a new, empty folder in `ai-projects`, such as `world-cup`.
+2. Start a new session (**+ New**) and choose that folder.
+3. Switch to **Auto** mode and paste the prompt below.
+
+The run takes about an hour and can use up much of your usage limit, especially on Pro. The prompt asks for a PDF paper and PDF slides. These are usually made with LaTeX, a typesetting program that is probably not on your computer. The agent will ask to install it or offer another format, such as Word. Either is fine.
+:::
+
 ::: {.callout-note}
 ## The project folder
 We share the complete project folder, as the agent left it, with the participants after the session: the paper, the slides, the decision memo, the code and the data. You will work with it in [Assignments 3 and 4](assignment.qmd#assignment-3).
