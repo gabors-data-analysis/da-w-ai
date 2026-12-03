@@ -1,0 +1,22 @@
+<!-- The course map of the site, drawn on every section break that names its part:
+     ## Setup {.divider ... here="1"}. "0" is the overview. Edit the list if the parts change. -->
+<script>
+(function () {
+  var parts = ["Overview", "Setup", "First steps", "A paper in 50 minutes",
+               "Assignments", "After the course", "Go further", "AI in science"];
+  document.querySelectorAll("section.divider[data-here]").forEach(function (s) {
+    var here = parseInt(s.getAttribute("data-here"), 10);
+    var map = document.createElement("div");
+    map.className = "coursemap";
+    parts.forEach(function (name, i) {
+      var pill = document.createElement("span");
+      if (i === 0) { pill.className = "nolabel"; pill.textContent = name; }
+      else { pill.innerHTML = "<b>" + i + "</b>" + name; }
+      if (i === here) pill.className += " here";
+      map.appendChild(pill);
+    });
+    var notes = s.querySelector("aside.notes");
+    s.insertBefore(map, notes);
+  });
+})();
+</script>

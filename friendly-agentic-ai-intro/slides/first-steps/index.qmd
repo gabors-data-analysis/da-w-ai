@@ -2,7 +2,10 @@
 title: "Friendly Introduction to Agentic AI"
 subtitle: "for Social Scientists · Overview, setup and first steps"
 author: "Gábor Békés (CEU)"
-date: "2026-12-02"
+date: "2026-12-03"
+title-slide-attributes:
+  data-background-color: "#15120F"
+  data-eyebrow: "A mini course in seven parts"
 format:
   revealjs:
     theme: [default, theme/deck.scss]
@@ -10,7 +13,7 @@ format:
     width: 1280
     height: 720
     margin: 0.06
-    center: true
+    center: false
     slide-number: c/t
     show-slide-number: all
     controls: true
@@ -22,9 +25,26 @@ format:
     hash: true
     history: false
     auto-stretch: false
-    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-02 v1.0"
+    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-03 v1.2"
     include-in-header: theme/fonts.html
+    include-after-body: theme/coursemap.html
 ---
+
+## About me {#about-me}
+
+::: {.prose}
+I am [an economist at CEU](https://people.ceu.edu/gabor_bekes), not an AI developer, expert, guru or evangelist.
+
+I am an active AI user, in teaching and in research.
+
+I teach data analysis with the textbook [*Data Analysis for Business, Economics, and Policy*](https://gabors-data-analysis.com) (with Gábor Kézdi, Cambridge University Press), and a course on [data analysis with AI](https://gabors-data-analysis.com/ai-course/).
+
+[Feedback on this course is welcome.]{.note}
+:::
+
+::: {.notes}
+Thirty seconds. The point: I am a user, like you.
+:::
 
 ## These slides go with the course pages {#about}
 
@@ -35,15 +55,19 @@ They are part of the course *Friendly Introduction to Agentic AI for Social Scie
 [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/){.url}
 
 This deck covers the overview, Setup (Part 1) and First steps (Part 2).
-
-[I am an economist at CEU who uses AI in teaching and research, not an AI developer. Feedback is welcome.]{.note}
 :::
 
 ::: {.notes}
 Say where the pages are, and that the slides are a summary: the pages are the reference.
 :::
 
-## This course is for social scientists who have only used a chatbot {#who}
+## Overview {.divider .center #overview-divider background-color="#15120F" eyebrow="Who, what, and where" here="0"}
+
+::: {.notes}
+Who the course is for, what an agent is, what it can and can't do.
+:::
+
+## This course is for social scientists who want to upskill in AI {#who}
 
 <!--
 How to edit: every slide starts with "## Title". Write the title as a claim.
@@ -53,40 +77,113 @@ Render from this folder: quarto render index.qmd (one self-contained file, index
 Present: S speaker view, F full screen, O overview, E print view.
 -->
 
-::: {.split .even .cols}
-::: {.prose}
+::: {.split .three .cols}
+::: {.prose .fragment}
 [*"This is for coders."*]{.colhead}
 
 It isn't. You give instructions in plain language, as to a research assistant. Even the setup is done by the agent.
 :::
-::: {.prose}
+::: {.prose .fragment}
 [*"I don't need this."*]{.colhead}
 
 Maybe. Find out on your own material. You stay in charge, and you decide how much to delegate.
 :::
-:::
+::: {.prose .fragment}
+[One tool]{.colhead}
 
-::: {.prose}
-One tool: **Claude Code, in the Claude desktop app**. What you learn carries over to Codex and the others.
+**Claude Code, in the Claude desktop app.** What you learn carries over to Codex and the others.
+:::
 :::
 
 ::: {.notes}
-Overview, "Who is this course for?". Ask who has used ChatGPT or Claude in a browser, and for what. Most will say: to polish a text. That is the starting point. Seniority doesn't matter.
+Overview, "Who is this course for?". Three clicks, one pane each. Ask who has used ChatGPT or Claude in a browser, and for what. Most will say: to polish a text. That is the starting point. Seniority doesn't matter.
 :::
 
 ## An agent is the same model, with folders, actions, a loop and tools {#agent}
 
-::: {.split .even .cols}
-::: {.prose}
-[A chatbot]{.colhead}
+::: {.agentfig}
+```{=html}
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A chatbot exchanges text with you and cannot reach your files. An agent takes a task from you, then reads, runs and saves in your project folder in a loop, and comes back with questions and results.">
+  <defs>
+    <marker id="fa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5d564c"/>
+    </marker>
+    <marker id="fa-arrow-ember" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c8431c"/>
+    </marker>
+  </defs>
+  <g font-family="'Source Sans Pro','Source Sans 3',system-ui,sans-serif" font-size="13" fill="#5d564c" text-anchor="middle">
 
-You paste a text in and copy the answer out. It can't read your files, run a program, or save results. It answers from what it "remembers".
-:::
-::: {.prose}
-[An agent]{.colhead}
+    <!-- row 1: chatbot -->
+    <text x="18" y="66" text-anchor="start" font-family="Alegreya,Georgia,serif" font-size="21" font-weight="600" fill="#1f1b16">Chatbot</text>
+    <text x="18" y="86" text-anchor="start">what you know</text>
 
-It works in a folder you choose. It opens files, writes and runs code, saves results. It takes a step, looks at the result, and decides on the next one.
+    <rect x="170" y="38" width="100" height="64" rx="10" fill="#fbf8ef" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="220" y="75" font-size="15" font-weight="600" fill="#1f1b16">You</text>
+
+    <rect x="390" y="38" width="130" height="64" rx="10" fill="#fbf8ef" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="455" y="68" font-size="15" font-weight="600" fill="#1f1b16">Chatbot</text>
+    <text x="455" y="87">in a browser</text>
+
+    <rect x="640" y="38" width="110" height="64" rx="10" fill="none" stroke="#b9b2a2" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="695" y="75" font-size="15" fill="#8d8778">Your files</text>
+
+    <text x="330" y="50">paste a text in</text>
+    <line x1="278" y1="60" x2="382" y2="60" stroke="#5d564c" stroke-width="1.5" marker-end="url(#fa-arrow)"/>
+    <line x1="382" y1="82" x2="278" y2="82" stroke="#5d564c" stroke-width="1.5" marker-end="url(#fa-arrow)"/>
+    <text x="330" y="102">copy the answer out</text>
+
+    <text x="580" y="75" fill="#8d8778">out of reach</text>
+
+    <line x1="18" y1="140" x2="750" y2="140" stroke="#e3dccb" stroke-width="1"/>
+
+    <!-- row 2: agent -->
+    <text x="18" y="216" text-anchor="start" font-family="Alegreya,Georgia,serif" font-size="21" font-weight="600" fill="#1f1b16">Agent</text>
+    <text x="18" y="236" text-anchor="start">what this course adds</text>
+
+    <rect x="170" y="188" width="100" height="64" rx="10" fill="#fbf8ef" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="220" y="225" font-size="15" font-weight="600" fill="#1f1b16">You</text>
+
+    <rect x="390" y="188" width="130" height="64" rx="10" fill="#c8431c" stroke="#c8431c" stroke-width="1.5"/>
+    <text x="455" y="218" font-size="15" font-weight="600" fill="#ffffff">Agent</text>
+    <text x="455" y="237" fill="#fbe3d8">on your computer</text>
+
+    <rect x="640" y="188" width="110" height="64" rx="10" fill="#fdf0cc" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="695" y="218" font-size="15" font-weight="600" fill="#1f1b16">One folder</text>
+    <text x="695" y="237">that you choose</text>
+
+    <text x="330" y="200">a task, your OK</text>
+    <line x1="278" y1="210" x2="382" y2="210" stroke="#5d564c" stroke-width="1.5" marker-end="url(#fa-arrow)"/>
+    <line x1="382" y1="232" x2="278" y2="232" stroke="#5d564c" stroke-width="1.5" marker-end="url(#fa-arrow)"/>
+    <text x="330" y="252">questions, results</text>
+
+    <text x="580" y="200" fill="#c8431c">reads, runs, saves</text>
+    <line x1="528" y1="210" x2="632" y2="210" stroke="#c8431c" stroke-width="1.5" marker-end="url(#fa-arrow-ember)"/>
+    <line x1="632" y1="232" x2="528" y2="232" stroke="#c8431c" stroke-width="1.5" marker-end="url(#fa-arrow-ember)"/>
+    <text x="580" y="252" fill="#c8431c">looks at the result</text>
+    <text x="580" y="280" fill="#c8431c" font-weight="600">again and again, until done</text>
+  </g>
+</svg>
+```
 :::
+
+[The model is the same. The difference is where it works and what it is allowed to do.]{.source}
+
+::: {.notes}
+Overview, "What is an AI agent?". Four additions: folders, actions, a loop, tools (a browser, Word). The chatbot answers from what it "remembers"; the agent works from your files.
+:::
+
+## The loop: it takes a step, looks at the result, and decides the next one {#loop}
+
+::: {.prose}
+You ask: *a chart of turnout by age group from `survey.csv`*.
+:::
+
+::: {.claims}
+- It opens the file and sees that age is called `age_cat`, not `age`.
+- It writes a short program and runs it.
+- It hits an error: some ages are coded "refused". It asks you how to handle them.
+- It runs the program again, opens the chart to check it, and saves it in `output/`.
 :::
 
 ::: {.prose}
@@ -94,34 +191,63 @@ It works in a folder you choose. It opens files, writes and runs code, saves res
 :::
 
 ::: {.notes}
-Overview, "What is an AI agent?". The loop is the difference: the survey.csv example on the page (age is called age_cat, some ages are "refused", it asks you). Your job shifts from doing each step to instructing and checking. Checking matters most.
+A chatbot would need the file uploaded and might guess what the columns mean. Your job shifts from doing each step to instructing and checking. Checking matters most.
 :::
 
 ## It fits work with many files and many steps, and a result you can check {#uses}
 
-::: {.split .even}
-::: {.prose}
-[Good tasks]{.colhead}
-
-- Hundreds of scanned PDFs, turned into text and a data table
-- A Word draft, commented or edited as tracked changes
-- A review of a paper: numbers, references, argument
-- Data: download, clean, model, chart, describe
-- A prototype of an idea, to see if it is worth your time
+::: {.stats}
+::: {.stat}
+[PDFs]{.k}
+[Hundreds of scanned pages become text, then a data table.]{.l}
 :::
-::: {.prose}
-[Its limits]{.colhead}
-
-- It makes mistakes in fluent, confident prose.
-- It doesn't know the judgment calls of your field.
-- What it reads goes to the company's servers.
-
-Each has a routine that handles it. Part 2 builds them in.
+::: {.stat}
+[A Word draft]{.k}
+[Comments on the argument, or edits you review as tracked changes.]{.l}
+:::
+::: {.stat}
+[A review]{.k}
+[Of a paper: the numbers, the references, the argument.]{.l}
+:::
+::: {.stat}
+[Data]{.k}
+[Download, clean, model, chart, and a first report.]{.l}
+:::
+::: {.stat}
+[A prototype]{.k}
+[A first pass on an idea, to see if it is worth your time.]{.l}
 :::
 :::
 
 ::: {.notes}
-Overview, "What can it do for a social scientist?". Pick one task from the left that fits the room. Then the limits: they are the reason for the routines of Part 2.
+Overview, "What can it do for a social scientist?". Pick one task that fits the room. None of them needs you to write code.
+:::
+
+## It has limits, and each needs a routine {#limits}
+
+::: {.stats .two}
+::: {.stat}
+[Language]{.k .c}
+[It writes fluent, confident prose, also when it is wrong. A paraphrase can appear in quotation marks.]{.l}
+:::
+::: {.stat}
+[Decisions]{.k .c}
+[It makes many small decisions for you: which cases to keep, what a concept means. Agree with each, or don't.]{.l}
+:::
+::: {.stat}
+[Security]{.k .c}
+[What it reads goes to the company's servers, and it acts on your computer.]{.l}
+:::
+::: {.stat}
+[No agency]{.k .c}
+[It has no stake in your question. What matters, and whether the answer is right, is your call.]{.l}
+:::
+:::
+
+[Part 2 builds a routine for each.]{.source}
+
+::: {.notes}
+Overview, the limits paragraph. The routines are those of supervising research assistants and refereeing papers: checks agreed before the work, a decision log, one folder and permissions, and the final say.
 :::
 
 ## Nothing happens without your click {#worried}
@@ -222,6 +348,12 @@ Show the site once, and the course map at the top of each page. Today: the overv
 Don't read the table. Point at three: session (it starts fresh, hence AGENTS.md), permission mode, and skill. The others come up as we go.
 :::
 
+## Setup {.divider .center #setup-divider background-color="#15120F" eyebrow="Part 1 of 7" no="1" here="1"}
+
+::: {.notes}
+Done at home, about an hour. Two slides: what we use, and what should work by now.
+:::
+
 ## Setup: one app, one folder, Python, and a reader {#setup}
 
 ::: {.stats .two}
@@ -262,38 +394,13 @@ Part 1, about an hour at home. If the screen looks different from the page: the 
 Quick show of hands for each. Pair up anyone who is stuck with a neighbour whose setup works, and fix it during playtime.
 :::
 
-## Part 2 · First steps {.divider .center #part2 background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
+## First steps {.divider .center #part2 background-color="#15120F" eyebrow="Part 2 of 7" no="2" here="2"}
 
 ::: {.notes}
 First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. Then five tasks.
 :::
 
-## Every project: a folder, a structure, a prompt, and work you check {#workflow}
-
-::: {.stats}
-::: {.stat}
-[1]{.k}
-[**A folder** per project. The agent's desk.]{.l}
-:::
-::: {.stat}
-[2]{.k}
-[**A structure** inside it, the same every time.]{.l}
-:::
-::: {.stat}
-[3]{.k}
-[**A prompt**: what you want, from what, how to check.]{.l}
-:::
-:::
-
-::: {.prose}
-[4]{.num .primary-t} **Let it work, then check.** It works from the folder, not from memory.
-:::
-
-::: {.notes}
-Part 2, section 1. The last point is the one to keep: you can check an answer only when you can trace it to a page in the folder.
-:::
-
-## The same folders in every project {#folders}
+## Use a well-defined project structure: this is mine {#folders}
 
 | Folder | What goes in it |
 |---|---|
@@ -309,7 +416,7 @@ Part 2, section 1. The last point is the one to keep: you can check an answer on
 [The agent creates them from AGENTS.md, in Task 1.]{.source}
 
 ::: {.notes}
-A clear structure helps the agent as much as it helps you. Nobody creates these by hand.
+Every project, small or large: a folder, a structure inside it, a prompt, and work you check. A clear structure helps the agent as much as it helps you. Nobody creates these by hand.
 :::
 
 ## Write the prompt down, then let it run {#prompt}
@@ -392,6 +499,34 @@ You pay with your usage limit, not per task. The small ring shows it.
 Installing a program (Step 1.4) is the one time the agent works outside the folder. To see what it did: the Changes card, or ask it to list every file it created. Model choice in detail: Setup, "Which model should you use?".
 :::
 
+## Pick the model for the task, and experiment {#models}
+
+::: {.split .even .cols}
+::: {.prose}
+[In general]{.colhead}
+
+- **Cheap open-weights** (DeepSeek V4.1 Flash): simple tasks, many times
+- **Very good** (Claude Opus 5.5): most research work
+- **State of the art** (Claude Fable 5.2): the hardest, longest tasks
+
+High-end open-weights, such as Kimi K3.1 Pro, cost about half as much as Opus.
+:::
+::: {.prose}
+[In Claude]{.colhead}
+
+- **Opus**: the default. Almost everything in this course
+- **Sonnet**: faster, about half the price
+- **Haiku**: the smallest, a small fraction
+- **Fable**: the strongest, about twice the price
+:::
+:::
+
+[Start with the default. Run the same task with two models and compare. List prices, November 2026.]{.source}
+
+::: {.notes}
+Setup, "Which model should you use?", and Part 6, "Which model for which task?". Open-weights: the maker publishes the model, so any company can run it, and competition keeps the price low. With a subscription the price shows up as the usage limit. On Pro, Fable is paid from usage credits. A stronger model is no substitute for checking. Write down which model you used.
+:::
+
 ## Watch every step once, then let it work in Auto {#modes}
 
 ::: {.split .even .cols}
@@ -425,6 +560,8 @@ Ours says: plan first, never delete or change your originals, work from the file
 **When the agent makes the same mistake twice, add one line.**
 :::
 
+[Example: [our starter AGENTS.md](https://github.com/gabors-data-analysis/da-w-ai/blob/main/friendly-agentic-ai-intro/starter/AGENTS.md) on GitHub.]{.source}
+
 ::: {.notes}
 Part 2, section 3. Open the file on GitHub and scroll through it. If you change it, start a new session so the agent reads the new version.
 :::
@@ -448,11 +585,13 @@ We start with `read-pdf` and `decision-log`.
 :::
 :::
 
+[Examples: [our eight skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills), Scott Cunningham's [MixtapeTools](https://github.com/scunning1975/MixtapeTools), Neal Caren's [social-data-analysis](https://github.com/nealcaren/social-data-analysis), Anthropic's [skills](https://github.com/anthropics/skills).]{.source}
+
 ::: {.notes}
 Part 2, section 4. Examples: checking references, a referee report, turning a paper into slides, coding interview transcripts. AI is very good at a first draft of a skill.
 :::
 
-## Five tasks, in one session {.divider .center #tasks-divider background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
+## Five tasks, in one session {.divider .center #tasks-divider background-color="#15120F" eyebrow="Part 2 · in class" here="2"}
 
 ::: {.notes}
 Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen that session from the sidebar.
@@ -598,25 +737,19 @@ Leave this slide on screen during playtime. Walk around. Collect stories for the
 Ten minutes. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.
 :::
 
+## After class {.divider .center #after-divider background-color="#15120F" eyebrow="Part 4 of 7 · Assignments" no="4" here="4"}
+
+::: {.notes}
+The assignments, and one question to close.
+:::
+
 ## After class: four assignments {#assignments}
 
-::: {.stats .two}
-::: {.stat}
-[1]{.k .a}
-[**Review the memo on paper.** The agent sorts your comments and revises.]{.l}
-:::
-::: {.stat}
-[2]{.k .a}
-[**A first task with data.** For those who work with data.]{.l}
-:::
-::: {.stat}
-[3]{.k .a}
-[**Referee the World Cup paper** of Part 3.]{.l}
-:::
-::: {.stat}
-[4]{.k .a}
-[**Improve its prompt** with skills.]{.l}
-:::
+::: {.claims}
+- **Review the memo on paper.** The agent sorts your comments and revises.
+- **A first task with data.** For those who work with data.
+- **Referee the World Cup paper** of Part 3.
+- **Improve its prompt** with skills.
 :::
 
 [Part 4 on the course page.]{.source}
@@ -625,7 +758,7 @@ Ten minutes. Where something went wrong, ask what would have caught it: a check 
 Assignments 3 and 4 need the project folder of Part 3, which we share after the demo.
 :::
 
-## Your name goes on the work {#close .center}
+## Your name goes on the work {#close .poster .center background-color="#15120F"}
 
 ::: {.prose}
 [Which task in your own work would you hand over first, and how would you check it?]{.q}
@@ -635,7 +768,39 @@ Assignments 3 and 4 need the project folder of Part 3, which we share after the 
 Close on their question. Ask two or three people to answer it aloud.
 :::
 
-## Appendix {.divider .center visibility="uncounted" background-color="#1C3331" background-gradient="linear-gradient(135deg, #15120F 0%, #1C3331 55%, #1B7F7A 100%)"}
+## Make slides like these {.divider .center #html-divider background-color="#15120F" eyebrow="One more thing"}
+
+::: {.notes}
+For those who make their own teaching slides. Two slides.
+:::
+
+## These slides are one text file, turned into one web page {#html-deck}
+
+::: {.prose}
+The source is `index.qmd`: plain text, one `##` title per slide, notes in a block. [See it on GitHub.](https://github.com/gabors-data-analysis/da-w-ai/blob/main/friendly-agentic-ai-intro/slides/first-steps/index.qmd)
+
+**Quarto**, a free program, turns it into a slide show in HTML. Fonts, scripts and styles go inside the file, so it is one file: it opens in any browser, offline too, and you can send it by email.
+
+[In the slides: **S** speaker notes, **F** full screen, **O** overview, **E** print to PDF.]{.note}
+:::
+
+::: {.notes}
+The format is reveal.js. Edit the text, render again, and the deck is updated. No PowerPoint needed, and the agent can edit a text file much more easily than a .pptx.
+:::
+
+## Ask your agent to make one {#html-prompt}
+
+::: {.prompt}
+Install Quarto if it is not on this computer, and tell me what you installed. Then make a slide deck from docs/memo.md: a Quarto reveal.js presentation in slides/memo-slides.qmd. One idea per slide, titles that state the point. Render it with embed-resources, so that it is one HTML file. Look at every slide, and fix any text that runs off the slide.
+:::
+
+[Quarto installs like Python: outside the folder, in Manual mode. The /deck skill of Assignment 4 fits too.]{.source}
+
+::: {.notes}
+The memo of Task 5 is a good first source. Then change the look: ask for your university's colours, or point the agent to a deck you like.
+:::
+
+## Appendix {.divider .center visibility="uncounted" background-color="#15120F"}
 
 ## What the starter AGENTS.md asks {#agents-md visibility="uncounted"}
 
@@ -665,18 +830,26 @@ Close on their question. Ask two or three people to answer it aloud.
 ## Date stamp {#date-stamp visibility="uncounted"}
 
 ::: {.prose}
-This version: 2026-12-02 (v1.0).
+This version: 2026-12-03 (v1.2).
 
-Previous version: 2026-12-01, the first draft for class.
+Previous versions: v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
 
 Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
 :::
 
 <!--
 Document metadata:
-- Version: v1.0
-- Date: 2026-12-02
-- Based on: the first draft (2026-12-01)
+- Version: v1.2
+- Date: 2026-12-03
+- Based on: v1.1 (2026-12-03)
+- Changes in v1.2: the site's poster look for the title, the section breaks and the closing
+  slide (night ground, ember glow, amber capitals, part-number tile, course map); content
+  slides top-aligned; ruled columns and number badges in place of filled cards; larger text.
+Earlier, v1.1
+- Changes: about me; who slide in three panes; agent graphic from the overview page and a
+  loop slide; what it can do and its limits on separate slides; workflow slide cut; models slide;
+  example links for AGENTS.md and skills; section dividers; how to make slides like these.
+Earlier, v1.0
 - Changes: standalone single-file deck; footer, slide numbers, menu, title rule and colour
   section breaks from the course's other decks; opening and date stamp slides; slides on
   permission modes, the question, and long answers.

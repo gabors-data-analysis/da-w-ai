@@ -297,7 +297,6 @@ $code-block-font-size: 0.6em;
 
 .reveal .quarto-title-block h2 { border-bottom: 0; }
 .reveal .divider h2 { font-size: 2em; line-height: 1.05; max-width: 22ch; margin: 0; }
-.reveal .divider h2::after { content: ""; display: block; width: 150px; height: 6px; margin-top: 28px; background: repeating-linear-gradient(90deg, $primary 0 14px, $paper 14px 17px); }
 
 /* ---------- references ---------- */
 
@@ -346,21 +345,14 @@ $code-block-font-size: 0.6em;
 /* A URL on screen, large enough to type from the back row */
 .reveal .url { font: 600 0.62em/1.3 $mono; color: $contrast; word-break: break-all; }
 
-/* The title slide and dividers in the poster look */
-.reveal #title-slide .title { font-weight: 900; color: $night; }
-.reveal #title-slide .subtitle { font-family: $body; font-style: italic; color: $ink-2; }
-.reveal .divider h2::after { background: repeating-linear-gradient(90deg, $amber 0 14px, $paper 14px 17px); }
 
 /* ---------- borrowed from the course's other decks ---------- */
 
 /* A rule under every slide title (not on the title slide or the dividers) */
-.reveal .slides section:not(.divider):not(#title-slide) > h2 {
+.reveal .slides section:not(.divider):not(.poster):not(#title-slide) > h2 {
   padding-bottom: 0.3em; margin-bottom: 0.7em; border-bottom: 3px solid $contrast;
 }
 
-/* Section breaks: full-bleed colour (set per slide with background-gradient), light text */
-.reveal .divider h2 { color: $paper; }
-.reveal .divider p, .reveal .divider .prose { color: rgba(255, 255, 255, 0.85); }
 
 /* Footer, slide number and controls stay readable on the dark breaks */
 .reveal .footer { color: $ink-3; }
@@ -384,7 +376,7 @@ $code-block-font-size: 0.6em;
 .reveal .stat .l { font-size: 0.62em; }
 .reveal .stat .k { font-size: 1.7em; }
 .reveal .claims li { font-size: 0.9em; }
-.reveal table { font-size: 0.66em; }
+.reveal table { font-size: 0.74em; }
 .reveal .source { font-size: 0.62em; }
 .reveal .tag { font-size: 0.46em; }
 .reveal .prompt p, .reveal .prompt pre { font-size: 0.7em; }
@@ -395,3 +387,110 @@ $code-block-font-size: 0.6em;
 .reveal .slide-number a { text-decoration: none; color: inherit; }
 .reveal .slide-number a:hover { background: none; }
 .reveal.has-dark-background .slide-menu-button { filter: invert(1); }
+
+/* Three panes side by side (the who slide), shown one by one with .fragment */
+.reveal .split.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reveal .split.three.cols > * { padding: 0 26px; }
+.reveal .split.three.cols > :first-child { padding-left: 0; }
+.reveal .split.three.cols > :not(:first-child) { border-left: 1px solid $line; }
+
+/* The chatbot-and-agent graphic from the overview page */
+.reveal .agentfig svg { display: block; width: 100%; max-width: 1120px; height: auto; margin: 0 auto; }
+
+
+/* ==========================================================================
+   The poster look of the course site (custom.scss .hero-section, friendly.css
+   .part-no, .course-map, .step-no): the title slide, the section breaks and
+   the closing slide. Night to dusk with an ember glow, a thin amber frame,
+   amber capitals.
+   ========================================================================== */
+
+$cream: #F6E9C6;
+$dusk: #1C3331;
+
+/* The ground. reveal.js gives each slide background the slide's classes. */
+.reveal .slide-background.divider .slide-background-content,
+.reveal .slide-background.poster .slide-background-content,
+.reveal .slide-background.quarto-title-block .slide-background-content {
+  background:
+    radial-gradient(ellipse at 88% 115%, rgba(226, 110, 28, 0.6), rgba(226, 110, 28, 0) 58%),
+    linear-gradient(165deg, $dusk 0%, $night 68%) !important;
+  box-shadow: inset 0 0 0 14px $night, inset 0 0 0 15px rgba(242, 165, 28, 0.5);
+}
+
+/* The lettering */
+.reveal #title-slide .title,
+.reveal .divider h2,
+.reveal .poster h2 {
+  font-family: $display; font-weight: 900; text-transform: uppercase; letter-spacing: 0.01em;
+  color: $amber; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.45), 0 0 26px rgba(242, 140, 28, 0.28);
+  border: 0; padding: 0;
+}
+.reveal #title-slide::before,
+.reveal .divider[data-eyebrow]::before {
+  content: attr(data-eyebrow); display: block; margin: 0 0 18px;
+  font: 600 17px/1.2 $ui; letter-spacing: 0.16em; text-transform: uppercase; color: $cream; opacity: 0.85;
+}
+
+/* Title slide */
+.reveal #title-slide { padding-left: 30px; }
+.reveal #title-slide .title { font-size: 2.9em; line-height: 1.02; max-width: 21ch; margin: 0 0 0.4em; }
+.reveal #title-slide .subtitle { font: 400 0.95em/1.4 $body; color: $cream; max-width: 40ch; margin: 0 0 1.3em; }
+.reveal #title-slide .quarto-title-author-name { font: 700 0.66em/1.4 $display; color: $cream; }
+.reveal #title-slide .date { font: 500 0.52em/1.4 $display; color: rgba(246, 233, 198, 0.7); }
+
+/* Section breaks: eyebrow, amber title, a part-number tile, the course map */
+.reveal .divider { padding-left: 30px; }
+.reveal .slides section.divider > h2 { font-size: 2.6em; line-height: 1.02; max-width: 16ch; margin: 0; }
+.reveal .divider[data-no] { padding-left: 250px; }
+.reveal .divider[data-no] h2 { min-height: 155px; }
+.reveal .divider[data-no]::after {
+  content: attr(data-no); position: absolute; left: 30px; top: 0; width: 180px; height: 190px;
+  display: flex; align-items: center; justify-content: center;
+  font: 900 150px/1 $display; color: $amber;
+  background: linear-gradient(165deg, $dusk, $night 75%); border-radius: 12px;
+  box-shadow: inset 0 0 0 1px rgba(242, 165, 28, 0.5), 0 18px 30px -18px rgba(0, 0, 0, 0.8);
+}
+.reveal .divider p, .reveal .divider .prose { color: $cream; }
+
+/* The course map: one pill per part, the current one lit (filled in by theme/coursemap.html) */
+.reveal .coursemap { display: flex; flex-wrap: wrap; gap: 9px; margin: 64px 0 0; font: 600 15px/1 $ui; }
+.reveal .divider[data-no] .coursemap { margin: 48px 0 0 -220px; }
+.reveal .coursemap span {
+  display: inline-flex; align-items: center; gap: 7px; padding: 5px 13px 5px 5px; border-radius: 999px;
+  border: 1px solid rgba(246, 233, 198, 0.28); color: rgba(246, 233, 198, 0.75);
+}
+.reveal .coursemap span.nolabel { padding-left: 13px; }
+.reveal .coursemap b {
+  display: inline-flex; align-items: center; justify-content: center; width: 23px; height: 23px; border-radius: 50%;
+  background: rgba(246, 233, 198, 0.16); color: $cream; font-weight: 700; font-size: 13px;
+}
+.reveal .coursemap span.here { background: $amber; border-color: $amber; color: $night; }
+.reveal .coursemap span.here b { background: $night; color: $amber; }
+
+/* The closing slide */
+.reveal .poster { padding-left: 30px; }
+.reveal .slides section.poster > h2 { font-size: 2.3em; line-height: 1.05; max-width: 18ch; margin: 0 0 0.6em; }
+.reveal .poster p { color: $cream; font-size: 0.95em; max-width: 34ch; }
+.reveal .poster strong, .reveal .poster .q { color: $cream; }
+
+/* ==========================================================================
+   Content slides: ruled columns and the site's dark number badges, in place
+   of filled cards
+   ========================================================================== */
+
+.reveal .stats { gap: 30px 36px; margin: 0.2em 0 0.8em; }
+.reveal .stat { background: none; border: 0; border-top: 5px solid $night; border-radius: 0; padding: 14px 0 0; }
+.reveal .stat .k { font-size: 1.55em; letter-spacing: -0.01em; }
+.reveal .stat .l { margin-top: 10px; font-size: 0.86em; line-height: 1.45; color: $ink-2; }
+
+/* numbered lists: the step-no badge of the course pages */
+.reveal .claims li { padding-left: 2.3em; margin: 0 0 0.75em; font-size: 1em; }
+
+/* panels: the same ruled column, no fill */
+.reveal .panel, .reveal .panel.actor-a, .reveal .panel.actor-b { background: none; border: 0; border-top: 5px solid $night; border-radius: 0; padding: 12px 0 0; }
+.reveal .panel p { font-size: 0.86em; }
+.reveal .claims li::before {
+  top: 0.05em; width: 1.45em; height: 1.45em; display: flex; align-items: center; justify-content: center;
+  font: 800 0.82em/1 $display; color: $amber; background: $night; border-radius: 6px;
+}

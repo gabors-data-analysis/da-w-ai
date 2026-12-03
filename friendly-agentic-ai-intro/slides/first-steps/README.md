@@ -19,8 +19,10 @@ Everything you see is in `index.qmd`.
 - Useful pieces: `::: {.prose}` text, `::: {.prompt}` a prompt box, `[Task 2]{.tag}`,
   `[Allow once]{.btnchip .allow}`, `::: {.claims}` a numbered list, `::: {.stats}` cards,
   `[...]{.note}` a quiet side remark.
-- A section break: `## Title {.divider .center background-color="#1C3331" background-gradient="..."}`.
-  Copy the attributes from an existing break.
+- A section break: `## Setup {.divider .center background-color="#15120F" eyebrow="Part 1 of 7" no="1" here="1"}`.
+  `eyebrow` is the small line above the title, `no` the big part number, `here` the part lit
+  on the course map (`0` is the overview). All three are optional. The closing slide uses
+  `.poster` for the same look without the map.
 - `{visibility="uncounted"}` keeps appendix slides out of the count.
 - **When you change the deck,** bump the version in three places: the `footer` in the YAML,
   the Date stamp slide, and the comment block at the end of `index.qmd`.
@@ -29,13 +31,16 @@ Everything you see is in `index.qmd`.
 
 The site's look, with the habits of the course's other decks (da-w-ai-slides):
 
-- From the site: the poster palette (ember, teal, amber, dusk), Alegreya titles and Source
-  Serif text, prompt boxes, the app's buttons as chips.
+- From the site: the poster cover (night ground, ember glow, thin amber frame, amber
+  capitals) on the title slide, the section breaks and the closing slide; the part-number
+  tile and the course map of the overview page; the dark number badges of the steps;
+  Alegreya titles and Source Serif text; prompt boxes; the app's buttons as chips.
 - From the other decks: a footer with course, topic, date and version; slide numbers; the
   menu (bottom left) with a list of slides; a rule under each title; full-colour section
-  breaks; an opening slide that points to the course pages; a date stamp at the end.
+  breaks (here in the poster look); an opening slide that points to the course pages; a date stamp at the end.
 
-Colours and fonts are in `theme/deck.scss`; the font links are in `theme/fonts.html`.
+Colours and fonts are in `theme/deck.scss`; the font links are in `theme/fonts.html`; the
+course map is drawn by `theme/coursemap.html` (edit its list if the parts change).
 
 ## Render
 

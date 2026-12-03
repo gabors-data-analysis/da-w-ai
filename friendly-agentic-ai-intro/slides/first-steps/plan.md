@@ -10,43 +10,55 @@ The course pages stay the reference: every prompt to copy is there.
 
 ## Order (numbers as in the screenshots; the title is 01)
 01 Title.
-02 These slides go with the course pages (link; about me).
+02 About me.
+03 These slides go with the course pages (link).
 
-Overview, one slide per section
-03 Who it is for (the two reactions; one tool).
-04 What an agent is (chatbot against agent; a fast research assistant).
-05 What it can do, and its limits.
-06 Worried you will break something?
-07 What you need.
-08 What we have, and where (the seven parts, the starter files, the reading list).
-09 Ten words to start with (from the glossary).
-   (Room here for one or two more overview slides later.)
+Overview
+04 Divider.
+05 Who it is for: three panes, one by one (coders; don't need it; one tool).
+06 What an agent is: the graphic from the overview page.
+07 The loop: the survey.csv example in four steps.
+08 What it can do: five kinds of task.
+09 Its limits: language, decisions, security, no agency.
+10 Worried you will break something?
+11 What you need.
+12 What we have, and where (the seven parts, the starter files, the reading list).
+13 Ten words to start with (from the glossary).
 
-Setup
-10 What we use: app, folder, Python, Typora.
-11 What should be done before class: the checklist.
+Part 1 · Setup
+14 Divider.
+15 What we use: app, folder, Python, Typora.
+16 What should be done before class: the checklist.
 
-Part 2
-12 Divider.
-13 The workflow: a folder, a structure, a prompt, work you check.
-14 The folder structure.
-15 The prompt, then let it run: small steps now, one prompt in Part 3.
-16 You stay in charge: the four controls.
-17 The settings you control: folder, permissions, model, cost.
-18 Permission modes: Manual for Task 1, then Auto.
-19 AGENTS.md: concept and how the agent uses it.
-20 Skills: what, examples, three ways to get one.
-21 Divider: five tasks, one session.
-22 The question, and its link to Part 3 (the World Cup).
-23 The five tasks.
-24 Long answers: read the end, then do the check.
-25 Task 2: check that each PDF is a paper.
-26 Task 3: agree the checks, check two quotes.
-27 Task 4: Argentina, then read the README.
-28 Task 5: the memo; does every claim carry a page?
-29 On screen during playtime.
-30 Debrief.
-31 After class: Part 4, Assignments.
-32 Closing question.
+Part 2 · First steps
+17 Divider.
+18 Use a well-defined project structure: this is mine.
+19 The prompt, then let it run: small steps now, one prompt in Part 3.
+20 You stay in charge: the four controls.
+21 The settings you control: folder, permissions, model, cost.
+22 Models: three kinds in general, and Claude's four.
+23 Permission modes: Manual for Task 1, then Auto.
+24 AGENTS.md: concept, how the agent uses it, link to ours.
+25 Skills: what, three ways to get one, links to examples.
+26 Divider: five tasks, one session.
+27 The question, and its link to Part 3 (the World Cup).
+28 The five tasks.
+29 Long answers: read the end, then do the check.
+30 Task 2: check that each PDF is a paper.
+31 Task 3: agree the checks, check two quotes.
+32 Task 4: Argentina, then read the README.
+33 Task 5: the memo; does every claim carry a page?
+34 On screen during playtime.
+35 Debrief.
 
-Appendix: what the starter AGENTS.md asks; when something goes wrong; date stamp.
+After class
+36 Divider.
+37 Part 4, Assignments.
+38 Closing question.
+
+Make slides like these
+39 Divider.
+40 One text file, one web page: Quarto and reveal.js.
+41 A prompt to make one from the memo.
+
+Appendix (uncounted): what the starter AGENTS.md asks; when something goes wrong; date stamp.
