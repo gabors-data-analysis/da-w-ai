@@ -25,7 +25,7 @@ format:
     hash: true
     history: false
     auto-stretch: false
-    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-03 v1.2"
+    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-03 v1.3"
     include-in-header: theme/fonts.html
     include-after-body: theme/coursemap.html
 ---
@@ -585,7 +585,7 @@ We start with `read-pdf` and `decision-log`.
 :::
 :::
 
-[Examples: [our eight skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills), Scott Cunningham's [MixtapeTools](https://github.com/scunning1975/MixtapeTools), Neal Caren's [social-data-analysis](https://github.com/nealcaren/social-data-analysis), Anthropic's [skills](https://github.com/anthropics/skills).]{.source}
+[Examples: the course's [eight starter skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills) on GitHub.]{.source}
 
 ::: {.notes}
 Part 2, section 4. Examples: checking references, a referee report, turning a paper into slides, coding interview transcripts. AI is very good at a first draft of a skill.
@@ -598,6 +598,45 @@ Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen tha
 :::
 
 ## The question: do big events change when babies are born? {#question}
+
+::: {.qfig}
+```{=html}
+<svg viewBox="0 0 1120 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The World Cup final on 18 December 2022, nine months, then September 2023: more births in Argentina?">
+<style>
+.qfig .m { font: 600 15px 'Source Sans 3', sans-serif; fill: #6E665A; }
+.qfig .y { font: 600 13px 'Source Sans 3', sans-serif; fill: #6E665A; letter-spacing: 0.08em; }
+.qfig .eye { font: 700 13px 'Source Sans 3', sans-serif; letter-spacing: 0.14em; }
+.qfig .big { font: 800 27px Alegreya, Georgia, serif; }
+.qfig .sm { font: 400 17px 'Source Serif 4', Georgia, serif; }
+</style>
+<defs><marker id="qarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C8431C"/></marker></defs>
+<rect x="0" y="66" width="236" height="134" rx="10" fill="#15120F"/>
+<rect x="0.5" y="66.5" width="235" height="133" rx="10" fill="none" stroke="#F2A51C" stroke-opacity="0.5"/>
+<text x="20" y="98" class="eye" fill="#F6E9C6">18 DECEMBER 2022</text>
+<text x="20" y="136" class="big" fill="#F2A51C">World Cup final</text>
+<text x="20" y="168" class="sm" fill="#F6E9C6">Argentina wins</text>
+<line x1="236" y1="170" x2="884" y2="170" stroke="#15120F" stroke-width="2"/>
+<line x1="270" y1="164" x2="270" y2="176" stroke="#15120F" stroke-width="2"/><text x="270" y="199" text-anchor="middle" class="m">Dec</text>
+<line x1="334" y1="164" x2="334" y2="176" stroke="#15120F" stroke-width="2"/><text x="334" y="199" text-anchor="middle" class="m">Jan</text>
+<line x1="399" y1="164" x2="399" y2="176" stroke="#15120F" stroke-width="2"/><text x="399" y="199" text-anchor="middle" class="m">Feb</text>
+<line x1="463" y1="164" x2="463" y2="176" stroke="#15120F" stroke-width="2"/><text x="463" y="199" text-anchor="middle" class="m">Mar</text>
+<line x1="528" y1="164" x2="528" y2="176" stroke="#15120F" stroke-width="2"/><text x="528" y="199" text-anchor="middle" class="m">Apr</text>
+<line x1="592" y1="164" x2="592" y2="176" stroke="#15120F" stroke-width="2"/><text x="592" y="199" text-anchor="middle" class="m">May</text>
+<line x1="657" y1="164" x2="657" y2="176" stroke="#15120F" stroke-width="2"/><text x="657" y="199" text-anchor="middle" class="m">Jun</text>
+<line x1="721" y1="164" x2="721" y2="176" stroke="#15120F" stroke-width="2"/><text x="721" y="199" text-anchor="middle" class="m">Jul</text>
+<line x1="786" y1="164" x2="786" y2="176" stroke="#15120F" stroke-width="2"/><text x="786" y="199" text-anchor="middle" class="m">Aug</text>
+<line x1="850" y1="164" x2="850" y2="176" stroke="#15120F" stroke-width="2"/><text x="850" y="199" text-anchor="middle" class="m">Sep</text>
+<text x="270" y="219" text-anchor="middle" class="y">2022</text>
+<text x="334" y="219" text-anchor="middle" class="y">2023</text>
+<path d="M270,152 Q560,6 846,150" fill="none" stroke="#C8431C" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#qarrow)"/>
+<text x="560" y="66" text-anchor="middle" class="big" fill="#C8431C" style="font-size:24px">nine months</text>
+<rect x="884" y="66" width="236" height="134" rx="10" fill="#FBF3D6" stroke="#15120F" stroke-width="2"/>
+<text x="904" y="98" class="eye" fill="#6E665A">SEPTEMBER 2023</text>
+<text x="904" y="136" class="big" fill="#15120F">More births</text>
+<text x="904" y="170" class="big" fill="#15120F">in Argentina?</text>
+</svg>
+```
+:::
 
 ::: {.prose}
 Newspapers love the baby boom nine months after a big match or a blackout. Researchers in sociology, demography, medicine and economics have checked it, and they don't all agree.
@@ -830,19 +869,22 @@ The memo of Task 5 is a good first source. Then change the look: ask for your un
 ## Date stamp {#date-stamp visibility="uncounted"}
 
 ::: {.prose}
-This version: 2026-12-03 (v1.2).
+This version: 2026-12-03 (v1.3).
 
-Previous versions: v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
+Previous versions: v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
 
 Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
 :::
 
 <!--
 Document metadata:
-- Version: v1.2
+- Version: v1.3
 - Date: 2026-12-03
-- Based on: v1.1 (2026-12-03)
-- Changes in v1.2: the site's poster look for the title, the section breaks and the closing
+- Based on: v1.2 (2026-12-03)
+- Changes in v1.3: a timeline graphic on the question slide (World Cup final, nine months,
+  births in Argentina?); links checked; links to other people's skill collections removed.
+Earlier, v1.2
+- Changes: the site's poster look for the title, the section breaks and the closing
   slide (night ground, ember glow, amber capitals, part-number tile, course map); content
   slides top-aligned; ruled columns and number badges in place of filled cards; larger text.
 Earlier, v1.1

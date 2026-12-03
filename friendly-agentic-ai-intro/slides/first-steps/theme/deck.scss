@@ -494,3 +494,6 @@ $dusk: #1C3331;
   top: 0.05em; width: 1.45em; height: 1.45em; display: flex; align-items: center; justify-content: center;
   font: 800 0.82em/1 $display; color: $amber; background: $night; border-radius: 6px;
 }
+
+/* The timeline on the question slide */
+.reveal .qfig svg { display: block; width: 100%; max-width: 1120px; height: auto; margin: 0 auto 22px; }
