@@ -1063,7 +1063,7 @@ src: url(data:font/ttf;base64,AAEAAAARAQAABAAQQkFTRVT/bggAAAHIAAAARkdERUbZP9lXAA
 
 <section id="title-slide" data-background-color="#15120F" data-eyebrow="A mini course in seven parts" class="quarto-title-block center">
   <h1 class="title">Friendly Introduction to Agentic AI</h1>
-  <p class="subtitle">for Social Scientists · Overview, setup and first steps</p>
+  <p class="subtitle">for Social Scientists · Overview, setup, first steps and a paper in 50 minutes</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -1102,7 +1102,7 @@ display:block!important;
 <div class="prose">
 <p>They are part of the course <em>Friendly Introduction to Agentic AI for Social Scientists</em>. Every prompt to copy, the starter files and the papers are on its pages.</p>
 <p><a href="https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/" class="url">gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/</a></p>
-<p>This deck covers the overview, Setup (Part 1) and First steps (Part 2).</p>
+<p>This deck covers the overview, Setup (Part 1), First steps (Part 2) and A paper in 50 minutes (Part 3).</p>
 </div>
 <aside class="notes">
 <p>Say where the pages are, and that the slides are a summary: the pages are the reference.</p>
@@ -1876,6 +1876,63 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
+<section id="knows" class="slide level2">
+<h2>It answers from memory, from the web, or from your files</h2>
+<div class="stats">
+<div class="stat">
+<p><span class="k">Memory</span> <span class="l">It learned from a huge amount of text, up to a cutoff date. It stores patterns from that text, and it cannot open page 12 of a paper. Strong on what is common, weak on details such as a number, a page or a reference.</span></p>
+</div>
+<div class="stat">
+<p><span class="k a">The web</span> <span class="l">It can search and read pages now. More recent, but you see little of what it read, and how.</span></p>
+</div>
+<div class="stat">
+<p><span class="k c">Your files</span> <span class="l">What is in the folder, read in this session. It can quote and give the page, and you can open that page.</span></p>
+</div>
+</div>
+<p><span class="note">A fluent answer looks the same in all three cases. So ask where it comes from.</span></p>
+<aside class="notes">
+<p>This is the reason behind the routines of Part 2. Memory is compressed: the model reconstructs what it read. That is where invented references and wrong page numbers come from. The web helps with what is recent, but it is hard to see which pages it used. Only the files in the folder give an answer you can trace.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="knowledge-base" class="slide level2">
+<h2>A folder of sources and a script make an answer you can check</h2>
+<div class="split even cols">
+<div class="prose">
+<p><span class="colhead">A local knowledge base</span></p>
+<p>The papers as PDFs, an extract of each with quotes and pages, a list of sources, <code>AGENTS.md</code> and the skills.</p>
+<p>Each session starts from zero, and the folder keeps what earlier sessions found. The agent rereads the right page.</p>
+</div>
+<div class="prose">
+<p><span class="colhead">Code</span></p>
+<p>A count, a mean or a regression comes from a script. The script stays in the folder: you can rerun it, and someone else can read it.</p>
+<p>That is why we set up Python.</p>
+</div>
+</div>
+<p><span class="note">Task 4 tests this: you ask about births in Argentina, and the answer is not in your papers.</span></p>
+<aside class="notes">
+<p>The five tasks build such a folder: the papers, the extracts, SOURCES.md, the README. The good answer to the Argentina question is “not in the files”. An answer with numbers came from memory or the web.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
 <section id="tasks-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 2 · in class" data-here="2">
 <h2>Five tasks, in one session</h2>
 <aside class="notes">
@@ -2140,6 +2197,192 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
+<section id="part3-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 3 of 7 · live demo" data-no="3" data-here="3">
+<h2>A paper in 50 minutes</h2>
+<aside class="notes">
+<p>We gave the agent the prompt at the start of the session, in an empty folder, in Auto mode. Now we look at what it is doing.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="p3-what" class="slide level2">
+<h2>One prompt, and the agent runs the whole project</h2>
+<div class="prose">
+<p>In Part 2: one task, one check, then the next. Now the opposite: one prompt, from the question and the data to a short paper and a slide deck.</p>
+<p>The question: <strong>does the World Cup change the number of births?</strong> The agent was told to ignore the literature. You have read part of it, so you read its paper as a referee.</p>
+</div>
+<aside class="notes">
+<p>Part 3, “What happens in this part?”. Show the folder filling up as you talk.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="p3-prompt" class="slide level2">
+<h2>The prompt: a question, an audience, nine tasks</h2>
+<div class="split even cols">
+<div class="prose">
+<p><span class="colhead">What it asks for</span></p>
+<ol type="1">
+<li>Set up the folder.</li>
+<li>Fertility and World Cup data; save the raw data.</li>
+<li>A credible identification strategy, and the mechanisms.</li>
+<li>Good charts and tables.</li>
+<li>Python or R, readable code.</li>
+<li>A paper of 10 to 15 pages, with 8 to 15 references.</li>
+<li>A PDF slide deck.</li>
+<li>A memo of the key decisions.</li>
+<li>Ignore existing studies.</li>
+</ol>
+</div>
+<div class="prose">
+<p><span class="colhead">What it leaves open</span></p>
+<p>Which data, which countries, which years, which method. Each is a choice the agent makes on its own.</p>
+<p>Some tasks do the work of rules: save the raw data, readable code, the decisions memo.</p>
+</div>
+</div>
+<p><span class="source">The prompt as a file: <a href="https://github.com/gabors-data-analysis/da-w-ai/blob/main/friendly-agentic-ai-intro/starter/world-cup/initial_prompt.md">initial_prompt.md</a>, typos included.</span></p>
+<aside class="notes">
+<p>Open the file and read it aloud, typos included. The audience asks for “digestible for other social scientists”; the frame asks for an allegory. Task 9 makes the design the agent’s own.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="p3-missing" class="slide level2">
+<h2>Three things are not in the prompt: a stop, a review, a reference check</h2>
+<div class="stats">
+<div class="stat">
+<p><span class="k">A stop</span> <span class="l">It never says “show me the plan and wait”. The agent picks the data, the sample and the method, and goes on.</span></p>
+</div>
+<div class="stat">
+<p><span class="k">A review</span> <span class="l">Nobody reads the results with fresh eyes, and nobody reruns the code.</span></p>
+</div>
+<div class="stat">
+<p><span class="k">A reference check</span> <span class="l">It asks for 8 to 15 references, and for no check of any of them.</span></p>
+</div>
+</div>
+<p><span class="note">No <code>AGENTS.md</code> and no skills either: a bare prompt. What a prompt doesn’t ask for, you can’t count on.</span></p>
+<aside class="notes">
+<p>The agent may do some of this on its own. Assignment 4 puts these pieces back, with skills.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="p3-watch" class="slide level2">
+<h2>What to look for while it works</h2>
+<div class="claims">
+<ul>
+<li><strong>The plan.</strong> Is it the plan you would have made?</li>
+<li><strong>The choices.</strong> A sample, a definition, a method: would you have picked the same?</li>
+<li><strong>The checks.</strong> Does it test its own work? What does it do when a check fails?</li>
+<li><strong>The sources.</strong> Where does each number and each reference come from: a file, the web, or memory?</li>
+<li><strong>The files.</strong> What gets written where: data, code, charts, the decisions memo, the paper.</li>
+</ul>
+</div>
+<aside class="notes">
+<p>Part 3, “What should you watch during the demo?”. The sources point goes back to the knowledge slides of Part 2. Leave this slide up while the agent works.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="p3-skills" class="slide level2">
+<h2>Skills put back what the prompt left out</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Skill</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>new-project</code></td>
+<td>Sets up a project folder, a README and a status note</td>
+</tr>
+<tr class="even">
+<td><code>blindspot</code></td>
+<td>A fresh look at results before they are interpreted</td>
+</tr>
+<tr class="odd">
+<td><code>referee</code></td>
+<td>Reruns a finished project and files a referee report</td>
+</tr>
+<tr class="even">
+<td><code>ref-check</code></td>
+<td>Checks that every reference exists and is correct</td>
+</tr>
+<tr class="odd">
+<td><code>paper-check</code></td>
+<td>Finds where a draft contradicts itself or its exhibits</td>
+</tr>
+<tr class="even">
+<td><code>deck</code></td>
+<td>Turns a paper into a slide deck</td>
+</tr>
+<tr class="odd">
+<td><code>read-pdf</code>, <code>decision-log</code></td>
+<td>The two from Part 2</td>
+</tr>
+</tbody>
+</table>
+<p><span class="source">All eight: <a href="https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills">the course’s starter skills</a> on GitHub. Five are short adaptations of skills by Scott Cunningham; the folder’s README says which.</span></p>
+<aside class="notes">
+<p>Show the skills in detail while the agent works. The stop: new-project and blindspot. The review: blindspot and referee. The reference check: ref-check. In Assignment 4 participants rewrite the prompt so that it calls them.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
 <section id="after-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 4 of 7 · Assignments" data-no="4" data-here="4">
 <h2>After class</h2>
 <aside class="notes">
@@ -2315,16 +2558,20 @@ display:block!important;
 <section id="date-stamp" class="slide level2" data-visibility="uncounted">
 <h2>Date stamp</h2>
 <div class="prose">
-<p>This version: 2026-12-03 (v1.3).</p>
-<p>Previous versions: v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).</p>
+<p>This version: 2026-12-03 (v1.4).</p>
+<p>Previous versions: v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).</p>
 <p>Course pages: <a href="https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/">gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/</a></p>
 </div>
 <!--
 Document metadata:
-- Version: v1.3
+- Version: v1.4
 - Date: 2026-12-03
-- Based on: v1.2 (2026-12-03)
-- Changes in v1.3: a timeline graphic on the question slide (World Cup final, nine months,
+- Based on: v1.3 (2026-12-03)
+- Changes in v1.4: two slides on where the model's answers come from and why a folder of
+  sources and code help (before the five tasks); Part 3 section: divider, the run, the
+  prompt, what is missing, what to look for, the skills.
+Earlier, v1.3
+- Changes: a timeline graphic on the question slide (World Cup final, nine months,
   births in Argentina?); links checked; links to other people's skill collections removed.
 Earlier, v1.2
 - Changes: the site's poster look for the title, the section breaks and the closing
@@ -2345,7 +2592,7 @@ When you change the deck: bump the version in the footer (YAML), on this slide, 
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-03 v1.3</p>
+<p>Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-03 v1.4</p>
 </div>
 </div></div>
 

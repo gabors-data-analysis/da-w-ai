@@ -1,6 +1,6 @@
 # Class slides — plan
 
-Overview, Setup and Part 2 of the Friendly Introduction to Agentic AI, for the class.
+Overview, Setup, Part 2 and Part 3 of the Friendly Introduction to Agentic AI, for the class.
 The course pages stay the reference: every prompt to copy is there.
 
 ## Frame
@@ -40,25 +40,35 @@ Part 2 · First steps
 23 Permission modes: Manual for Task 1, then Auto.
 24 AGENTS.md: concept, how the agent uses it, link to ours.
 25 Skills: what, three ways to get one, links to examples.
-26 Divider: five tasks, one session.
-27 The question, and its link to Part 3 (the World Cup).
-28 The five tasks.
-29 Long answers: read the end, then do the check.
-30 Task 2: check that each PDF is a paper.
-31 Task 3: agree the checks, check two quotes.
-32 Task 4: Argentina, then read the README.
-33 Task 5: the memo; does every claim carry a page?
-34 On screen during playtime.
-35 Debrief.
+26 Where answers come from: memory, the web, your files.
+27 Why a folder of sources and code help (Task 4 tests it).
+28 Divider: five tasks, one session.
+29 The question, with the World Cup timeline, and its link to Part 3.
+30 The five tasks.
+31 Long answers: read the end, then do the check.
+32 Task 2: check that each PDF is a paper.
+33 Task 3: agree the checks, check two quotes.
+34 Task 4: Argentina, then read the README.
+35 Task 5: the memo; does every claim carry a page?
+36 On screen during playtime.
+37 Debrief.
+
+Part 3 · A paper in 50 minutes (the prompt runs from the start of the session)
+38 Divider.
+39 One prompt, the whole project; the question.
+40 The prompt: what it asks for, what it leaves open (link to initial_prompt.md).
+41 What is missing: a stop, a review, a reference check.
+42 What to look for while it works.
+43 The skills that put the missing pieces back; show them in detail live.
 
 After class
-36 Divider.
-37 Part 4, Assignments.
-38 Closing question.
+44 Divider.
+45 Part 4, Assignments.
+46 Closing question.
 
 Make slides like these
-39 Divider.
-40 One text file, one web page: Quarto and reveal.js.
-41 A prompt to make one from the memo.
+47 Divider.
+48 One text file, one web page: Quarto and reveal.js.
+49 A prompt to make one from the memo.
 
 Appendix (uncounted): what the starter AGENTS.md asks; when something goes wrong; date stamp.

@@ -1,6 +1,6 @@
 ---
 title: "Friendly Introduction to Agentic AI"
-subtitle: "for Social Scientists · Overview, setup and first steps"
+subtitle: "for Social Scientists · Overview, setup, first steps and a paper in 50 minutes"
 author: "Gábor Békés (CEU)"
 date: "2026-12-03"
 title-slide-attributes:
@@ -25,7 +25,7 @@ format:
     hash: true
     history: false
     auto-stretch: false
-    footer: "Friendly Introduction to Agentic AI · Overview, setup and first steps · 2026-12-03 v1.3"
+    footer: "Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-03 v1.4"
     include-in-header: theme/fonts.html
     include-after-body: theme/coursemap.html
 ---
@@ -54,7 +54,7 @@ They are part of the course *Friendly Introduction to Agentic AI for Social Scie
 
 [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/){.url}
 
-This deck covers the overview, Setup (Part 1) and First steps (Part 2).
+This deck covers the overview, Setup (Part 1), First steps (Part 2) and A paper in 50 minutes (Part 3).
 :::
 
 ::: {.notes}
@@ -591,6 +591,54 @@ We start with `read-pdf` and `decision-log`.
 Part 2, section 4. Examples: checking references, a referee report, turning a paper into slides, coding interview transcripts. AI is very good at a first draft of a skill.
 :::
 
+## It answers from memory, from the web, or from your files {#knows}
+
+::: {.stats}
+::: {.stat}
+[Memory]{.k}
+[It learned from a huge amount of text, up to a cutoff date. It stores patterns from that text, and it cannot open page 12 of a paper. Strong on what is common, weak on details such as a number, a page or a reference.]{.l}
+:::
+::: {.stat}
+[The web]{.k .a}
+[It can search and read pages now. More recent, but you see little of what it read, and how.]{.l}
+:::
+::: {.stat}
+[Your files]{.k .c}
+[What is in the folder, read in this session. It can quote and give the page, and you can open that page.]{.l}
+:::
+:::
+
+[A fluent answer looks the same in all three cases. So ask where it comes from.]{.note}
+
+::: {.notes}
+This is the reason behind the routines of Part 2. Memory is compressed: the model reconstructs what it read. That is where invented references and wrong page numbers come from. The web helps with what is recent, but it is hard to see which pages it used. Only the files in the folder give an answer you can trace.
+:::
+
+## A folder of sources and a script make an answer you can check {#knowledge-base}
+
+::: {.split .even .cols}
+::: {.prose}
+[A local knowledge base]{.colhead}
+
+The papers as PDFs, an extract of each with quotes and pages, a list of sources, `AGENTS.md` and the skills.
+
+Each session starts from zero, and the folder keeps what earlier sessions found. The agent rereads the right page.
+:::
+::: {.prose}
+[Code]{.colhead}
+
+A count, a mean or a regression comes from a script. The script stays in the folder: you can rerun it, and someone else can read it.
+
+That is why we set up Python.
+:::
+:::
+
+[Task 4 tests this: you ask about births in Argentina, and the answer is not in your papers.]{.note}
+
+::: {.notes}
+The five tasks build such a folder: the papers, the extracts, SOURCES.md, the README. The good answer to the Argentina question is "not in the files". An answer with numbers came from memory or the web.
+:::
+
 ## Five tasks, in one session {.divider .center #tasks-divider background-color="#15120F" eyebrow="Part 2 · in class" here="2"}
 
 ::: {.notes}
@@ -776,6 +824,110 @@ Leave this slide on screen during playtime. Walk around. Collect stories for the
 Ten minutes. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.
 :::
 
+## A paper in 50 minutes {.divider .center #part3-divider background-color="#15120F" eyebrow="Part 3 of 7 · live demo" no="3" here="3"}
+
+::: {.notes}
+We gave the agent the prompt at the start of the session, in an empty folder, in Auto mode. Now we look at what it is doing.
+:::
+
+## One prompt, and the agent runs the whole project {#p3-what}
+
+::: {.prose}
+In Part 2: one task, one check, then the next. Now the opposite: one prompt, from the question and the data to a short paper and a slide deck.
+
+The question: **does the World Cup change the number of births?** The agent was told to ignore the literature. You have read part of it, so you read its paper as a referee.
+:::
+
+::: {.notes}
+Part 3, "What happens in this part?". Show the folder filling up as you talk.
+:::
+
+## The prompt: a question, an audience, nine tasks {#p3-prompt}
+
+::: {.split .even .cols}
+::: {.prose}
+[What it asks for]{.colhead}
+
+1. Set up the folder.
+2. Fertility and World Cup data; save the raw data.
+3. A credible identification strategy, and the mechanisms.
+4. Good charts and tables.
+5. Python or R, readable code.
+6. A paper of 10 to 15 pages, with 8 to 15 references.
+7. A PDF slide deck.
+8. A memo of the key decisions.
+9. Ignore existing studies.
+:::
+::: {.prose}
+[What it leaves open]{.colhead}
+
+Which data, which countries, which years, which method. Each is a choice the agent makes on its own.
+
+Some tasks do the work of rules: save the raw data, readable code, the decisions memo.
+:::
+:::
+
+[The prompt as a file: [initial_prompt.md](https://github.com/gabors-data-analysis/da-w-ai/blob/main/friendly-agentic-ai-intro/starter/world-cup/initial_prompt.md), typos included.]{.source}
+
+::: {.notes}
+Open the file and read it aloud, typos included. The audience asks for "digestible for other social scientists"; the frame asks for an allegory. Task 9 makes the design the agent's own.
+:::
+
+## Three things are not in the prompt: a stop, a review, a reference check {#p3-missing}
+
+::: {.stats}
+::: {.stat}
+[A stop]{.k}
+[It never says "show me the plan and wait". The agent picks the data, the sample and the method, and goes on.]{.l}
+:::
+::: {.stat}
+[A review]{.k}
+[Nobody reads the results with fresh eyes, and nobody reruns the code.]{.l}
+:::
+::: {.stat}
+[A reference check]{.k}
+[It asks for 8 to 15 references, and for no check of any of them.]{.l}
+:::
+:::
+
+[No `AGENTS.md` and no skills either: a bare prompt. What a prompt doesn't ask for, you can't count on.]{.note}
+
+::: {.notes}
+The agent may do some of this on its own. Assignment 4 puts these pieces back, with skills.
+:::
+
+## What to look for while it works {#p3-watch}
+
+::: {.claims}
+- **The plan.** Is it the plan you would have made?
+- **The choices.** A sample, a definition, a method: would you have picked the same?
+- **The checks.** Does it test its own work? What does it do when a check fails?
+- **The sources.** Where does each number and each reference come from: a file, the web, or memory?
+- **The files.** What gets written where: data, code, charts, the decisions memo, the paper.
+:::
+
+::: {.notes}
+Part 3, "What should you watch during the demo?". The sources point goes back to the knowledge slides of Part 2. Leave this slide up while the agent works.
+:::
+
+## Skills put back what the prompt left out {#p3-skills}
+
+| Skill | What it does |
+|---|---|
+| `new-project` | Sets up a project folder, a README and a status note |
+| `blindspot` | A fresh look at results before they are interpreted |
+| `referee` | Reruns a finished project and files a referee report |
+| `ref-check` | Checks that every reference exists and is correct |
+| `paper-check` | Finds where a draft contradicts itself or its exhibits |
+| `deck` | Turns a paper into a slide deck |
+| `read-pdf`, `decision-log` | The two from Part 2 |
+
+[All eight: [the course's starter skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills) on GitHub. Five are short adaptations of skills by Scott Cunningham; the folder's README says which.]{.source}
+
+::: {.notes}
+Show the skills in detail while the agent works. The stop: new-project and blindspot. The review: blindspot and referee. The reference check: ref-check. In Assignment 4 participants rewrite the prompt so that it calls them.
+:::
+
 ## After class {.divider .center #after-divider background-color="#15120F" eyebrow="Part 4 of 7 · Assignments" no="4" here="4"}
 
 ::: {.notes}
@@ -869,19 +1021,23 @@ The memo of Task 5 is a good first source. Then change the look: ask for your un
 ## Date stamp {#date-stamp visibility="uncounted"}
 
 ::: {.prose}
-This version: 2026-12-03 (v1.3).
+This version: 2026-12-03 (v1.4).
 
-Previous versions: v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
+Previous versions: v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
 
 Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
 :::
 
 <!--
 Document metadata:
-- Version: v1.3
+- Version: v1.4
 - Date: 2026-12-03
-- Based on: v1.2 (2026-12-03)
-- Changes in v1.3: a timeline graphic on the question slide (World Cup final, nine months,
+- Based on: v1.3 (2026-12-03)
+- Changes in v1.4: two slides on where the model's answers come from and why a folder of
+  sources and code help (before the five tasks); Part 3 section: divider, the run, the
+  prompt, what is missing, what to look for, the skills.
+Earlier, v1.3
+- Changes: a timeline graphic on the question slide (World Cup final, nine months,
   births in Argentina?); links checked; links to other people's skill collections removed.
 Earlier, v1.2
 - Changes: the site's poster look for the title, the section breaks and the closing
