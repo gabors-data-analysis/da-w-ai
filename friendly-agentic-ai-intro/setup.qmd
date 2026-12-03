@@ -74,8 +74,8 @@ The agent asks your permission to open the page: click **Allow once**. If the ag
 
 The free Claude plan has no agent. For this course you need **Claude Pro**: \$20 a month, or \$17 a month paid for a year. You can cancel any time, so one month is enough to try. Prices as of November 2026; see [claude.com/pricing](https://claude.com/pricing).
 
-- **Usage limits.** Every plan has a limit that resets every five hours, and a weekly one. Long sessions, large files and the strongest models use it up faster. When you hit it, you wait until it resets. Pro is enough for this course and for light regular use.
-- **More usage.** **Max** (\$100 a month) gives five times the usage of Pro, and **Ultra** (\$200) more still. Move up only when you keep hitting the limit.
+- **Usage limits.** Pro has a limit that resets every five hours, and a weekly one. Long sessions, large files and the strongest models use it up faster. When you hit it, you wait until it resets. Pro is enough for this course and for light regular use.
+- **More usage.** **Max** (\$100 a month) gives five times the usage of Pro, and **Ultra** (\$200) ten times the weekly usage, with no five-hour limit. Move up only when you keep hitting the limit.
 - **Through your university.** Ask whether it has a Claude **Team** or **Enterprise** plan. These include the agent, and conversations on them are not used to train models. On Pro and Max, training is a setting you choose: switch it off (see the box below).
 - **The alternatives** cost about the same: ChatGPT Plus (\$20) includes OpenAI's Codex, and Google AI Pro (about \$20) raises the limits of Antigravity, which also has a free tier. See the box below.
 :::

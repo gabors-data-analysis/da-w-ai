@@ -982,8 +982,8 @@ margin-left: auto;
 margin-right: 0; }
 </style>
   <!-- The course's faces: Alegreya for titles, Source Serif 4 for text, Source Sans 3 for labels,
-       Source Code Pro for prompts. Each has a system fallback in the theme, so the deck still
-       presents offline; the fonts are the one thing that needs the network. -->
+       Source Code Pro for prompts. Quarto copies them into index.html when it renders (embed-resources),
+       so the finished deck presents offline. Each also has a system fallback in the theme. -->
   <link href="data:text/html; charset=utf-8;charset=utf-8,%3Chtml%20lang%3D%22en%22%20dir%3Dltr%3E%3Cmeta%20charset%3Dutf%2D8%3E%3Cmeta%20name%3Dviewport%20content%3D%22initial%2Dscale%3D1%2C%20minimum%2Dscale%3D1%2C%20width%3Ddevice%2Dwidth%22%3E%3Ctitle%3EError%20404%20%28Not%20Found%29%21%211%3C%2Ftitle%3E%3Cstyle%3E%2A%7Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Ccode%7Bfont%3A15px%2F22px%20arial%2Csans%2Dserif%7Dhtml%7Bbackground%3A%23fff%3Bcolor%3A%23222%3Bpadding%3A15px%7Dbody%7Bcolor%3A%23222%3Btext%2Dalign%3Aunset%3Bmargin%3A7%25%20auto%200%3Bmax%2Dwidth%3A390px%3Bmin%2Dheight%3A180px%3Bpadding%3A30px%200%2015px%3B%7D%2A%20%3E%20body%7Bbackground%3Aurl%28%2F%2Fwww%2Egoogle%2Ecom%2Fimages%2Ferrors%2Frobot%2Epng%29%20100%25%205px%20no%2Drepeat%3Bpadding%2Dright%3A205px%7Dp%7Bmargin%3A11px%200%2022px%3Boverflow%3Ahidden%7Dpre%7Bwhite%2Dspace%3Apre%2Dwrap%3B%7Dins%7Bcolor%3A%23777%3Btext%2Ddecoration%3Anone%7Da%20img%7Bborder%3A0%7D%40media%20screen%20and%20%28max%2Dwidth%3A772px%29%7Bbody%7Bbackground%3Anone%3Bmargin%2Dtop%3A0%3Bmax%2Dwidth%3Anone%3Bpadding%2Dright%3A0%7D%7D%23logo%7Bbackground%3Aurl%28%2F%2Fwww%2Egoogle%2Ecom%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo%5Fcolor%5F150x54dp%2Epng%29%20no%2Drepeat%3Bmargin%2Dleft%3A%2D5px%7D%40media%20only%20screen%20and%20%28min%2Dresolution%3A192dpi%29%7B%23logo%7Bbackground%3Aurl%28%2F%2Fwww%2Egoogle%2Ecom%2Fimages%2Fbranding%2Fgooglelogo%2F2x%2Fgooglelogo%5Fcolor%5F150x54dp%2Epng%29%20no%2Drepeat%200%25%200%25%2F100%25%20100%25%3B%2Dmoz%2Dborder%2Dimage%3Aurl%28%2F%2Fwww%2Egoogle%2Ecom%2Fimages%2Fbranding%2Fgooglelogo%2F2x%2Fgooglelogo%5Fcolor%5F150x54dp%2Epng%29%200%7D%7D%40media%20only%20screen%20and%20%28%2Dwebkit%2Dmin%2Ddevice%2Dpixel%2Dratio%3A2%29%7B%23logo%7Bbackground%3Aurl%28%2F%2Fwww%2Egoogle%2Ecom%2Fimages%2Fbranding%2Fgooglelogo%2F2x%2Fgooglelogo%5Fcolor%5F150x54dp%2Epng%29%20no%2Drepeat%3B%2Dwebkit%2Dbackground%2Dsize%3A100%25%20100%25%7D%7D%23logo%7Bdisplay%3Ainline%2Dblock%3Bheight%3A54px%3Bwidth%3A150px%7D%3C%2Fstyle%3E%3Cmain%20id%3D%22af%2Derror%2Dcontainer%22%20role%3D%22main%22%3E%3Ca%20href%3D%2F%2Fwww%2Egoogle%2Ecom%3E%3Cspan%20id%3Dlogo%20aria%2Dlabel%3DGoogle%20role%3Dimg%3E%3C%2Fspan%3E%3C%2Fa%3E%3Cp%3E%3Cb%3E404%2E%3C%2Fb%3E%20%3Cins%3EThat%E2%80%99s%20an%20error%2E%3C%2Fins%3E%3Cp%3EThe%20requested%20URL%20was%20not%20found%20on%20this%20server%2E%20%3Cins%3EThat%E2%80%99s%20all%20we%20know%2E%3C%2Fins%3E%3C%2Fmain%3E" rel="preconnect">
   <style type="text/css">@font-face {
 font-family: 'Alegreya';
@@ -1118,10 +1118,31 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
+<section id="start-demo" class="slide level2">
+<h2>First, we start a paper: the agent works while we talk</h2>
+<div class="prose">
+<p>The question: <strong>does the World Cup change the number of births?</strong></p>
+<p>One prompt, in an empty folder. The agent finds the data, chooses a method, makes the charts, and writes a short paper and a slide deck. It takes about an hour.</p>
+<p><span class="note">We come back to it in the second hour. What it makes is a first draft, and you will be its referees.</span></p>
+</div>
+<aside class="notes">
+<p>Five minutes, live. Show the empty folder, open a new session in it, in Auto mode. Start the run as on the Part 3 page: “Read initial_prompt.md and carry out its tasks.” Don’t explain the prompt yet: that is Part 3. Then back to the slides. Look at it once more when playtime starts.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
 <section id="overview-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Who, what, and where" data-here="0">
 <h2>Overview</h2>
 <aside class="notes">
-<p>Who the course is for, what an agent is, what it can and can’t do.</p>
+<p>Who the course is for, what an agent is, what it can and can’t do. About 14 minutes, to 0:22.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1315,24 +1336,24 @@ display:block!important;
 }</style></aside>
 </section>
 <section id="limits" class="slide level2">
-<h2>It has limits, and each needs a routine</h2>
+<h2>It has limits, and each has a routine</h2>
 <div class="stats two">
 <div class="stat">
-<p><span class="k c">Language</span> <span class="l">It writes fluent, confident prose, also when it is wrong. A paraphrase can appear in quotation marks.</span></p>
+<p><span class="k c">Language</span> <span class="l">It writes fluent, confident prose, also when it is wrong. So every quote comes with its page, and you check two.</span></p>
 </div>
 <div class="stat">
-<p><span class="k c">Decisions</span> <span class="l">It makes many small decisions for you: which cases to keep, what a concept means. Agree with each, or don’t.</span></p>
+<p><span class="k c">Decisions</span> <span class="l">It makes many small choices for you: which cases to keep, what a concept means. So it keeps a decision log, and you read it.</span></p>
 </div>
 <div class="stat">
-<p><span class="k c">Security</span> <span class="l">What it reads goes to the company’s servers, and it acts on your computer.</span></p>
+<p><span class="k c">Security</span> <span class="l">What it reads goes to the company’s servers, and it acts on your computer. So it gets one folder, with nothing confidential in it.</span></p>
 </div>
 <div class="stat">
-<p><span class="k c">No agency</span> <span class="l">It has no stake in your question. What matters, and whether the answer is right, is your call.</span></p>
+<p><span class="k c">No agency</span> <span class="l">It has no stake in your question. So what matters, and whether the answer is right, stays your call.</span></p>
 </div>
 </div>
-<p><span class="source">Part 2 builds a routine for each.</span></p>
+<p><span class="source">Part 2 builds these routines into every task.</span></p>
 <aside class="notes">
-<p>Overview, the limits paragraph. The routines are those of supervising research assistants and refereeing papers: checks agreed before the work, a decision log, one folder and permissions, and the final say.</p>
+<p>Overview, the limits paragraph. Don’t dwell on the limits: the point is that each has a routine, and the routines are those of supervising research assistants and refereeing papers. A typical language mistake is a paraphrase in quotation marks.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1426,7 +1447,7 @@ display:block!important;
 </div>
 </div>
 <aside class="notes">
-<p>Show the site once, and the course map at the top of each page. Today: the overview, Setup (done at home), and Part 2. Part 3 is the live demo; Part 4 the homework.</p>
+<p>Show the site once, and the course map at the top of each page. Today: the overview, Setup (done at home), Part 2, and Part 3, the paper that is being written now. Part 4 is the homework.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1497,7 +1518,7 @@ display:block!important;
 </table>
 <p><span class="source">More in the glossary of the overview.</span></p>
 <aside class="notes">
-<p>Don’t read the table. Point at three: session (it starts fresh, hence AGENTS.md), permission mode, and skill. The others come up as we go.</p>
+<p>Short of time: skip this slide. Don’t read the table. Point at three: session (it starts fresh, hence AGENTS.md), permission mode, and skill. The others come up as we go.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1513,7 +1534,7 @@ display:block!important;
 <section id="setup-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 1 of 7" data-no="1" data-here="1">
 <h2>Setup</h2>
 <aside class="notes">
-<p>Done at home, about an hour. Two slides: what we use, and what should work by now.</p>
+<p>Done at home, about an hour. Two slides, three minutes: what we use, and what should work by now.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1563,7 +1584,7 @@ display:block!important;
 <li>The <strong>Code</strong> tab opens, and the environment says <em>This computer</em>.</li>
 <li><code>first-project</code> is open in it, in <strong>Manual</strong> mode.</li>
 <li><code>output/test_chart.png</code> exists: Python works.</li>
-<li>Typora opens <code>.md</code> files.</li>
+<li>Typora, or another editor, opens <code>.md</code> files.</li>
 <li>Training is switched off: Settings, Privacy.</li>
 <li>Task 1 of Part 2 is done: <code>AGENTS.md</code> and two skills are in the folder.</li>
 </ul>
@@ -1585,7 +1606,7 @@ display:block!important;
 <section id="part2" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 2 of 7" data-no="2" data-here="2">
 <h2>First steps</h2>
 <aside class="notes">
-<p>First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. Then five tasks.</p>
+<p>First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. About 17 minutes, to 0:42. Then five tasks.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1780,7 +1801,7 @@ display:block!important;
 </div>
 <p><span class="source">Start with the default. Run the same task with two models and compare. List prices, November 2026.</span></p>
 <aside class="notes">
-<p>Setup, “Which model should you use?”, and Part 6, “Which model for which task?”. Open-weights: the maker publishes the model, so any company can run it, and competition keeps the price low. With a subscription the price shows up as the usage limit. On Pro, Fable is paid from usage credits. A stronger model is no substitute for checking. Write down which model you used.</p>
+<p>Short of time: skip this slide, it is on the Setup page. Setup, “Which model should you use?”, and Part 6, “Which model for which task?”. Open-weights: the maker publishes the model, so any company can run it, and competition keeps the price low. With a subscription the price shows up as the usage limit. On Pro, Fable is paid from usage credits. A stronger model is no substitute for checking. Write down which model you used.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1809,7 +1830,7 @@ display:block!important;
 <p><span class="note">Back to Manual when the work matters: confidential material, the only copy of a file, anything hard to undo.</span></p>
 </div>
 <aside class="notes">
-<p>Clicking through every step teaches little after the first time, and the output is more than anyone can follow. Auto is in the mode selector under the prompt box, on all plans. The documentation says plainly that its check does not guarantee safety.</p>
+<p>Clicking through every step teaches little after the first time, and the output is more than anyone can follow. Auto is in the mode selector under the prompt box. If someone’s selector has no Auto, Accept edits will do. The documentation says plainly that its check does not guarantee safety.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1936,7 +1957,7 @@ display:block!important;
 <section id="tasks-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 2 · in class" data-here="2">
 <h2>Five tasks, in one session</h2>
 <aside class="notes">
-<p>Playtime, about 35 minutes for Tasks 2 to 5. Task 1 was done at home: reopen that session from the sidebar.</p>
+<p>Three minutes to show the tasks, then about 30 minutes of playtime for Tasks 2 to 5, to 1:15. Task 1 was done at home: reopen that session from the sidebar. Look at the World Cup run once, on the way.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2184,7 +2205,7 @@ display:block!important;
 </ul>
 </div>
 <aside class="notes">
-<p>Ten minutes. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.</p>
+<p>Eight minutes, to 1:23. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2200,7 +2221,7 @@ display:block!important;
 <section id="part3-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 3 of 7 · live demo" data-no="3" data-here="3">
 <h2>A paper in 50 minutes</h2>
 <aside class="notes">
-<p>We gave the agent the prompt at the start of the session, in an empty folder, in Auto mode. Now we look at what it is doing.</p>
+<p>About 27 minutes, to 1:50. We gave the agent the prompt at the start of the session, in an empty folder, in Auto mode. Now we look at what it did. If the run is not finished, or it stalled, show the finished folder we share.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2386,7 +2407,7 @@ display:block!important;
 <section id="after-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="Part 4 of 7 · Assignments" data-no="4" data-here="4">
 <h2>After class</h2>
 <aside class="notes">
-<p>The assignments, and one question to close.</p>
+<p>Six minutes for the assignments, then one question to close, to 2:00.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2471,7 +2492,7 @@ display:block!important;
 <section id="html-divider" class="slide level2 divider center" data-background-color="#15120F" data-eyebrow="One more thing">
 <h2>Make slides like these</h2>
 <aside class="notes">
-<p>For those who make their own teaching slides. Two slides.</p>
+<p>Only if there is time left, or for those who stay. For those who make their own teaching slides. Two slides.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2583,16 +2604,20 @@ display:block!important;
 <section id="date-stamp" class="slide level2" data-visibility="uncounted">
 <h2>Date stamp</h2>
 <div class="prose">
-<p>This version: 2026-12-03 (v1.5).</p>
-<p>Previous versions: v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).</p>
+<p>This version: 2026-12-03 (v1.6).</p>
+<p>Previous versions: v1.5 (2026-12-03), v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).</p>
 <p>Course pages: <a href="https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/">gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/</a></p>
 </div>
 <!--
 Document metadata:
-- Version: v1.5
+- Version: v1.6
 - Date: 2026-12-03
-- Based on: v1.4 (2026-12-03)
-- Changes in v1.5: an Assignment 4 slide (copy the prompt, four changes, ask for three
+- Based on: v1.5 (2026-12-03)
+- Changes in v1.6: a slide at the start to launch the World Cup run; each limit shown
+  with its routine; timings for a two-hour session in the notes; small fixes after a
+  review of statements against the pages and the documentation.
+Earlier, v1.5
+- Changes: an Assignment 4 slide (copy the prompt, four changes, ask for three
   gaps in plain words), after participant feedback; skills-slide notes match it.
 Earlier, v1.4
 - Changes: two slides on where the model's answers come from and why a folder of
@@ -2620,7 +2645,7 @@ When you change the deck: bump the version in the footer (YAML), on this slide, 
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-03 v1.5</p>
+<p>Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-03 v1.6</p>
 </div>
 </div></div>
 

@@ -126,13 +126,15 @@ Note what the agent doesn't bring, too. The question comes from us. So does the 
 
 ## What should you watch during the demo?
 
-Four things are worth following as the agent works.
+Five things are worth following as the agent works.
 
-**The plan.** Before it touches anything, the agent proposes a plan. Is it the plan you would have made?
+**The plan.** The agent usually states a plan before it starts, and then goes on without waiting for you. Is it the plan you would have made?
 
 **The choices.** Each time the agent picks a sample, a definition or a method, ask yourself whether you would have picked the same.
 
 **The checks.** Does it test its own work, as in Task 3 of Part 2? What does it do when a check fails?
+
+**The sources.** Where does each number and each reference come from: a file in the folder, the web, or the model's memory? Only the first can be traced ([Part 2](first-steps.qmd#workflow)).
 
 **The files.** Follow what gets written where: data, code, outputs, the decision memo, the paper.
 

@@ -224,7 +224,7 @@ Write what you installed, and where, in docs/SETUP-NOTES.md.
 It worked if `output/latex_test.pdf` opens. From then on the agent can write in LaTeX and compile the PDF itself. You only read the PDF.
 :::
 
-**Run it.** Start in **Plan** mode and read the plan, as in Task 3 of Part 2. For the run itself, Manual mode means a click for every file. **Accept edits** or **Auto** fits better here ([Part 2](first-steps.qmd#permissions)), as long as the folder holds nothing confidential. Then watch the four things of [Part 3](live-demo.qmd#what-should-you-watch-during-the-demo): the plan, the choices, the checks and the files.
+**Run it.** Start in **Plan** mode and read the plan, as in Task 3 of Part 2. For the run itself, Manual mode means a click for every file. **Accept edits** or **Auto** fits better here ([Part 2](first-steps.qmd#permissions)), as long as the folder holds nothing confidential. Then watch the five things of [Part 3](live-demo.qmd#what-should-you-watch-during-the-demo): the plan, the choices, the checks, the sources and the files.
 
 A long task uses up your usage limit faster than anything in Part 2. If the agent pauses at the limit, nothing is lost: the files are in the folder, and `status.md` says where the work stands. For the choice of model on long tasks, see [Which model should you use?](setup.qmd#which-model)
 
