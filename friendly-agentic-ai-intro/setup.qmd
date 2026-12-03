@@ -333,6 +333,8 @@ A free alternative is **[Zettlr](https://zettlr.com/)**, made for academic writi
     - *Mac:* right-click the file, **Get Info**, choose Typora under **Open with**, and click **Change All**.
     - Or ask the agent: *"Help me make Typora the program that opens .md files."*
 
+**If Typora does not work for you,** you can do without it. A `.md` file is plain text, so any text editor opens it: Notepad on Windows, TextEdit on a Mac. You see the symbols, such as `#` and `**`, and the text reads fine. For a formatted view, upload the file to Google Drive and open it with Google Docs. Wherever this course says "open it in Typora", use your editor instead.
+
 ::: {.callout-note}
 ## If you write code, or plan to
 Use [VS Code](https://code.visualstudio.com/) instead (free). It previews Markdown and also shows the agent's Python, R or Stata code. The main course uses it.
@@ -398,7 +400,7 @@ Before we move on, check that you have:
 - ☐ the Claude desktop app open, with the **Code** tab working;
 - ☐ the `first-project` folder open in the Code tab, in **Manual** mode;
 - ☐ `output/test_chart.png` (Python works) and `docs/SETUP-NOTES.md`;
-- ☐ Typora opening `.md` files.
+- ☐ Typora, or another editor, opening `.md` files.
 
 Setup is done. In Part 2 we put the agent to work on a small project: a pile of papers, extracts you check, and a one-page memo.
 
