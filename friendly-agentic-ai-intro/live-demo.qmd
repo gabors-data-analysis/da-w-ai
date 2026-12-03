@@ -39,9 +39,26 @@ You don't have to: this part is a demo, and we share the folder it produces. If 
 
 1. Make a new, empty folder in `ai-projects`, such as `world-cup`.
 2. Start a new session (**+ New**) and choose that folder.
-3. Switch to **Auto** mode and paste the prompt below.
+3. Switch to **Auto** mode and let the agent download the prompt file, so that it is the same as ours, typos included:
 
-The run takes about an hour and can use up much of your usage limit, especially on Pro. The prompt asks for a PDF paper and PDF slides. These are usually made with LaTeX, a typesetting program that is probably not on your computer. So add one line at the end: *"Write the paper and the slides in Markdown, and convert them to Word and PowerPoint. Do not use LaTeX."* To set up LaTeX later, see [Part 5](after-the-course.qmd#no-latex).
+::: {.prompt}
+``` default
+Download this file exactly (use a download command, do not retype it) and save it as initial_prompt.md in this folder:
+https://raw.githubusercontent.com/gabors-data-analysis/da-w-ai/main/friendly-agentic-ai-intro/starter/world-cup/initial_prompt.md
+Then show me its first ten lines, and wait.
+```
+:::
+
+4. Open `initial_prompt.md` in Typora and read it. Then start the run:
+
+::: {.prompt}
+``` default
+Read initial_prompt.md and carry out its tasks.
+Write the paper and the slides in Markdown, and convert them to Word and PowerPoint. Do not use LaTeX.
+```
+:::
+
+The run takes about an hour and can use up much of your usage limit, especially on Pro. The prompt file asks for a PDF paper and PDF slides. These are usually made with LaTeX, a typesetting program that is probably not on your computer, so the second line asks for Word and PowerPoint instead. If you have LaTeX, drop that line. To set it up later, see [Part 5](after-the-course.qmd#no-latex).
 :::
 
 ::: {.callout-note}
@@ -51,7 +68,7 @@ We share the complete project folder, as the agent left it, with the participant
 
 ## What is in the prompt?
 
-Here is the prompt, exactly as we gave it, typos included.
+Here is the prompt, exactly as we gave it, typos included. It is also a file, [`initial_prompt.md`](https://github.com/gabors-data-analysis/da-w-ai/blob/main/friendly-agentic-ai-intro/starter/world-cup/initial_prompt.md), with a title and a date on top.
 
 ```` default
 ## about
