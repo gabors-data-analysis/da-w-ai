@@ -64,11 +64,12 @@ Part 3 · A paper in 50 minutes (the prompt runs from the start of the session)
 After class
 44 Divider.
 45 Part 4, Assignments.
-46 Closing question.
+46 Assignment 4: copy the prompt, four changes, ask for three gaps.
+47 Closing question.
 
 Make slides like these
-47 Divider.
-48 One text file, one web page: Quarto and reveal.js.
-49 A prompt to make one from the memo.
+48 Divider.
+49 One text file, one web page: Quarto and reveal.js.
+50 A prompt to make one from the memo.
 
 Appendix (uncounted): what the starter AGENTS.md asks; when something goes wrong; date stamp.

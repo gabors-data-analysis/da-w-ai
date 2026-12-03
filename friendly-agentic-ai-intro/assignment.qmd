@@ -212,14 +212,31 @@ As you read, keep your referee notes next to you. For each problem you found, as
 
 ### Rewrite the prompt
 
-The original prompt is in the project folder, as `initial_prompt.md`. Write a new version and save it as `prompt_v2.md`.
+You don't start from an empty page. The original prompt is in the project folder, as `initial_prompt.md`. Copy it, name the copy `prompt_v2.md`, and change the copy.
 
-- **Keep the question and the outputs.** Change how the work is done and checked, not what the paper is about.
-- **Call a skill where it fits**, by typing `/` and its name, as in *"Then run /ref-check on the references."* A skill replaces a paragraph of instructions, so the prompt should not get much longer.
-- **Decide the order.** When should the fresh look at the results come: before or after the paper is written? Who should run the referee: the session that did the work, or a new one?
-- **Add a stop** where you want the agent to wait for you. The original had none.
+Keep the question and the outputs. What changes is how the work is done and checked. You call a skill by typing `/` and its name, as in *"Then run /ref-check on the references."* A skill replaces a paragraph of instructions, so the prompt should not get much longer.
 
-Write it yourself first. Then ask your agent to comment: *"Read initial_prompt.md and prompt_v2.md, and the skills in .claude/skills/. What does my version still leave unchecked? Do not rewrite it."*
+Make four changes, one at a time, and save after each.
+
+1. **Move the rule on the literature to the top.** "Disregard papers on this exact task" holds for the whole project. As task 9, it comes after the data and the method were chosen.
+2. **Add a stop after the design.** The agent shows you the data, the sample and the method, and waits for your OK. Ask it to log each choice with `/decision-log`.
+3. **Put each check where it can still change something.** `/blindspot` looks at the first results, so it runs before the paper is written. `/ref-check` and `/paper-check` run on the draft, before the slides are made, so that their fixes reach the slides too. After each check, say what happens next: fix what it finds, and list what could not be fixed.
+4. **Leave the referee to a new session.** `/referee` will not run in the session that did the work: that session remembers its own reasoning and tends to defend it. So the prompt ends with a stop, and you start a new session yourself and type `/referee`.
+
+`/deck` asks three questions before it starts: the audience, the length of the talk, and the one sentence to remember. Answer them in the prompt, or the agent will guess.
+
+Then ask your agent to comment. Ask for a short answer, or you get a long technical list:
+
+::: {.prompt}
+``` default
+Read initial_prompt.md and prompt_v2.md, and the skills in .claude/skills/.
+Name at most three things my version still leaves unchecked, the most important first.
+For each, write two sentences in plain language for someone who does not code: what could go wrong, and one line I could add to the prompt.
+Do not rewrite my prompt.
+```
+:::
+
+The agent can always find more. Fix the first one or two, and stop there.
 
 ::: {.check}
 **You are done when** `prompt_v2.md` calls at least four skills, and for each you can say what it adds that the original prompt did not ask for.
@@ -228,21 +245,22 @@ Write it yourself first. Then ask your agent to comment: *"Read initial_prompt.m
 ::: {.callout-note collapse="true"}
 ## One possible version (click to open, after you wrote yours)
 
-The *about* part is unchanged. These are the tasks.
+The *about* part is unchanged. The rule on the literature now comes first, and then the tasks.
 
 ``` default
+Rule for the whole project: There may be papers, dissertations, blogposts on this exact task. Disregard them, don't read them, don't cite them at this initial stage.
+
 1. Setup: Use /new-project in the current folder.
-2. Data: Find fertility across countries. Find football world cup data. Save raw data.
-3. Methods: Use well designed econometrics and credible identification strategies. Make sure we think about key mechanism(s). Use /decision-log for every choice. Then show me the design and wait for my OK.
+2. Data: Find fertility across countries. Find football world cup data. Save raw data, and write down each source and the date you downloaded it.
+3. Methods: Use well designed econometrics and credible identification strategies. Make sure we think about key mechanism(s). Use /decision-log for every choice. Then show me the data, the sample and the design, and wait for my OK.
 4. Exhibits: Make beautiful graphs and tables as exhibits. When the first results are there, run /blindspot before you write anything, and deal with what it flags.
 5. You can use Python or R. Just ensure nice human readable codebase. Install python / R packages when needed.
-6. Output1: Write an academic paper. It should be 10-15 pages + references. It should have 8-15 references. Then run /ref-check on the references and /paper-check on the draft, and fix what they find.
-7. Output2: Use /deck to turn the paper into slides. Create a PDF slide deck.
-8. Review: At the end, hand the folder to a fresh reviewer (a subagent that has not seen the work) and let it run /referee. Keep its report in the folder, and tell me what it found.
-9. There may be papers, dissertations, blogposts on this exact task. Disregard them, don't read them, don't cite them at this initial stage.
+6. Output1: Write an academic paper. It should be 10-15 pages + references. It should have 8-15 references. Then run /ref-check on the references and /paper-check on the draft. Fix what they find, and list what you could not fix.
+7. Output2: Use /deck to turn the final paper into slides, for social scientists, for a 20-minute talk. Make a PowerPoint file, or a PDF if LaTeX is installed.
+8. Stop here and tell me what is in the folder. I will run /referee myself, in a new session.
 ```
 
-It is one version among many, and we have not polished it. Note three things. The long description of the decisions memo is gone: `/decision-log` covers it. There is one stop, after the design. And the referee is a fresh reviewer, because the session that wrote the paper is not its best judge ([Assignment 1](#assignment-1)).
+It is one version among many, and we have not polished it. Note three things. The long description of the decisions memo is gone: `/decision-log` covers it. There is one stop, after the design. And the referee runs in a new session, because the session that wrote the paper is not its best judge ([Assignment 1](#assignment-1)).
 :::
 
 ### If you want to go on
