@@ -35,7 +35,7 @@ We start the agent and, while it works, we look at the prompt: what it asks for,
 ::: {.callout-tip}
 ## Want to run the prompt yourself?
 
-You don't have to: this part is a demo, and we share the folder it produces. If you want to try it anyway, don't use `first-project`. There the agent reads your `AGENTS.md` and finds your six papers, so it is no longer a bare prompt. It may also ask whether the paper may cite them, since task 9 says to ignore existing work.
+In the two-hour class everyone runs it, in a folder of its own. On your own you don't have to: we share the folder that our run produced. Either way, don't use `first-project`. There the agent reads your `AGENTS.md` and finds your six papers, so it is no longer a bare prompt. It may also ask whether the paper may cite them, since task 9 says to ignore existing work.
 
 1. Make a new, empty folder in `ai-projects`, such as `world-cup`.
 2. Start a new session (**+ New**) and choose that folder.

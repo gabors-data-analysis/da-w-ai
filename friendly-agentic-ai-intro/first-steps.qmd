@@ -181,7 +181,7 @@ You install `AGENTS.md` and the two skills in [Task 1](#task-1). Both are plain 
 
 ## The tasks {#tasks}
 
-Five tasks, in order. Do them in one session, so the agent knows what it did in the earlier tasks. In class, Task 1 is done at home and Tasks 2 to 5 during playtime: reopen the session of Task 1 from the sidebar. Task 1 runs in **Manual** mode, the others in **Auto** ([why](#permissions)). If you get stuck, ask your agent first, then us.
+Five tasks, in order. Do them in one session, so the agent knows what it did in the earlier tasks. In class we do Tasks 1 and 2 together, and Tasks 3 to 5 are for home: reopen the session from the sidebar. Task 1 runs in **Manual** mode, the others in **Auto** ([why](#permissions)). If you get stuck, ask your agent first, then us.
 
 ::: {.callout-tip}
 ## Long answers: read the end, then do the check
@@ -354,7 +354,7 @@ Right-click a Word file and open it with Notepad (on Windows). What you see is u
 
 ## Debrief {#debrief}
 
-Ten minutes, together. Five questions.
+Five questions. Answer them for yourself, or together in a class.
 
 1. **Did all six downloads work?** Did anyone's agent save a web page as a PDF, and did it notice?
 2. **Did your two quotes check out?** Was any "quote" a paraphrase, or on another page?

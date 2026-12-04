@@ -183,11 +183,11 @@ The course has seven parts. The first two are hands-on: setup takes about an hou
 ::: {.callout-tip}
 ## Taking this as a two-hour workshop?
 
-**Before the session (at home, about an hour):** Part 1, and Task 1 of Part 2.
+**Before the session (at home, about an hour):** Part 1.
 
-**In the session (two hours):** in the first hour we explain what an agent is, how a project works and how you stay in charge. Then we give the agent the World Cup prompt of Part 3, and it works on our laptop while you do Tasks 2 to 5 on yours. If you have used an agent before, you can [run the prompt yourself](live-demo.qmd), too. After a short debrief we turn to Part 3: the prompt, what it leaves out, and what the agent produced.
+**In the session (two hours):** in the first hour we explain what an agent is, how a project works and how you stay in charge. Then you do Task 1 of Part 2 with us. Next comes Part 3: we look at the World Cup prompt, and everyone saves it and lets the agent [run it](live-demo.qmd). While it works, you do Task 2 and follow what the agent is doing. We close with what the prompt leaves out, and with a finished run.
 
-**After the session (homework):** the [Assignments](assignment.qmd): review your memo on paper, a first task with data, and two tasks on the World Cup project folder we share. Part 5 is for the weeks after, and Parts 6 and 7 for later.
+**After the session (homework):** Tasks 3 to 5 of Part 2, then the [Assignments](assignment.qmd): review your memo on paper, a first task with data, and two tasks on the World Cup project folder we share. Part 5 is for the weeks after, and Parts 6 and 7 for later.
 :::
 
 ::::: {.part-card}

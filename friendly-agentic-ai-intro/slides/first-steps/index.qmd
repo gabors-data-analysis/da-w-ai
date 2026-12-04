@@ -25,7 +25,7 @@ format:
     hash: true
     history: false
     auto-stretch: false
-    footer: "Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-04 v1.9"
+    footer: "Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-04 v2.0"
     include-in-header: theme/fonts.html
     include-after-body: theme/coursemap.html
 ---
@@ -337,7 +337,7 @@ The six papers: the reading list, in Part 2.
 :::
 
 ::: {.notes}
-Show the site once, and the course map at the top of each page. Today: the overview, Setup (done at home), Part 2, and Part 3, the paper that is being written now. Part 4 is the homework.
+Show the site once, and the course map at the top of each page. Today: the overview, Setup (done at home), Part 2, and Part 3, where everyone starts a paper. Tasks 3 to 5 and Part 4 are the homework.
 :::
 
 ## Ten words to start with {#terms}
@@ -392,7 +392,7 @@ Done at home, about an hour. Two slides, four minutes, to 0:27: what we use, and
 Part 1, about an hour at home. If the screen looks different from the page: the app changes often. Paste the page's address into the agent and ask.
 :::
 
-## Before class: six things should work {#before-class}
+## Before class: five things should work {#before-class}
 
 ::: {.claims}
 - The **Code** tab opens, and the environment says *This computer*.
@@ -400,17 +400,16 @@ Part 1, about an hour at home. If the screen looks different from the page: the 
 - `output/test_chart.png` exists: Python works.
 - Typora, or another editor, opens `.md` files.
 - Training is switched off: Settings, Privacy.
-- Task 1 of Part 2 is done: `AGENTS.md` and two skills are in the folder.
 :::
 
 ::: {.notes}
-Quick show of hands for each. Pair up anyone who is stuck with a neighbour whose setup works, and fix it during playtime.
+Quick show of hands for each. Pair up anyone who is stuck with a neighbour whose setup works.
 :::
 
 ## First steps {.divider .center #part2 background-color="#15120F" eyebrow="Part 2 of 7" no="2" here="2"}
 
 ::: {.notes}
-First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. About 28 minutes, to 0:55. Then we start the World Cup run, and the five tasks.
+First we explain four things: how a project works, how you stay in charge, AGENTS.md, and skills. About 28 minutes, to 0:55. Then the tasks: Task 1 together, the 50-minute paper, and Task 2 while it runs.
 :::
 
 ## Use a well-defined project structure: this is mine {#folders}
@@ -629,28 +628,10 @@ That is why we set up Python.
 The five tasks build such a folder: the papers, the extracts, SOURCES.md, the README. The good answer to the Argentina question is "not in the files". An answer with numbers came from memory or the web.
 :::
 
-## Now we start a paper: the agent works while you do the tasks {#start-demo}
-
-::: {.prose}
-The question: **does the World Cup change the number of births?**
-
-One prompt, in an empty folder. The agent finds the data, chooses a method, makes the charts, and writes a short paper and a slide deck. It takes about 50 minutes.
-
-**Used an agent before? Run it yourself, too,** in a new, empty folder. The steps are on the Part 3 page:
-
-[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/live-demo.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/live-demo.html){.url}
-
-[It runs on my laptop while you do your five tasks. We come back to it after the debrief. What it makes is a first draft, and you will be its referees.]{.note}
-:::
+## Five tasks: two in class, three at home {.divider .center #tasks-divider background-color="#15120F" eyebrow="Part 2 · the tasks" here="2"}
 
 ::: {.notes}
-Three minutes, live, at about 0:55. Show the empty folder, open a new session in it, in Auto mode, with Opus 5.5, the default model. Start the run as on the Part 3 page: "Read initial_prompt.md and carry out its tasks." Don't explain the prompt yet: that is Part 3. Experienced users start their own run from the box "Want to run the prompt yourself?" on the Part 3 page, in a new session, and then go on with the tasks. Tell them that the run uses a good part of the usage limit on Pro.
-:::
-
-## Five tasks, in one session {.divider .center #tasks-divider background-color="#15120F" eyebrow="Part 2 · in class" here="2"}
-
-::: {.notes}
-The World Cup run has just started. Three minutes to show the tasks, then about 25 minutes of playtime for Tasks 2 to 5, to 1:26. Task 1 was done at home: reopen that session from the sidebar. Look at the World Cup run once, on the way.
+Three minutes for the question and the five tasks. Tasks 1 and 2 are done in class, Tasks 3 to 5 at home. Then Task 1 together, about ten minutes, to 1:08.
 :::
 
 ## The question: do big events change when babies are born? {#question}
@@ -699,7 +680,7 @@ Newspapers love the baby boom nine months after a big match or a blackout. Resea
 
 **Six papers.** Four are about sport, and one of them, a review, covers studies of the World Cup.
 
-[In Part 3 the agent takes on a narrower version by itself: does the World Cup change the number of births? What you read today makes you its referee.]{.note}
+[In Part 3 the agent takes on a narrower version by itself: does the World Cup change the number of births? What you read in these tasks makes you its referee.]{.note}
 :::
 
 ::: {.notes}
@@ -709,17 +690,33 @@ Ask the room first: who has heard of a baby boom after a match? Most have. That 
 ## From a pile of papers to a one-page memo, in five tasks {#tasks}
 
 ::: {.claims}
-- **Set up the project folder.** AGENTS.md, two skills, the folders. *(done at home)*
-- **Download the papers,** and check that each one is a paper.
-- **Make an extract of each,** with quotes and pages. Check two yourself.
-- **Ask the papers questions,** then read the README it writes.
-- **Write a one-page memo,** from the papers only.
+- **Set up the project folder.** AGENTS.md, two skills, the folders. *(in class)*
+- **Download the papers,** and check that each one is a paper. *(in class)*
+- **Make an extract of each,** with quotes and pages. Check two yourself. *(at home)*
+- **Ask the papers questions,** then read the README it writes. *(at home)*
+- **Write a one-page memo,** from the papers only. *(at home)*
 :::
 
-[Prompts to copy: Part 2 on the course page.]{.source}
+[Every prompt to copy is on the Part 2 page. Follow it there.]{.source}
 
 ::: {.notes}
-One session for all five. Task 1 in Manual, then Auto.
+One session for all five: at home, reopen it from the sidebar. Task 1 in Manual, then Auto. The page is the guide; the slides only say what each task is for.
+:::
+
+## Task 1: one prompt sets up the project folder {#task-1}
+
+::: {.prose}
+In **Manual** mode, copy the first prompt of Part 2 into the agent. It downloads `AGENTS.md` and two skills, and creates the folders. Read each step, then allow it.
+
+Then open `AGENTS.md` and edit the "About me" section. It is your file.
+
+**It worked if** the folders are in `first-project`, and both skills show up when you type `/`.
+
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html#task-1){.url}
+:::
+
+::: {.notes}
+About ten minutes, together, to 1:08. This is the one task in Manual: they see each step once. If the skills don't show up, a new session fixes it. Those who did Task 1 at home help a neighbour.
 :::
 
 ## Read the end of each answer, then do the check {#long-answers}
@@ -738,104 +735,10 @@ Tell me in five lines what you made and what I should check.
 The starter AGENTS.md asks for a report of at most five lines at the end of each task. If answers are still long, this prompt fixes it.
 :::
 
-## Task 2: check that each PDF is really a paper {#task-2}
-
-::: {.prose}
-The agent downloads the six papers and writes `SOURCES.md`: where each came from, when, under which licence.
-
-[When we built this pack, two "PDFs" were web pages. One asked to enable JavaScript, the other said *Oh no!*]{.note}
-:::
-
-::: {.notes}
-The second prompt on the page (three more papers found by the agent) is optional. Afterwards, open the Changes card: what did it create?
-:::
-
-## Task 3: agree the checks before the work {#task-3}
-
-::: {.prose}
-Switch to **Plan** mode first: the agent says how it will check its own extracts.
-
-Then check two yourself: open the PDF at the page given, and search for the quote. **Is it there, word for word?**
-:::
-
-::: {.notes}
-The typical mistake is a paraphrase in quotation marks, or a finding from the model's general knowledge. Page numbers and exact quotes make both easy to catch.
-:::
-
-## Task 4: ask the papers, and once ask what they cannot answer {#task-4}
-
-::: {.prompt}
-What do these papers say about births in Argentina after the 2022 World Cup?
-:::
-
-::: {.prose}
-The right answer is **"not in the files"**. Then let it write `docs/readings/README.md`, and read it.
-:::
-
-::: {.notes}
-Don't tell them in advance what to expect. Collect what happened for the debrief.
-:::
-
-## Task 5: a one-page memo, from the papers only {#task-5}
-
-::: {.prose}
-The agent writes the memo for a colleague in another field, cites as (Author year, p. X), and converts it to Word.
-
-Read it in Typora. **Does every claim carry a page?**
-
-You review it properly, on paper, in Assignment 1.
-:::
-
-::: {.notes}
-If someone has a university Word template, they can add it: the agent copies its styles, not its text.
-:::
-
-## Five tasks, at your own pace {#on-screen}
-
-::: {.split .even}
-::: {.prose}
-[Tasks 2 to 5]{.colhead}
-
-2. Download, and check they are papers.
-3. Extracts. Check two quotes.
-4. Ask. Argentina. Read the README.
-5. A one-page memo.
-:::
-::: {.prose}
-[Prompts to copy]{.colhead}
-
-[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html){.url}
-
-**Auto** mode from Task 2. Long answer? Read the last lines, then do the check.
-
-**Stuck?** Paste the page's address into your agent, and ask. Then ask us.
-
-[If something goes wrong](#troubleshooting)
-:::
-:::
-
-::: {.notes}
-Leave this slide on screen during playtime. Walk around. Collect stories for the debrief.
-:::
-
-## Debrief: what did your agent do? {#debrief}
-
-::: {.claims}
-- **Did all six downloads work?** Did anyone get a web page saved as a PDF?
-- **Did your two quotes check out?** Was any "quote" a paraphrase?
-- **What did it say about Argentina?** "Not in the files", or an answer from memory?
-- **How does your memo read?** Is there a claim without a page?
-- **Was it all right to let it read all six papers?** One is for personal use only.
-:::
-
-::: {.notes}
-Seven minutes, to 1:33. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.
-:::
-
 ## A paper in 50 minutes {.divider .center #part3-divider background-color="#15120F" eyebrow="Part 3 of 7 · live demo" no="3" here="3"}
 
 ::: {.notes}
-About 22 minutes, to 1:55. We gave the agent the prompt before the five tasks, in an empty folder, in Auto mode. It is still working: go through these slides first, about 15 minutes, then look at what it made. If the run is not finished by 1:48, or it stalled, show the finished folder we share.
+Five minutes on the idea and the prompt, to 1:13. Then everyone saves the prompt and starts a run.
 :::
 
 ## One prompt, and the agent runs the whole project {#p3-what}
@@ -843,11 +746,11 @@ About 22 minutes, to 1:55. We gave the agent the prompt before the five tasks, i
 ::: {.prose}
 In Part 2: one task, one check, then the next. Now the opposite: one prompt, from the question and the data to a short paper and a slide deck.
 
-The question: **does the World Cup change the number of births?** The agent was told to ignore the literature. You have read part of it, so you read its paper as a referee.
+The question: **does the World Cup change the number of births?** The agent is told to ignore the literature. You will read part of it in Tasks 3 to 5, so you can read its paper as a referee.
 :::
 
 ::: {.notes}
-Part 3, "What happens in this part?". Show the folder filling up as you talk.
+Part 3, "What happens in this part?".
 :::
 
 ## The prompt: a question, an audience, nine tasks {#p3-prompt}
@@ -881,6 +784,51 @@ Some tasks do the work of rules: save the raw data, readable code, the decisions
 Open the file and read it aloud, typos included. The audience asks for "digestible for other social scientists"; the frame asks for an allegory. Task 9 makes the design the agent's own.
 :::
 
+## Now everyone starts a paper: save the prompt, and let it run {#start-demo}
+
+::: {.claims}
+- Make a new, empty folder in `ai-projects`, such as `world-cup`.
+- Start a new session on that folder, in **Auto** mode.
+- The first prompt on the Part 3 page saves `initial_prompt.md`. Read it.
+- The second starts the run: *Read initial_prompt.md and carry out its tasks.*
+:::
+
+::: {.prose}
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/live-demo.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/live-demo.html){.url}
+
+[It takes about 50 minutes, and on Pro it uses a good part of your usage limit. It goes on after class.]{.note}
+:::
+
+::: {.notes}
+Eight minutes, to 1:21. Do it on the projector first, in the empty folder made for it, with Opus 5.5, the default. Then they do the same, from the box "Want to run the prompt yourself?" on the Part 3 page. Not in first-project: there the agent would find AGENTS.md and the papers. Without LaTeX, the second prompt on the page asks for Word and PowerPoint.
+:::
+
+## What to look for while it works {#p3-watch}
+
+::: {.claims}
+- **The plan.** Is it the plan you would have made?
+- **The choices.** A sample, a definition, a method: would you have picked the same?
+- **The checks.** Does it test its own work? What does it do when a check fails?
+- **The sources.** Where does each number and each reference come from: a file, the web, or memory?
+- **The files.** What gets written where: data, code, charts, the decisions memo, the paper.
+:::
+
+::: {.notes}
+Part 3, "What should you watch during the demo?". The sources point goes back to the knowledge slides of Part 2. Leave this slide up while the agent works.
+:::
+
+## Task 2: check that each PDF is really a paper {#task-2}
+
+::: {.prose}
+Back in your `first-project` session, now in **Auto** mode. The agent downloads the six papers and writes `SOURCES.md`: where each came from, when, under which licence.
+
+[When we built this pack, two "PDFs" were web pages. One asked to enable JavaScript, the other said *Oh no!*]{.note}
+:::
+
+::: {.notes}
+About 17 minutes with a look at the runs, to 1:38. Two sessions are open now: the papers in first-project, the paper in the new folder. Switch between them in the sidebar. The second prompt on the page (three more papers found by the agent) is optional. Afterwards, open the Changes card: what did it create?
+:::
+
 ## Three things are not in the prompt: a stop, a review, a reference check {#p3-missing}
 
 ::: {.stats}
@@ -904,20 +852,6 @@ Open the file and read it aloud, typos included. The audience asks for "digestib
 The agent may do some of this on its own. Assignment 4 puts these pieces back, with skills.
 :::
 
-## What to look for while it works {#p3-watch}
-
-::: {.claims}
-- **The plan.** Is it the plan you would have made?
-- **The choices.** A sample, a definition, a method: would you have picked the same?
-- **The checks.** Does it test its own work? What does it do when a check fails?
-- **The sources.** Where does each number and each reference come from: a file, the web, or memory?
-- **The files.** What gets written where: data, code, charts, the decisions memo, the paper.
-:::
-
-::: {.notes}
-Part 3, "What should you watch during the demo?". The sources point goes back to the knowledge slides of Part 2. Leave this slide up while the agent works.
-:::
-
 ## Skills put back what the prompt left out {#p3-skills}
 
 | Skill | What it does |
@@ -933,13 +867,28 @@ Part 3, "What should you watch during the demo?". The sources point goes back to
 [All eight: [the course's starter skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills) on GitHub.]{.source}
 
 ::: {.notes}
-Show the skills in detail while the agent works. The stop is added by hand, after the design. The review: blindspot before the writing, referee in a new session. The reference check: ref-check, before the slides. In Assignment 4 participants rewrite the prompt so that it calls them.
+The runs are still working. About eight minutes for this slide and the one before, to 1:46. Then open the finished folder that participants get, and show what a finished run looks like: the paper, the charts, the decisions memo. The stop is added by hand, after the design. The review: blindspot before the writing, referee in a new session. The reference check: ref-check, before the slides. In Assignment 4 participants rewrite the prompt so that it calls them.
 :::
 
 ## After class {.divider .center #after-divider background-color="#15120F" eyebrow="Part 4 of 7 · Assignments" no="4" here="4"}
 
 ::: {.notes}
-Five minutes for the assignments and the closing question, to 2:00.
+Eight minutes, to 2:00: Tasks 3 to 5 at home, the assignments, and the closing question. The runs finish after class.
+:::
+
+## At home, first finish Part 2: Tasks 3 to 5 {#at-home}
+
+::: {.prose}
+- **Task 3: an extract of each paper.** Agree the checks first, then check two quotes yourself.
+- **Task 4: ask the papers.** Then ask about Argentina: the right answer is "not in the files".
+- **Task 5: a one-page memo,** from the papers only. Does every claim carry a page?
+- **Your World Cup run.** When it has finished, look at what it made.
+:::
+
+[Prompts to copy, and five questions to close: the Part 2 page. Reopen your session from the sidebar.]{.source}
+
+::: {.notes}
+The slides for Tasks 3 to 5 and for the debrief are in the appendix. Assignment 3 has them referee the World Cup paper: their own run, or the folder we share.
 :::
 
 ## After class: four assignments {#assignments}
@@ -1016,6 +965,88 @@ The memo of Task 5 is a good first source. Then change the look: ask for your un
 
 ## Appendix {.divider .center visibility="uncounted" background-color="#15120F"}
 
+## Task 3: agree the checks before the work {#task-3 visibility="uncounted"}
+
+::: {.prose}
+Switch to **Plan** mode first: the agent says how it will check its own extracts.
+
+Then check two yourself: open the PDF at the page given, and search for the quote. **Is it there, word for word?**
+:::
+
+::: {.notes}
+The typical mistake is a paraphrase in quotation marks, or a finding from the model's general knowledge. Page numbers and exact quotes make both easy to catch.
+:::
+
+## Task 4: ask the papers, and once ask what they cannot answer {#task-4 visibility="uncounted"}
+
+::: {.prompt}
+What do these papers say about births in Argentina after the 2022 World Cup?
+:::
+
+::: {.prose}
+The right answer is **"not in the files"**. Then let it write `docs/readings/README.md`, and read it.
+:::
+
+::: {.notes}
+Don't tell them in advance what to expect. Collect what happened for the debrief.
+:::
+
+## Task 5: a one-page memo, from the papers only {#task-5 visibility="uncounted"}
+
+::: {.prose}
+The agent writes the memo for a colleague in another field, cites as (Author year, p. X), and converts it to Word.
+
+Read it in Typora. **Does every claim carry a page?**
+
+You review it properly, on paper, in Assignment 1.
+:::
+
+::: {.notes}
+If someone has a university Word template, they can add it: the agent copies its styles, not its text.
+:::
+
+## Five tasks, at your own pace {#on-screen visibility="uncounted"}
+
+::: {.split .even}
+::: {.prose}
+[Tasks 2 to 5]{.colhead}
+
+2. Download, and check they are papers.
+3. Extracts. Check two quotes.
+4. Ask. Argentina. Read the README.
+5. A one-page memo.
+:::
+::: {.prose}
+[Prompts to copy]{.colhead}
+
+[gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/first-steps.html){.url}
+
+**Auto** mode from Task 2. Long answer? Read the last lines, then do the check.
+
+**Stuck?** Paste the page's address into your agent, and ask. Then ask us.
+
+[If something goes wrong](#troubleshooting)
+:::
+:::
+
+::: {.notes}
+Leave this slide on screen during playtime. Walk around. Collect stories for the debrief.
+:::
+
+## Debrief: what did your agent do? {#debrief visibility="uncounted"}
+
+::: {.claims}
+- **Did all six downloads work?** Did anyone get a web page saved as a PDF?
+- **Did your two quotes check out?** Was any "quote" a paraphrase?
+- **What did it say about Argentina?** "Not in the files", or an answer from memory?
+- **How does your memo read?** Is there a claim without a page?
+- **Was it all right to let it read all six papers?** One is for personal use only.
+:::
+
+::: {.notes}
+Seven minutes, to 1:33. Where something went wrong, ask what would have caught it: a check agreed in advance, a line in AGENTS.md, a question before allowing a step.
+:::
+
 ## What the starter AGENTS.md asks {#agents-md visibility="uncounted"}
 
 ::: {.claims}
@@ -1044,19 +1075,23 @@ The memo of Task 5 is a good first source. Then change the look: ask for your un
 ## Date stamp {#date-stamp visibility="uncounted"}
 
 ::: {.prose}
-This version: 2026-12-04 (v1.9).
+This version: 2026-12-04 (v2.0).
 
-Previous versions: v1.8 (2026-12-04), v1.7 (2026-12-04), v1.6 (2026-12-03), v1.5 (2026-12-03), v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
+Previous versions: v1.9 (2026-12-04), v1.8 (2026-12-04), v1.7 (2026-12-04), v1.6 (2026-12-03), v1.5 (2026-12-03), v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
 
 Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
 :::
 
 <!--
 Document metadata:
-- Version: v1.9
+- Version: v2.0
 - Date: 2026-12-04
-- Based on: v1.8 (2026-12-04)
-- Changes in v1.9: the run slide invites experienced users to run the prompt
+- Based on: v1.9 (2026-12-04)
+- Changes in v2.0: a new order for the second hour. Task 1 is done in class; then the
+  50-minute paper, and everyone saves the prompt and starts a run; Task 2 while it
+  works; Tasks 3 to 5 and the debrief move to home (their slides are in the appendix).
+Earlier, v1.9
+- Changes: the run slide invites experienced users to run the prompt
   themselves, with a link to the Part 3 page.
 Earlier, v1.8
 - Changes: Gabor's edits (about me, how an AI knows, models); the World Cup run
