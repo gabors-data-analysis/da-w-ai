@@ -16,7 +16,7 @@ The course pages stay the reference: every prompt to copy is there.
 | 0:03 | 04–14 | Overview: who, what an agent is, how it knows, uses, limits, what you need | 20 |
 | 0:23 | 15–17 | Setup: a show of hands | 4 |
 | 0:27 | 18–27 | Part 2, the ideas: structure, prompt, control, models, AGENTS.md, skills, sources and code | 28 |
-| 0:55 | 28 | Start the World Cup run, live | 3 |
+| 0:55 | 28 | Start the World Cup run, live; experienced users start their own | 3 |
 | 0:58 | 29–37 | The tasks in three minutes, then playtime with slide 37 on screen | 28 |
 | 1:26 | 38 | Debrief | 7 |
 | 1:33 | 39–44 | Part 3, while the run finishes: the prompt, what is missing, what to look for, the skills | 15 |
@@ -70,7 +70,7 @@ Part 2 · First steps
 25 AGENTS.md: concept, how the agent uses it, link to ours.
 26 Skills: what, three ways to get one, links to examples.
 27 Why a folder of sources and code help (Task 4 tests it).
-28 Now we start a paper: launch the World Cup run, live. It works during playtime.
+28 Now we start a paper: launch the World Cup run, live. It works during playtime. Experienced users run it too, from the Part 3 page.
 29 Divider: five tasks, one session.
 30 The question, with the World Cup timeline, and its link to Part 3.
 31 The five tasks.
