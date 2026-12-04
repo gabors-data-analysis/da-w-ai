@@ -185,7 +185,7 @@ The course has seven parts. The first two are hands-on: setup takes about an hou
 
 **Before the session (at home, about an hour):** Part 1, and Task 1 of Part 2.
 
-**In the session (two hours):** at the start we give the agent the World Cup prompt of Part 3, and it works in the background. The first hour is Part 2: we explain how a project works and how you stay in charge, you work on Tasks 2 to 5 on your own laptop, and we end with a short debrief. The second hour is Part 3: the prompt, what it leaves out, and what the agent produced.
+**In the session (two hours):** in the first hour we explain what an agent is, how a project works and how you stay in charge. Then we give the agent the World Cup prompt of Part 3, and it works on our laptop while you do Tasks 2 to 5 on yours. After a short debrief we turn to Part 3: the prompt, what it leaves out, and what the agent produced.
 
 **After the session (homework):** the [Assignments](assignment.qmd): review your memo on paper, a first task with data, and two tasks on the World Cup project folder we share. Part 5 is for the weeks after, and Parts 6 and 7 for later.
 :::
