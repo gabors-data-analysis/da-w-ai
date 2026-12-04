@@ -30,9 +30,9 @@ The course pages stay the reference: every prompt to copy is there.
 ## Before the session, on the presenting laptop
 
 - The deck: open `index.html` from this folder in the browser. It is one file, fonts included, and it works without the network. **F** is full screen, **O** the overview of all slides.
-- Speaker notes (**S**) open in a second window. That helps only if the projector extends the screen. If it mirrors the screen, keep this run sheet on paper.
-- The run: an empty folder with `initial_prompt.md` in it, a new session open on it in Auto mode, the model chosen, and enough usage left for an hour-long run.
-- A fallback: the finished project folder that we share, open in a second window, in case the live run stalls or the network fails.
+- The projector mirrors the laptop, so the speaker notes (**S**) are no help. Keep the run sheet on paper.
+- The run: an empty folder with `initial_prompt.md` in it, a new session open on it in Auto mode, with Opus 5.5 (the default), and enough usage left for an hour-long run.
+- A fallback: the finished project folder that participants get, open in a second window, in case the live run stalls or the network fails.
 - Tabs ready: the course page, Part 2, and the starter skills on GitHub.
 - Power cable, notifications off, sleep off.
 
@@ -40,7 +40,7 @@ The course pages stay the reference: every prompt to copy is there.
 01 Title.
 02 About me.
 03 These slides go with the course pages (link).
-04 First, we start a paper: launch the World Cup run, live.
+04 First, we start a paper: the World Cup timeline, then launch the run, live.
 
 Overview
 05 Divider.

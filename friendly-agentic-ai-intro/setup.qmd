@@ -217,7 +217,7 @@ Hi. I am new to this. What can you see in this folder? Then create a file called
 ```
 :::
 
-The agent looks at the folder (it is empty), then asks to create a file. A box shows what it wants to do, with two buttons: **Deny** and **Always allow**. A third choice, **Allow once**, is hidden: click the small arrow next to the buttons to see it.
+The agent looks at the folder (it is empty), then asks to create a file. A box shows what it wants to do, and you allow the step or deny it. The buttons depend on the step and on the version of the app. Usually you see **Deny** and one or two ways to allow: **Allow once**, sometimes behind a small arrow next to the buttons, and **Always allow**.
 
 - **Allow once** lets the agent take this one step. Use it while you are in Manual: you see every step.
 - **Always allow** lets it take this kind of step from now on without asking. Keep it for steps you have seen many times and trust.

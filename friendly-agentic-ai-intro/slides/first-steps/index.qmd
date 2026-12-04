@@ -2,7 +2,7 @@
 title: "Friendly Introduction to Agentic AI"
 subtitle: "for Social Scientists · Overview, setup, first steps and a paper in 50 minutes"
 author: "Gábor Békés (CEU)"
-date: "2026-12-03"
+date: "2026-12-04"
 title-slide-attributes:
   data-background-color: "#15120F"
   data-eyebrow: "A mini course in seven parts"
@@ -25,7 +25,7 @@ format:
     hash: true
     history: false
     auto-stretch: false
-    footer: "Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-03 v1.6"
+    footer: "Friendly Introduction to Agentic AI · Overview, setup, first steps, live demo · 2026-12-04 v1.7"
     include-in-header: theme/fonts.html
     include-after-body: theme/coursemap.html
 ---
@@ -63,6 +63,45 @@ Say where the pages are, and that the slides are a summary: the pages are the re
 
 ## First, we start a paper: the agent works while we talk {#start-demo}
 
+::: {.qfig}
+```{=html}
+<svg viewBox="0 0 1120 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The World Cup final on 18 December 2022, nine months, then September 2023: more births in Argentina?">
+<style>
+.qfig .m { font: 600 15px 'Source Sans 3', sans-serif; fill: #6E665A; }
+.qfig .y { font: 600 13px 'Source Sans 3', sans-serif; fill: #6E665A; letter-spacing: 0.08em; }
+.qfig .eye { font: 700 13px 'Source Sans 3', sans-serif; letter-spacing: 0.14em; }
+.qfig .big { font: 800 27px Alegreya, Georgia, serif; }
+.qfig .sm { font: 400 17px 'Source Serif 4', Georgia, serif; }
+</style>
+<defs><marker id="qarrow-start" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C8431C"/></marker></defs>
+<rect x="0" y="66" width="236" height="134" rx="10" fill="#15120F"/>
+<rect x="0.5" y="66.5" width="235" height="133" rx="10" fill="none" stroke="#F2A51C" stroke-opacity="0.5"/>
+<text x="20" y="98" class="eye" fill="#F6E9C6">18 DECEMBER 2022</text>
+<text x="20" y="136" class="big" fill="#F2A51C">World Cup final</text>
+<text x="20" y="168" class="sm" fill="#F6E9C6">Argentina wins</text>
+<line x1="236" y1="170" x2="884" y2="170" stroke="#15120F" stroke-width="2"/>
+<line x1="270" y1="164" x2="270" y2="176" stroke="#15120F" stroke-width="2"/><text x="270" y="199" text-anchor="middle" class="m">Dec</text>
+<line x1="334" y1="164" x2="334" y2="176" stroke="#15120F" stroke-width="2"/><text x="334" y="199" text-anchor="middle" class="m">Jan</text>
+<line x1="399" y1="164" x2="399" y2="176" stroke="#15120F" stroke-width="2"/><text x="399" y="199" text-anchor="middle" class="m">Feb</text>
+<line x1="463" y1="164" x2="463" y2="176" stroke="#15120F" stroke-width="2"/><text x="463" y="199" text-anchor="middle" class="m">Mar</text>
+<line x1="528" y1="164" x2="528" y2="176" stroke="#15120F" stroke-width="2"/><text x="528" y="199" text-anchor="middle" class="m">Apr</text>
+<line x1="592" y1="164" x2="592" y2="176" stroke="#15120F" stroke-width="2"/><text x="592" y="199" text-anchor="middle" class="m">May</text>
+<line x1="657" y1="164" x2="657" y2="176" stroke="#15120F" stroke-width="2"/><text x="657" y="199" text-anchor="middle" class="m">Jun</text>
+<line x1="721" y1="164" x2="721" y2="176" stroke="#15120F" stroke-width="2"/><text x="721" y="199" text-anchor="middle" class="m">Jul</text>
+<line x1="786" y1="164" x2="786" y2="176" stroke="#15120F" stroke-width="2"/><text x="786" y="199" text-anchor="middle" class="m">Aug</text>
+<line x1="850" y1="164" x2="850" y2="176" stroke="#15120F" stroke-width="2"/><text x="850" y="199" text-anchor="middle" class="m">Sep</text>
+<text x="270" y="219" text-anchor="middle" class="y">2022</text>
+<text x="334" y="219" text-anchor="middle" class="y">2023</text>
+<path d="M270,152 Q560,6 846,150" fill="none" stroke="#C8431C" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#qarrow-start)"/>
+<text x="560" y="66" text-anchor="middle" class="big" fill="#C8431C" style="font-size:24px">nine months</text>
+<rect x="884" y="66" width="236" height="134" rx="10" fill="#FBF3D6" stroke="#15120F" stroke-width="2"/>
+<text x="904" y="98" class="eye" fill="#6E665A">SEPTEMBER 2023</text>
+<text x="904" y="136" class="big" fill="#15120F">More births</text>
+<text x="904" y="170" class="big" fill="#15120F">in Argentina?</text>
+</svg>
+```
+:::
+
 ::: {.prose}
 The question: **does the World Cup change the number of births?**
 
@@ -72,7 +111,7 @@ One prompt, in an empty folder. The agent finds the data, chooses a method, make
 :::
 
 ::: {.notes}
-Five minutes, live. Show the empty folder, open a new session in it, in Auto mode. Start the run as on the Part 3 page: "Read initial_prompt.md and carry out its tasks." Don't explain the prompt yet: that is Part 3. Then back to the slides. Look at it once more when playtime starts.
+Five minutes, live. Show the empty folder, open a new session in it, in Auto mode, with Opus 5.5, the default model. Start the run as on the Part 3 page: "Read initial_prompt.md and carry out its tasks." Don't explain the prompt yet: that is Part 3. Then back to the slides. Look at it once more when playtime starts.
 :::
 
 ## Overview {.divider .center #overview-divider background-color="#15120F" eyebrow="Who, what, and where" here="0"}
@@ -492,7 +531,7 @@ It asks before touching anything outside. Read the path before you allow.
 ::: {.panel .actor-b}
 [Permissions]{.ph}
 
-[Deny]{.btnchip} [Always allow]{.btnchip .always} [Allow once]{.btnchip .allow} Deny is always safe. Allow once is behind the small arrow.
+**Manual**, **Plan**, **Accept edits** or **Auto**. In Manual, you allow or deny each step.
 :::
 :::
 
@@ -547,7 +586,7 @@ Short of time: skip this slide, it is on the Setup page. Setup, "Which model sho
 ::: {.prose}
 [Task 1 · Manual]{.colhead}
 
-It asks before each step. Click [Allow once]{.btnchip .allow} and read what it does. You see once how the agent works.
+It asks before each step. Read what it wants to do, then allow it. You see once how the agent works.
 :::
 ::: {.prose}
 [Tasks 2 to 5 · Auto]{.colhead}
@@ -936,7 +975,7 @@ Part 3, "What should you watch during the demo?". The sources point goes back to
 | `deck` | Turns a paper into a slide deck |
 | `read-pdf`, `decision-log` | The two from Part 2 |
 
-[All eight: [the course's starter skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills) on GitHub. Five are short adaptations of skills by Scott Cunningham; the folder's README says which.]{.source}
+[All eight: [the course's starter skills](https://github.com/gabors-data-analysis/da-w-ai/tree/main/friendly-agentic-ai-intro/starter/skills) on GitHub.]{.source}
 
 ::: {.notes}
 Show the skills in detail while the agent works. The stop is added by hand, after the design. The review: blindspot before the writing, referee in a new session. The reference check: ref-check, before the slides. In Assignment 4 participants rewrite the prompt so that it calls them.
@@ -1050,19 +1089,22 @@ The memo of Task 5 is a good first source. Then change the look: ask for your un
 ## Date stamp {#date-stamp visibility="uncounted"}
 
 ::: {.prose}
-This version: 2026-12-03 (v1.6).
+This version: 2026-12-04 (v1.7).
 
-Previous versions: v1.5 (2026-12-03), v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
+Previous versions: v1.6 (2026-12-03), v1.5 (2026-12-03), v1.4 (2026-12-03), v1.3 (2026-12-03), v1.2 (2026-12-03), v1.1 (2026-12-03), v1.0 (2026-12-02), the first draft for class (2026-12-01).
 
 Course pages: [gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/](https://gabors-data-analysis.com/ai-course/friendly-agentic-ai-intro/)
 :::
 
 <!--
 Document metadata:
-- Version: v1.6
-- Date: 2026-12-03
-- Based on: v1.5 (2026-12-03)
-- Changes in v1.6: a slide at the start to launch the World Cup run; each limit shown
+- Version: v1.7
+- Date: 2026-12-04
+- Based on: v1.6 (2026-12-03)
+- Changes in v1.7: the World Cup timeline on the opening run slide; permissions shown
+  as the four modes, without the exact buttons; the credit line left to the course page.
+Earlier, v1.6
+- Changes: a slide at the start to launch the World Cup run; each limit shown
   with its routine; timings for a two-hour session in the notes; small fixes after a
   review of statements against the pages and the documentation.
 Earlier, v1.5

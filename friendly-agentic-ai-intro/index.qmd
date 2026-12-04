@@ -26,7 +26,7 @@ From a chatbot that polishes your text to an AI agent that works with your files
 [[⌂]{.n} Overview](index.qmd){.here} [[1]{.n} Setup](setup.qmd) [[2]{.n} First steps](first-steps.qmd) [[3]{.n} A paper in 50 minutes](live-demo.qmd) [[4]{.n} Assignments](assignment.qmd) [[5]{.n} After the course](after-the-course.qmd) [[6]{.n} Go further](go-further.qmd) [[7]{.n} AI in science](ai-in-science.qmd)
 :::
 
-*Version 0.9 · 27 November 2026*
+*Version 1.0 · 4 December 2026*
 
 ## Who is this course for?
 
